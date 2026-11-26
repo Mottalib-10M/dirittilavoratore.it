@@ -18,14 +18,16 @@ const jsonLd = [articleSchema({ title: x.h1, description: x.description, path, l
 const related = page.related.map((id) => ({ href: route(id, lang), name: label(id, lang), description: pageById(id)?.[lang].card ?? '' }));
 const sources = page.sources.map((k) => ({ name: H.P.sources[k].label[lang], url: H.P.sources[k].url }));
 const next = page.related[0];
+const kw = x.title.split(/[:|(—–?]| - | 20\d\d/)[0].trim(); const attacco = (s: string) => (s.toLowerCase().includes(kw.toLowerCase()) ? s : `<strong>${kw}:</strong> ${s}`);
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs} related={related} sources={sources} breadcrumbs={[{ label: x.nav }]}>
   <article>
     <header class="bandeau mb-5">
       <h1 class="text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
-      <p class="mt-2 text-base sm:text-lg" set:html={x.intro(H)} />
+      <p class="mt-2 text-base sm:text-lg" set:html={attacco(x.intro(H))} />
     </header>
     <div id="outil" data-outil class="carte-outil mb-6 scroll-mt-24"><MiniSim client:load kind={page.mini} lang={lang} /></div>
+    <h2 class="mb-3 text-xl font-bold text-navy-900">{kw}: {lang === 'it' ? 'la regola in breve' : 'the rule in brief'}</h2>
     <p class="mb-4 text-navy-800" set:html={x.resume(H)} />
     {next && <p class="mb-2"><a class="bouton" href={route(next, lang)}>{lang === 'it' ? 'Poi' : 'Next'}: {label(next, lang)} →</a></p>}
   </article>

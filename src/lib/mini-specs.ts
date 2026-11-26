@@ -193,7 +193,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
       return { head: [t('Devi essere reperibile ogni giorno', 'You must be reachable every day'), fasce],
         rows: [[t('Dal', 'From'), k.data(v.ini)], [t('Al', 'To'), k.data(ultimo)], [t('Sabato, domenica e festivi', 'Saturdays, Sundays and public holidays'), t('compresi', 'included')],
           [t('Indennità INPS che perdi con questa assenza', 'INPS benefit lost with this missed check'), k.eur(perso)]],
-        note: t(`Stima sull’indennità INPS (retribuzione mensile divisa per 30): nulla nei primi ${Ml.carenza} giorni, poi ${Ml.pct1} % fino al ${Ml.finoGiorno}° giorno e ${k.num(Ml.pct2, 2)} % dopo. L’integrazione del datore dipende dal contratto.`, `Estimate based on the INPS benefit (monthly pay divided by 30): nothing for the first ${Ml.carenza} days, then ${Ml.pct1}% up to day ${Ml.finoGiorno} and ${k.num(Ml.pct2, 2)}% after. Any employer top-up depends on your agreement.`),
+        note: t(`Stima sull’indennità INPS (retribuzione mensile divisa per 30): nulla nei primi ${Ml.carenza} giorni, poi ${Ml.pct1}% fino al ${Ml.finoGiorno}° giorno e ${k.num(Ml.pct2, 2)}% dopo. L’integrazione del datore dipende dal contratto.`, `Estimate based on the INPS benefit (monthly pay divided by 30): nothing for the first ${Ml.carenza} days, then ${Ml.pct1}% up to day ${Ml.finoGiorno} and ${k.num(Ml.pct2, 2)}% after. Any employer top-up depends on your agreement.`),
         sources: t('INPS, messaggio 4640/2023 e scheda « Indennità di malattia e visite mediche di controllo »; D.L. 463/1983 art. 5.', 'INPS, message 4640/2023 and the page on sickness benefit and medical checks; Decree-Law 463/1983 art. 5.') }; } }; },
 
   // 11. Legge 104: quali agevolazioni
@@ -203,7 +203,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
       { id: 'gr', label: t('Chi è per te', 'Their relation to you'), def: 1, showIf: (v) => v.chi === 2, options: [{ value: '1', label: t('Coniuge, unione civile o convivente di fatto', 'Spouse, civil partner or cohabiting partner') }, { value: '2', label: t('Parente o affine entro il 2° grado', 'Relative or in-law up to the 2nd degree') }, { value: '3', label: t('Parente o affine di 3° grado', 'Relative or in-law of the 3rd degree') }] },
       k.siNo('c3', t('I suoi genitori o il coniuge mancano, hanno 65 anni o più o sono invalidi?', 'Are their parents or spouse missing, aged 65 or over, or disabled?'), 2, { showIf: (v) => v.chi === 2 && v.gr === 3 }),
       k.siNo('ric', t('È ricoverato a tempo pieno?', 'Are they in full-time residential care?'), 2, { showIf: (v) => v.chi === 2 }),
-      k.siNo('inv', t(`Invalidità di almeno il ${P.l104.invaliditaL106} % o malattia oncologica (tua o di un figlio minorenne)?`, `Disability rating of at least ${P.l104.invaliditaL106}% or cancer (yours or an under-age child’s)?`), 2)],
+      k.siNo('inv', t(`Invalidità di almeno il ${P.l104.invaliditaL106}% o malattia oncologica (tua o di un figlio minorenne)?`, `Disability rating of at least ${P.l104.invaliditaL106}% or cancer (yours or an under-age child’s)?`), 2)],
     run: (v) => { const io = v.chi === 1; const perm = io || (v.ric !== 1 && (v.gr < 3 || v.c3 === 1));
       return { verdict: true, head: [t(`${P.l104.giorniMese} giorni di permesso pagato al mese`, `${P.l104.giorniMese} paid days of leave a month`), perm ? si : no],
         rows: [[t(`In alternativa, ${P.l104.oreGiorno} ore al giorno`, `Or ${P.l104.oreGiorno} hours a day instead`), io ? si : t('no: solo per chi ha la disabilità', 'no: only for the disabled worker')],
@@ -223,8 +223,8 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
     run: (v) => { const x = M.permessi104({ tipo: v.tipo, ore: v.tipo === 1 ? v.pieno : v.ore, orePieno: v.pieno || 1, giorniPieno: v.gs || 1 }); const h = Math.floor(x.oreMese); const m = Math.round((x.oreMese - h) * 60);
       return { head: [t('Giorni di permesso al mese', 'Leave days a month'), k.gg(x.giorni)],
         rows: [[t('Se li usi a ore, al massimo', 'If you take them by the hour, at most'), t(`${h} ore${m ? ` e ${m} minuti` : ''}`, `${h} hours${m ? ` ${m} minutes` : ''}`)],
-          ...(v.tipo !== 1 ? [[t('Percentuale del tuo part-time', 'Your part-time percentage'), `${k.num((v.ore / (v.pieno || 1)) * 100)}${t(' %', '%')}`] as [string, string]] : [])],
-        note: v.tipo === 3 ? t(`Dal ${P.l104.sogliaPartTime} % in su i tre giorni restano interi; fino al 50 % l’INPS li riduce in proporzione e arrotonda.`, `From ${P.l104.sogliaPartTime}% up you keep all three days; up to 50% INPS reduces them in proportion and rounds.`) : t('Nel tempo pieno e nel part-time orizzontale i giorni restano tre.', 'In full-time and horizontal part-time work the days stay at three.'),
+          ...(v.tipo !== 1 ? [[t('Percentuale del tuo part-time', 'Your part-time percentage'), `${k.num((v.ore / (v.pieno || 1)) * 100)}${'%'}`] as [string, string]] : [])],
+        note: v.tipo === 3 ? t(`Dal ${P.l104.sogliaPartTime}% in su i tre giorni restano interi; fino al 50% l’INPS li riduce in proporzione e arrotonda.`, `From ${P.l104.sogliaPartTime}% up you keep all three days; up to 50% INPS reduces them in proportion and rounds.`) : t('Nel tempo pieno e nel part-time orizzontale i giorni restano tre.', 'In full-time and horizontal part-time work the days stay at three.'),
         sources: t('L. 104/1992 art. 33; INPS, messaggio 3114 del 7 agosto 2018 e circolare 45 del 19 marzo 2021.', 'Law 104/1992 art. 33; INPS message 3114 of 7 August 2018 and circular 45 of 19 March 2021.') }; } }; },
 
   // 13. Congedo straordinario: quanto al mese
@@ -260,7 +260,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
       { id: 'op', label: t('Come dividi i 5 mesi', 'How you split the 5 months'), def: 2, options: [{ value: '2', label: t('2 mesi prima, 3 dopo', '2 months before, 3 after') }, { value: '1', label: t('1 mese prima, 4 dopo', '1 month before, 4 after') }, { value: '0', label: t('Tutti e 5 dopo il parto', 'All 5 after the birth') }] }, k.ret()],
     run: (v) => { const x = M.maternita(v.par, v.op);
       return { head: [t('Inizio del congedo', 'Leave starts'), k.data(x.inizio)],
-        rows: [[t('Fine del congedo', 'Leave ends'), k.data(x.fine)], [t(`Indennità INPS, ${Mt.pct} %`, `INPS allowance, ${Mt.pct}%`), `${k.eur((v.ret * Mt.pct) / 100)} ${t('al mese', 'a month')}`]],
+        rows: [[t('Fine del congedo', 'Leave ends'), k.data(x.fine)], [t(`Indennità INPS, ${Mt.pct}%`, `INPS allowance, ${Mt.pct}%`), `${k.eur((v.ret * Mt.pct) / 100)} ${t('al mese', 'a month')}`]],
         note: v.op !== 2 ? t('Per lavorare fino all’ottavo o al nono mese servono le attestazioni mediche che non c’è rischio per te e per il bambino.', 'Working into the eighth or ninth month requires medical certificates that there is no risk to you or the baby.') : t('Date calcolate sulla data presunta. Se il bambino nasce dopo, i giorni in più si aggiungono; se nasce prima, i giorni non goduti si recuperano dopo.', 'Dates are based on the due date. If the baby comes later, the extra days are added; if earlier, the unused days are taken afterwards.'),
         sources: t('D.lgs. 151/2001 artt. 16, 20, 22. Letti su normattiva.it il 26 novembre 2026.', 'Legislative Decree 151/2001 arts. 16, 20, 22. Read on normattiva.it on 26 November 2026.') }; } }; },
 
@@ -281,15 +281,15 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
   parentale: (lang) => { const k = kit(lang); const { t } = k; const Pp = P.parentale; return {
     title: t('Quanto ti pagano il prossimo mese di congedo', 'How your next month of leave is paid'), cta: '', exemple: ESEMPIO(lang),
     inputs: [{ id: 'eta', label: t('Età del figlio, in anni compiuti', 'Child’s age in full years'), def: E.etaFiglio, max: 18 },
-      { id: 'm80', label: t(`Mesi già pagati all’${Pp.pctAlto} % (voi due insieme)`, `Months already paid at ${Pp.pctAlto}% (both parents together)`), def: 0, max: 3 },
+      { id: 'm80', label: t(`Mesi già pagati all’${Pp.pctAlto}% (voi due insieme)`, `Months already paid at ${Pp.pctAlto}% (both parents together)`), def: 0, max: 3 },
       { id: 'mi', label: t('Mesi già indennizzati in tutto (voi due insieme)', 'Months already paid in total (both parents together)'), def: 0, max: 11 }, k.ret(),
       { id: 'red', label: t('Tuo reddito annuo', 'Your yearly income'), def: E.reddito, unit: '€', max: 1000000, avance: true }],
     run: (v) => { const pct = M.parentalePct({ eta: v.eta, mesi80: v.m80, mesiIndennizzati: Math.max(v.mi, v.m80), reddito: v.red });
-      return { head: [t('Il prossimo mese', 'Your next month'), pct ? `${k.eur((v.ret * pct) / 100)} (${pct}${t(' %', '%')})` : t('non indennizzato', 'unpaid')],
-        rows: [[t(`Mesi all’${Pp.pctAlto} % ancora disponibili`, `Months at ${Pp.pctAlto}% still available`), v.eta < Pp.eta80 ? String(Math.max(0, Pp.mesi80 - v.m80)) : t(`0: solo fino ai ${Pp.eta80} anni`, `0: only until age ${Pp.eta80}`)],
+      return { head: [t('Il prossimo mese', 'Your next month'), pct ? `${k.eur((v.ret * pct) / 100)} (${pct}${'%'})` : t('non indennizzato', 'unpaid')],
+        rows: [[t(`Mesi all’${Pp.pctAlto}% ancora disponibili`, `Months at ${Pp.pctAlto}% still available`), v.eta < Pp.eta80 ? String(Math.max(0, Pp.mesi80 - v.m80)) : t(`0: solo fino ai ${Pp.eta80} anni`, `0: only until age ${Pp.eta80}`)],
           [t(`Mesi indennizzati ancora disponibili (su ${Pp.mesiIndennizzati})`, `Paid months still available (out of ${Pp.mesiIndennizzati})`), String(Math.max(0, Pp.mesiIndennizzati - Math.max(v.mi, v.m80)))],
-          [t('Oltre, 30 % solo sotto un reddito di', 'Beyond that, 30% only below an income of'), formatMoney(M.sogliaRedditoParentale(), 2, lang)]],
-        note: t('I tre mesi all’80 % valgono per i genitori il cui congedo di maternità o paternità è finito dopo il 31 dicembre 2024; per i figli più grandi chiedi all’INPS quanti te ne spettano.', 'The three months at 80% apply to parents whose maternity or paternity leave ended after 31 December 2024; for older children ask INPS how many you get.'),
+          [t('Oltre, 30% solo sotto un reddito di', 'Beyond that, 30% only below an income of'), formatMoney(M.sogliaRedditoParentale(), 2, lang)]],
+        note: t('I tre mesi all’80% valgono per i genitori il cui congedo di maternità o paternità è finito dopo il 31 dicembre 2024; per i figli più grandi chiedi all’INPS quanti te ne spettano.', 'The three months at 80% apply to parents whose maternity or paternity leave ended after 31 December 2024; for older children ask INPS how many you get.'),
         sources: t('D.lgs. 151/2001 art. 34; INPS, circolare 153 del 19 dicembre 2025 e messaggio 251 del 26 gennaio 2026.', 'Legislative Decree 151/2001 art. 34; INPS circular 153 of 19 December 2025 and message 251 of 26 January 2026.') }; } }; },
 
   // 18. Congedo di paternità
@@ -298,7 +298,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
     inputs: [k.dataIn('par', t('Data del parto (presunta o effettiva)', 'Birth date (due or actual)'), E.parto), k.siNo('plu', t('Parto gemellare?', 'Twins or more?'), 2),
       k.dataIn('pri', t('Primo giorno che vuoi prendere', 'First day you want to take'), E.parto, { avance: true })],
     run: (v) => { const x = M.paternita(v.par, v.plu === 1);
-      return { head: [t('Giorni lavorativi pagati al 100 %', 'Working days paid at 100%'), k.num(x.giorni)],
+      return { head: [t('Giorni lavorativi pagati al 100%', 'Working days paid at 100%'), k.num(x.giorni)],
         rows: [[t('Dal', 'From'), k.data(x.dal)], [t('Al', 'Until'), k.data(x.al)],
           [t('Avvisa il datore per iscritto entro', 'Tell your employer in writing by'), k.data(v.pri - Pt.preavviso)]],
         note: t('I giorni si possono prendere anche separati, non a ore, e anche mentre la madre è in maternità.', 'The days can be taken separately, not by the hour, and even while the mother is on maternity leave.'),
@@ -365,7 +365,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
       return { head: [t('Limiti di legge', 'Legal limits'), fuori ? t('Superati', 'Exceeded') : t('Rispettati', 'Respected')],
         rows: [[t(`Media settimanale (massimo ${O.mediaMax} ore)`, `Weekly average (maximum ${O.mediaMax} hours)`), x.oltreMedia > 0 ? t(`${k.num(x.oltreMedia, 1)} ore in più`, `${k.num(x.oltreMedia, 1)} hours over`) : t(`${k.num(O.mediaMax - v.med, 1)} ore di margine`, `${k.num(O.mediaMax - v.med, 1)} hours of margin`)],
           [t(`Straordinario annuo (massimo ${O.oreAnnoSenzaCcnl} ore)`, `Yearly overtime (maximum ${O.oreAnnoSenzaCcnl} hours)`), x.oltreAnno > 0 ? t(`${k.num(x.oltreAnno)} ore in più`, `${k.num(x.oltreAnno)} hours over`) : t(`${k.num(O.oreAnnoSenzaCcnl - v.anno)} ore di margine`, `${k.num(O.oreAnnoSenzaCcnl - v.anno)} hours of margin`)],
-          [t('Maggiorazione lorda nel Terziario', 'Gross overtime premium, Terziario agreement'), t(`+${S.fino48} % fino alla 48ª ora, +${S.oltre48} % oltre, +${S.festivo} % nei festivi`, `+${S.fino48}% up to the 48th hour, +${S.oltre48}% beyond, +${S.festivo}% on holidays`)]],
+          [t('Maggiorazione lorda nel Terziario', 'Gross overtime premium, Terziario agreement'), t(`+${S.fino48}% fino alla 48ª ora, +${S.oltre48}% oltre, +${S.festivo}% nei festivi`, `+${S.fino48}% up to the 48th hour, +${S.oltre48}% beyond, +${S.festivo}% on holidays`)]],
         note: t('Il contratto collettivo può allungare il periodo su cui si calcola la media e fissare un altro tetto annuo: controlla il tuo.', 'A collective agreement may lengthen the averaging period and set a different yearly cap: check yours.'),
         sources: t('D.lgs. 66/2003 artt. 4 e 5; CCNL Terziario (Confcommercio) artt. 148 e 149.', 'Legislative Decree 66/2003 arts. 4 and 5; Terziario agreement (Confcommercio) arts. 148 and 149.') }; } }; },
 };

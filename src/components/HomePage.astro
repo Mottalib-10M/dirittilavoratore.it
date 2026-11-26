@@ -2,7 +2,6 @@
 /** Accoglienza: lo strumento « quale tutela », il paragrafo citabile, poi il sommario delle pagine per situazione. */
 import PageLayout from '../layouts/PageLayout.astro';
 import MiniSim from './calc/MiniSim';
-import Sources from './Sources.astro';
 import { route, type Locale } from '../i18n/routes';
 import { GROUP_LABEL, inGroup } from '../i18n/nav';
 import { GROUPS, PAGES } from '../lib/guides';
@@ -13,15 +12,18 @@ interface Props { lang: Locale }
 const { lang } = Astro.props;
 const x = HOME[lang]; const H = helpers(lang); const faqs = x.faqs(H); const path = route('home', lang);
 const jsonLd = [websiteSchema(lang), organizationSchema(lang), webPageSchema({ name: x.h1, description: x.description, path, lang }), webApplicationSchema({ name: x.h1, description: x.description, path, lang }), faqSchema(faqs, lang)];
+const fonti = (['l604', 'statuto', 'dlgs23', 'tu151', 'l104', 'l53', 'dlgs66', 'inpsMalattia'] as const).map((k) => ({ name: H.P.sources[k].label[lang], url: H.P.sources[k].url }));
+const kw = x.title.split(/[:|(—–?]| - | 20\d\d/)[0].trim(); const attacco = (s: string) => (s.toLowerCase().includes(kw.toLowerCase()) ? s : `<strong>${kw}:</strong> ${s}`);
 const card = (href: string) => PAGES.find((p) => route(p.id, lang) === href)?.[lang].card ?? '';
 ---
-<PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs}>
+<PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs} sources={fonti}>
   <article>
     <header class="bandeau mb-5">
       <h1 class="text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
-      <p class="mt-2 text-base sm:text-lg">{x.intro(H)}</p>
+      <p class="mt-2 text-base sm:text-lg" set:html={attacco(x.intro(H))} />
     </header>
     <div id="outil" class="carte-outil mb-6 scroll-mt-24"><MiniSim client:load kind="tutele" lang={lang} href={route('licenziamento', lang)} /></div>
+    <h2 class="mb-3 text-xl font-bold text-navy-900">{kw}: {lang === 'it' ? 'la regola in breve' : 'the rule in brief'}</h2>
     <p class="mb-8 text-navy-800" set:html={x.resume(H)} />
     <div data-sommaire class="space-y-8">
       {GROUPS.map((g) => (
@@ -35,5 +37,4 @@ const card = (href: string) => PAGES.find((p) => route(p.id, lang) === href)?.[l
     </div>
   </article>
   <Fragment slot="fond"><Fragment set:html={x.body(H)} /></Fragment>
-  <Sources lang={lang} intro={x.fonti} />
 </PageLayout>

@@ -19,10 +19,10 @@ const pages: PageDef[] = [
 <h2>Il codice disciplinare</h2>
 <p>Le regole disciplinari devono essere portate a conoscenza dei lavoratori con l’affissione in un luogo accessibile a tutti. Se il comportamento contestato è vietato solo dal regolamento aziendale e quel regolamento non è mai stato esposto, la sanzione può essere contestata. Il tetto di ${D.multaOre} ore per la multa e di ${D.sospensioneGiorni} giorni per la sospensione vale in ogni caso.</p>`; },
       faqs: (h) => { const D = h.P.disciplinare; return [
-        { q: 'I cinque giorni per le giustificazioni comprendono sabato e domenica?', a: `Sì, sono ${D.giorniDifesa} giorni di calendario, salvo che il tuo contratto collettivo parli di giorni lavorativi o preveda un termine più lungo. Il giorno in cui ricevi la contestazione non si conta.` },
-        { q: 'Posso chiedere di essere sentito a voce?', a: 'Sì. Se lo chiedi entro il termine, il datore deve ascoltarti prima di decidere, e puoi presentarti con un rappresentante sindacale. Una sanzione decisa senza averti sentito, dopo una tua richiesta tempestiva, è viziata.' },
-        { q: 'Una contestazione disciplinare porta sempre a una sanzione?', a: 'No. Dopo le giustificazioni il datore può archiviare. E un rimprovero verbale non richiede nemmeno la procedura scritta. La contestazione è solo l’apertura del procedimento.' },
-        { q: 'Come contesto una sanzione già ricevuta?', a: `Hai ${D.giorniCollegio} giorni per promuovere, anche tramite il sindacato, la costituzione di un collegio di conciliazione e arbitrato presso l’Ispettorato del lavoro: la sanzione resta sospesa. In alternativa puoi rivolgerti al giudice.` }]; },
+        { q: 'I cinque giorni per le giustificazioni comprendono sabato e domenica?', a: `Sì, sono ${D.giorniDifesa} giorni di calendario, salvo che il tuo contratto collettivo parli di giorni lavorativi o preveda un termine più lungo. Il giorno in cui ricevi la contestazione non si conta. Se l’ultimo giorno è una domenica non aspettare il lunedì: spedisci prima.` },
+        { q: 'Posso chiedere di essere sentito a voce?', a: 'Sì. Se lo chiedi entro il termine, il datore deve ascoltarti prima di decidere, e puoi presentarti con un rappresentante sindacale. Una sanzione decisa senza averti sentito, dopo una tua richiesta tempestiva, è viziata. Fai la richiesta per iscritto, così la data è provata.' },
+        { q: 'Una contestazione disciplinare porta sempre a una sanzione?', a: 'No. Dopo le giustificazioni il datore può archiviare. E un rimprovero verbale non richiede nemmeno la procedura scritta. La contestazione è solo l’apertura del procedimento. Una risposta calma e precisa è spesso ciò che porta il datore a chiudere senza alcun provvedimento.' },
+        { q: 'Come contesto una sanzione già ricevuta?', a: `Hai ${D.giorniCollegio} giorni per promuovere, anche tramite il sindacato, la costituzione di un collegio di conciliazione e arbitrato presso l’Ispettorato del lavoro: la sanzione resta sospesa. In alternativa puoi rivolgerti al giudice. Il licenziamento segue invece termini propri, più brevi.` }]; },
     },
     en: {
       slug: 'disciplinary-charge', nav: 'Disciplinary charge', card: 'Your last day to respond and the maximum sanctions.',
@@ -39,17 +39,17 @@ const pages: PageDef[] = [
 <h2>The disciplinary code</h2>
 <p>Disciplinary rules must be brought to workers’ attention by posting them somewhere accessible to all. If the conduct is forbidden only by company rules that were never displayed, the sanction can be contested. The caps of ${D.multaOre} hours for a fine and ${D.sospensioneGiorni} days for a suspension apply in every case.</p>`; },
       faqs: (h) => { const D = h.P.disciplinare; return [
-        { q: 'Do the five days to respond include Saturday and Sunday?', a: `Yes, they are ${D.giorniDifesa} calendar days, unless your collective agreement speaks of working days or gives a longer period. The day you receive the charge is not counted.` },
-        { q: 'Can I ask to be heard in person?', a: 'Yes. If you ask within the period, the employer must hear you before deciding, and you may come with a union representative. A sanction decided without hearing you, after a timely request, is defective.' },
-        { q: 'Does a disciplinary charge always end in a sanction?', a: 'No. After your defence the employer may drop the matter. And an oral reprimand does not even need the written procedure. The charge only opens the proceedings.' },
-        { q: 'How do I contest a sanction I have already received?', a: `You have ${D.giorniCollegio} days to request, through a union if you wish, a conciliation and arbitration board at the Labour Inspectorate: the sanction is suspended meanwhile. Alternatively you can go to court.` }]; },
+        { q: 'Do the five days to respond include Saturday and Sunday?', a: `Yes, they are ${D.giorniDifesa} calendar days, unless your collective agreement speaks of working days or gives a longer period. The day you receive the charge is not counted. If the last day is a Sunday, do not wait for Monday: send your defence earlier by registered post or certified email.` },
+        { q: 'Can I ask to be heard in person?', a: 'Yes. If you ask within the period, the employer must hear you before deciding, and you may come with a union representative. A sanction decided without hearing you, after a timely request, is defective. Put the request in writing so that its date can be proved.' },
+        { q: 'Does a disciplinary charge always end in a sanction?', a: 'No. After your defence the employer may drop the matter. And an oral reprimand does not even need the written procedure. The charge only opens the proceedings. Answering calmly and precisely is often what leads the employer to close the file with no measure.' },
+        { q: 'How do I contest a sanction I have already received?', a: `You have ${D.giorniCollegio} days to request, through a union if you wish, a conciliation and arbitration board at the Labour Inspectorate: the sanction is suspended meanwhile. Alternatively you can go to court. A dismissal follows different, shorter deadlines of its own.` }]; },
     },
   },
   {
     id: 'mobbing', group: 'disciplina', order: 7, mini: 'mobbing', related: ['contestazione', 'costocausa', 'comporto'], sources: ['cc'],
     it: {
       slug: 'mobbing', nav: 'Mobbing: prove e termini', card: 'Quali prove hai già e fino a quando puoi agire.',
-      title: 'Mobbing sul lavoro: prove da raccogliere e prescrizione',
+      title: 'Mobbing 2026: prove da raccogliere e termini per agire',
       description: 'Mobbing sul lavoro: controlla quali prove hai già (diario, testimoni, certificato medico) e calcola fino a che data puoi agire contro il datore di lavoro.',
       h1: 'Mobbing: hai gli elementi per agire, e fino a quando?',
       intro: () => 'Nessuna legge definisce il mobbing: conta ciò che puoi provare. Rispondi a tre domande e inserisci la data dell’ultimo episodio: vedi cosa ti manca e fino a quando puoi agire.',
@@ -62,10 +62,10 @@ const pages: PageDef[] = [
 <h2>Prima della causa</h2>
 <p>Una segnalazione scritta al datore, o al responsabile del personale, serve a due cose: lo mette in condizione di intervenire e prova che sapeva. Puoi rivolgerti anche al rappresentante dei lavoratori per la sicurezza, al sindacato e al medico competente. La prescrizione di ${h.P.prescrizione.contrattuale} anni è lunga, ma le prove invecchiano in fretta: i testimoni cambiano lavoro e i messaggi si perdono.</p>`,
       faqs: (h) => [
-        { q: 'Quanto deve durare il mobbing per essere riconosciuto?', a: 'La legge non fissa una durata minima. I giudici guardano se le condotte sono ripetute, protratte nel tempo e legate tra loro; un diario che copre più mesi è molto più convincente di un episodio isolato.' },
-        { q: 'Posso dimettermi per mobbing senza dare il preavviso?', a: 'Se la situazione integra una giusta causa di dimissioni non devi il preavviso e hai diritto tu all’indennità sostitutiva. Ma la giusta causa va poi provata se il datore la contesta: prepara le prove prima di dimetterti.' },
-        { q: 'Registrare una conversazione al lavoro è una prova utilizzabile?', a: 'È una questione delicata che dipende dalle circostanze, per esempio se eri presente alla conversazione e a quale scopo registri. Chiedi a chi ti assiste prima di farlo e prima di usarla.' },
-        { q: 'Entro quando posso chiedere il risarcimento?', a: `L’azione contro il datore per violazione dell’obbligo di tutela si prescrive in ${h.P.prescrizione.contrattuale} anni, quella per fatto illecito in ${h.P.prescrizione.illecito}. Una lettera di messa in mora interrompe la prescrizione e la fa ripartire.` }],
+        { q: 'Quanto deve durare il mobbing per essere riconosciuto?', a: 'La legge non fissa una durata minima. I giudici guardano se le condotte sono ripetute, protratte nel tempo e legate tra loro; un diario che copre più mesi è molto più convincente di un episodio isolato. Scrivi tutto dal primo episodio.' },
+        { q: 'Posso dimettermi per mobbing senza dare il preavviso?', a: 'Se la situazione integra una giusta causa di dimissioni non devi il preavviso e hai diritto tu all’indennità sostitutiva. Ma la giusta causa va poi provata se il datore la contesta: prepara le prove prima di dimetterti. Fatti consigliare prima.' },
+        { q: 'Registrare una conversazione al lavoro è una prova utilizzabile?', a: 'È una questione delicata che dipende dalle circostanze, per esempio se eri presente alla conversazione e a quale scopo registri. Chiedi a chi ti assiste prima di farlo e prima di usarla. Le prove scritte sono sempre più sicure: email, messaggi, ordini di servizio.' },
+        { q: 'Entro quando posso chiedere il risarcimento?', a: `L’azione contro il datore per violazione dell’obbligo di tutela si prescrive in ${h.P.prescrizione.contrattuale} anni, quella per fatto illecito in ${h.P.prescrizione.illecito}. Una lettera di messa in mora interrompe la prescrizione e la fa ripartire. Spediscila con raccomandata o PEC. Conserva la ricevuta di ritorno.` }],
     },
     en: {
       slug: 'workplace-bullying', nav: 'Bullying: evidence, time', card: 'Which evidence you already have and how long you have to act.',
@@ -82,10 +82,10 @@ const pages: PageDef[] = [
 <h2>Before going to court</h2>
 <p>A written report to the employer, or to the head of personnel, does two things: it lets them step in and it proves they knew. You can also turn to the workers’ safety representative, the union and the occupational doctor. The ${h.P.prescrizione.contrattuale}-year limitation period is long, but evidence ages fast: witnesses change jobs and messages get lost.</p>`,
       faqs: (h) => [
-        { q: 'How long must bullying last to be recognised in Italy?', a: 'Statute sets no minimum duration. Judges look at whether the acts are repeated, sustained over time and connected; a diary covering several months is far more convincing than one isolated episode.' },
-        { q: 'Can I resign because of bullying without giving notice?', a: 'If the situation amounts to just cause for resignation you owe no notice and are yourself owed pay in lieu. But just cause must then be proved if the employer disputes it: gather your evidence before resigning.' },
-        { q: 'Is a recording of a workplace conversation usable evidence?', a: 'It is a delicate question that depends on the circumstances, such as whether you took part in the conversation and why you record. Ask whoever assists you before doing it and before using it.' },
-        { q: 'Until when can I claim damages?', a: `A claim against the employer for breach of the duty of protection is time-barred after ${h.P.prescrizione.contrattuale} years, a claim in tort after ${h.P.prescrizione.illecito}. A formal letter of demand interrupts the period and restarts it.` }],
+        { q: 'How long must bullying last to be recognised in Italy?', a: 'Statute sets no minimum duration. Judges look at whether the acts are repeated, sustained over time and connected; a diary covering several months is far more convincing than one isolated episode. Write things down from the first episode. Dates matter more than adjectives.' },
+        { q: 'Can I resign because of bullying without giving notice?', a: 'If the situation amounts to just cause for resignation you owe no notice and are yourself owed pay in lieu. But just cause must then be proved if the employer disputes it: gather your evidence before resigning. Take advice first.' },
+        { q: 'Is a recording of a workplace conversation usable evidence?', a: 'It is a delicate question that depends on the circumstances, such as whether you took part in the conversation and why you record. Ask whoever assists you before doing it and before using it. Written evidence is always safer. Keep emails and messages.' },
+        { q: 'Until when can I claim damages?', a: `A claim against the employer for breach of the duty of protection is time-barred after ${h.P.prescrizione.contrattuale} years, a claim in tort after ${h.P.prescrizione.illecito}. A formal letter of demand interrupts the period and restarts it. Send it by registered post. Keep the proof of receipt.` }],
     },
   },
   {
@@ -106,10 +106,10 @@ const pages: PageDef[] = [
 <h2>Uscire prima</h2>
 <p>Puoi chiedere al datore di rinunciare al preavviso: se accetta, il rapporto finisce subito e nessuno deve nulla. Se è l’azienda a volerti fuori prima della scadenza, deve pagarti l’indennità per il periodo che manca. Negli altri contratti collettivi durate e decorrenza sono diverse: lo strumento ti chiede i giorni scritti nel tuo.</p>`; },
       faqs: () => [
-        { q: 'Durante il preavviso posso prendere ferie?', a: 'Di regola le ferie non si sovrappongono al preavviso, che serve all’azienda per sostituirti: se le prendi, il preavviso si allunga di altrettanto, salvo accordo diverso con il datore.' },
-        { q: 'Se mi ammalo durante il preavviso che cosa succede?', a: 'Nel Terziario il lavoratore dimissionario che si ammala riceve il trattamento di malattia fino alla scadenza del preavviso. In altri contratti la malattia sospende il preavviso: controlla il tuo.' },
-        { q: 'Nel periodo di prova devo dare il preavviso?', a: 'No. Durante la prova ciascuna parte può recedere senza preavviso e senza indennità, salvo che il contratto individuale preveda una durata minima della prova.' },
-        { q: 'Chi si dimette per giusta causa deve il preavviso?', a: 'No. Con una giusta causa, per esempio stipendi non pagati, ti dimetti senza preavviso ed è il datore a doverti l’indennità sostitutiva. La giusta causa va però dimostrata se viene contestata.' }],
+        { q: 'Durante il preavviso posso prendere ferie?', a: 'Di regola le ferie non si sovrappongono al preavviso, che serve all’azienda per sostituirti: se le prendi, il preavviso si allunga di altrettanto, salvo accordo diverso con il datore. Qualunque accordo diverso con l’azienda va messo per iscritto. Fallo prima di partire.' },
+        { q: 'Se mi ammalo durante il preavviso che cosa succede?', a: 'Nel Terziario il lavoratore dimissionario che si ammala riceve il trattamento di malattia fino alla scadenza del preavviso. In altri contratti la malattia sospende il preavviso: controlla il tuo. Invia il certificato come sempre e chiedi all’azienda di confermarti per iscritto l’ultimo giorno.' },
+        { q: 'Nel periodo di prova devo dare il preavviso?', a: 'No. Durante la prova ciascuna parte può recedere senza preavviso e senza indennità, salvo che il contratto individuale preveda una durata minima della prova. Leggi la clausola nella lettera di assunzione: il patto di prova vale solo se è scritto.' },
+        { q: 'Chi si dimette per giusta causa deve il preavviso?', a: 'No. Con una giusta causa, per esempio stipendi non pagati, ti dimetti senza preavviso ed è il datore a doverti l’indennità sostitutiva. La giusta causa va però dimostrata se viene contestata. Indica il motivo nel modulo telematico e conserva le prove.' }],
     },
     en: {
       slug: 'resignation-notice', nav: 'Resignation notice', card: 'Notice days under the Terziario agreement and your last working day.',
@@ -127,10 +127,10 @@ const pages: PageDef[] = [
 <h2>Leaving sooner</h2>
 <p>You can ask the employer to waive notice: if it agrees, the job ends at once and nobody owes anything. If it is the firm that wants you out before the end, it must pay you for the remaining period. Other collective agreements have different lengths and start rules: the tool asks for the days written in yours.</p>`; },
       faqs: () => [
-        { q: 'Can I take holiday during my notice period?', a: 'As a rule holiday does not overlap with notice, which exists so the firm can replace you: if you take leave, notice is extended by the same amount, unless you agree otherwise with the employer.' },
-        { q: 'What if I fall ill during notice?', a: 'Under the Terziario agreement a resigning worker who falls ill receives sick pay until the end of the notice period. In other agreements illness suspends notice: check yours.' },
-        { q: 'Do I owe notice during the probation period?', a: 'No. During probation either side may terminate without notice or compensation, unless the individual contract sets a minimum length for the trial.' },
-        { q: 'Does someone resigning for just cause owe notice?', a: 'No. With just cause, unpaid wages for example, you resign without notice and it is the employer who owes you pay in lieu. Just cause must be proved if disputed.' }],
+        { q: 'Can I take holiday during my notice period?', a: 'As a rule holiday does not overlap with notice, which exists so the firm can replace you: if you take leave, notice is extended by the same amount, unless you agree otherwise with the employer. Put any agreement in writing.' },
+        { q: 'What if I fall ill during notice?', a: 'Under the Terziario agreement a resigning worker who falls ill receives sick pay until the end of the notice period. In other agreements illness suspends notice: check yours. Send the medical certificate as usual and ask the firm to confirm your last day in writing.' },
+        { q: 'Do I owe notice during the probation period?', a: 'No. During probation either side may terminate without notice or compensation, unless the individual contract sets a minimum length for the trial. Read the clause in your hiring letter: a trial period is valid only if agreed in writing before work begins.' },
+        { q: 'Does someone resigning for just cause owe notice?', a: 'No. With just cause, unpaid wages for example, you resign without notice and it is the employer who owes you pay in lieu. Just cause must be proved if disputed. State the reason in the online resignation form and keep the evidence.' }],
     },
   },
   {
@@ -152,8 +152,8 @@ const pages: PageDef[] = [
       faqs: () => [
         { q: 'Possono licenziarmi mentre sono in malattia?', a: 'Non per la malattia, finché il comporto non è superato. Resta possibile il licenziamento per giusta causa o per un motivo economico reale che nulla ha a che vedere con l’assenza; i suoi effetti, di regola, restano sospesi fino alla guarigione.' },
         { q: 'Le ferie interrompono il comporto?', a: 'Chi è vicino al limite può chiedere di trasformare l’assenza in ferie maturate, per fermare il conteggio. Il datore deve valutare la richiesta tenendo conto del tuo interesse a conservare il posto, ma non è obbligato ad accoglierla in ogni caso.' },
-        { q: 'La malattia causata dal lavoro conta nel comporto?', a: 'Se la malattia dipende da una violazione degli obblighi di sicurezza del datore, quei giorni di regola non possono essere usati per licenziarti per superamento del comporto. Va però dimostrato il legame con il lavoro.' },
-        { q: 'Superato il comporto il licenziamento è automatico?', a: 'No. Il datore può licenziare ma deve comunicarlo per iscritto e pagare l’indennità di preavviso. Se aspetta a lungo e ti lascia riprendere il lavoro, può aver rinunciato a quel potere.' }],
+        { q: 'La malattia causata dal lavoro conta nel comporto?', a: 'Se la malattia dipende da una violazione degli obblighi di sicurezza del datore, quei giorni di regola non possono essere usati per licenziarti per superamento del comporto. Va però dimostrato il legame con il lavoro. Segnalalo per iscritto. E conserva i certificati.' },
+        { q: 'Superato il comporto il licenziamento è automatico?', a: 'No. Il datore può licenziare ma deve comunicarlo per iscritto e pagare l’indennità di preavviso. Se aspetta a lungo e ti lascia riprendere il lavoro, può aver rinunciato a quel potere. Confronta il conteggio dei giorni scritto nella lettera con il tuo.' }],
     },
     en: {
       slug: 'sick-leave-job-protection', nav: 'Sick-leave protection', card: 'How many sick days are left before your job is at risk.',
@@ -170,10 +170,10 @@ const pages: PageDef[] = [
 <h2>Pay and protection are two separate counts</h2>
 <p>INPS pays sickness benefit for at most ${h.P.malattia.maxGiorni} days in the year; the employer tops it up as the agreement provides. Job protection is a different matter. You can therefore be without benefit but with your job, during unpaid leave, or the reverse.</p>`; },
       faqs: () => [
-        { q: 'Can I be dismissed in Italy while on sick leave?', a: 'Not because of the illness, until the protected period is exceeded. Dismissal for just cause or for a genuine economic reason unrelated to the absence remains possible; its effects are normally suspended until you recover.' },
+        { q: 'Can I be dismissed in Italy while on sick leave?', a: 'Not because of the illness, until the protected period is exceeded. Dismissal for just cause or for a genuine economic reason unrelated to the absence remains possible; its effects are normally suspended until you recover. Challenge any dismissal within the time limit.' },
         { q: 'Does holiday stop the protected period running?', a: 'Someone close to the limit can ask to turn the absence into accrued holiday, to stop the count. The employer must weigh the request against your interest in keeping the job but is not bound to grant it in every case.' },
-        { q: 'Does an illness caused by work count?', a: 'If the illness stems from a breach of the employer’s safety duties, those days normally cannot be used to dismiss you for exceeding the period. The link with work has to be proved, however.' },
-        { q: 'Is dismissal automatic once the period is exceeded?', a: 'No. The employer may dismiss but must do so in writing and pay notice. If it waits a long time and lets you return to work, it may have waived that power.' }],
+        { q: 'Does an illness caused by work count?', a: 'If the illness stems from a breach of the employer’s safety duties, those days normally cannot be used to dismiss you for exceeding the period. The link with work has to be proved, however. Report it in writing as soon as you can.' },
+        { q: 'Is dismissal automatic once the period is exceeded?', a: 'No. The employer may dismiss but must do so in writing and pay notice. If it waits a long time and lets you return to work, it may have waived that power. Check the count in the letter against your own.' }],
     },
   },
   {
@@ -193,10 +193,10 @@ const pages: PageDef[] = [
 <h2>Quanto vale l’indennità che rischi</h2>
 <p>L’INPS non paga i primi ${Ml.carenza} giorni; dal quarto al ${Ml.finoGiorno}° paga il ${Ml.pct1} per cento della retribuzione media giornaliera, poi il ${h.num(Ml.pct2, 2)} per cento, per un massimo di ${Ml.maxGiorni} giorni nell’anno. Il contratto collettivo aggiunge quasi sempre un’integrazione a carico del datore, che può essere persa anch’essa. Per i dipendenti privati esistono casi di esonero dalla reperibilità fissati da un decreto ministeriale: chiedi al tuo medico se il tuo caso vi rientra, perché deve indicarlo nel certificato.</p>`; },
       faqs: (h) => [
-        { q: 'La visita fiscale può arrivare il primo giorno di malattia?', a: 'Sì. Il controllo può essere disposto fin dal primo giorno, anche più volte nello stesso periodo e anche di domenica o in un giorno festivo.' },
-        { q: 'Fuori dalle fasce posso uscire di casa?', a: `Sì, fuori dagli orari ${h.P.malattia.fasce[0][0]}-${h.P.malattia.fasce[0][1]} e ${h.P.malattia.fasce[1][0]}-${h.P.malattia.fasce[1][1]} non hai l’obbligo di restare in casa, purché ciò che fai non ritardi la guarigione: un’attività incompatibile con la malattia può costare una sanzione disciplinare.` },
-        { q: 'Cosa devo fare se non ero in casa quando è passato il medico?', a: 'Presentati alla visita ambulatoriale indicata nell’invito lasciato dal medico e porta la documentazione che giustifica l’assenza. La sanzione scatta se l’assenza resta senza giustificazione.' },
-        { q: 'Gli orari sono diversi per i dipendenti pubblici?', a: 'Dal dicembre 2023 l’INPS applica a tutti le stesse fasce. Il decreto del 2017 prevedeva per il pubblico impiego orari più lunghi, ma quella parte è stata annullata dal giudice amministrativo.' }],
+        { q: 'La visita fiscale può arrivare il primo giorno di malattia?', a: 'Sì. Il controllo può essere disposto fin dal primo giorno, anche più volte nello stesso periodo e anche di domenica o in un giorno festivo. Per questo l’indirizzo sul certificato deve essere esatto fin dal primo giorno, compreso il nome sul citofono.' },
+        { q: 'Fuori dalle fasce posso uscire di casa?', a: `Sì, fuori dagli orari ${h.P.malattia.fasce[0][0]}-${h.P.malattia.fasce[0][1]} e ${h.P.malattia.fasce[1][0]}-${h.P.malattia.fasce[1][1]} non hai l’obbligo di restare in casa, purché ciò che fai non ritardi la guarigione: un’attività incompatibile con la malattia può costare una sanzione disciplinare. Nel dubbio chiedi al medico. Il certificato stesso può porre limiti alle uscite.` },
+        { q: 'Cosa devo fare se non ero in casa quando è passato il medico?', a: 'Presentati alla visita ambulatoriale indicata nell’invito lasciato dal medico e porta la documentazione che giustifica l’assenza. La sanzione scatta se l’assenza resta senza giustificazione. Vacci anche se ritieni giustificata l’assenza: non presentarsi alla visita ambulatoriale vale come un’altra assenza. Porta anche l’invito.' },
+        { q: 'Gli orari sono diversi per i dipendenti pubblici?', a: 'Dal dicembre 2023 l’INPS applica a tutti le stesse fasce. Il decreto del 2017 prevedeva per il pubblico impiego orari più lunghi, ma quella parte è stata annullata dal giudice amministrativo. Controlla comunque le comunicazioni della tua amministrazione. Gli esoneri restano quelli del decreto.' }],
     },
     en: {
       slug: 'sick-leave-home-visit-hours', nav: 'Home-visit hours', card: 'The hours you must be home and what a missed check costs.',
@@ -213,10 +213,10 @@ const pages: PageDef[] = [
 <h2>What the benefit at risk is worth</h2>
 <p>INPS pays nothing for the first ${Ml.carenza} days; from day four to day ${Ml.finoGiorno} it pays ${Ml.pct1} per cent of average daily pay, then ${h.num(Ml.pct2, 2)} per cent, for at most ${Ml.maxGiorni} days in the year. The collective agreement almost always adds an employer top-up, which can be lost as well. For private employees a ministerial decree lists cases exempt from the availability duty: ask your doctor whether yours is one, because it must be marked on the certificate.</p>`; },
       faqs: (h) => [
-        { q: 'Can the medical check come on the first day of illness?', a: 'Yes. A check can be ordered from day one, more than once in the same period, and on a Sunday or public holiday too.' },
-        { q: 'Can I leave home outside the set hours?', a: `Yes, outside ${h.P.malattia.fasce[0][0]}:00–${h.P.malattia.fasce[0][1]}:00 and ${h.P.malattia.fasce[1][0]}:00–${h.P.malattia.fasce[1][1]}:00 you need not stay in, provided what you do does not delay recovery: an activity incompatible with the illness can bring a disciplinary sanction.` },
-        { q: 'What should I do if I was out when the doctor called?', a: 'Attend the clinic check stated in the invitation the doctor left and bring the documents that justify your absence. The penalty applies if the absence stays unjustified.' },
-        { q: 'Are the hours different for public employees?', a: 'Since December 2023 INPS has applied the same hours to everyone. The 2017 decree set longer hours for the public sector, but that part was annulled by an administrative court.' }],
+        { q: 'Can the medical check come on the first day of illness?', a: 'Yes. A check can be ordered from day one, more than once in the same period, and on a Sunday or public holiday too. That is why the address on the certificate must be right from the very first day, including the name on the doorbell.' },
+        { q: 'Can I leave home outside the set hours?', a: `Yes, outside ${h.P.malattia.fasce[0][0]}:00–${h.P.malattia.fasce[0][1]}:00 and ${h.P.malattia.fasce[1][0]}:00–${h.P.malattia.fasce[1][1]}:00 you need not stay in, provided what you do does not delay recovery: an activity incompatible with the illness can bring a disciplinary sanction. If in doubt, ask your doctor. The certificate itself may set limits on going out.` },
+        { q: 'What should I do if I was out when the doctor called?', a: 'Attend the clinic check stated in the invitation the doctor left and bring the documents that justify your absence. The penalty applies if the absence stays unjustified. Go even if you think the absence was justified: not attending the clinic check counts as a further missed check.' },
+        { q: 'Are the hours different for public employees?', a: 'Since December 2023 INPS has applied the same hours to everyone. The 2017 decree set longer hours for the public sector, but that part was annulled by an administrative court. Check your administration’s current notice. The exemptions for public employees remain those in that decree.' }],
     },
   },
   {
@@ -236,10 +236,10 @@ const pages: PageDef[] = [
 <h2>Straordinario non pagato</h2>
 <p>Le ore straordinarie devono risultare in busta paga con la loro maggiorazione, oppure essere compensate con riposi se il contratto lo consente. Annota ogni giorno l’orario di entrata e di uscita: in caso di lite spetta a te provare le ore fatte. I crediti di retribuzione si prescrivono in cinque anni.</p>`; },
       faqs: (h) => [
-        { q: 'Quante ore si possono lavorare al massimo in un giorno?', a: 'La legge non fissa un tetto giornaliero diretto ma un riposo minimo di undici ore consecutive ogni ventiquattro: il resto è il massimo teorico, comprese le pause. I contratti collettivi fissano di solito limiti più bassi.' },
-        { q: 'Il part-time può fare straordinari?', a: 'Nel part-time le ore oltre l’orario concordato ma entro il tempo pieno si chiamano lavoro supplementare e hanno regole e maggiorazioni proprie; lo straordinario comincia oltre l’orario normale del tempo pieno.' },
-        { q: 'I quadri e i dirigenti hanno gli stessi limiti?', a: `I limiti di orario non si applicano ai dirigenti e a chi ha potere di decisione autonomo sul proprio tempo di lavoro. Per i quadri vale di regola il limite medio di ${h.P.orario.mediaMax} ore, salvo deroghe del contratto.` },
-        { q: 'Dove trovo le maggiorazioni del mio contratto?', a: 'Nell’articolo del contratto collettivo dedicato al lavoro straordinario. Qui riportiamo solo quelle del Terziario, di cui abbiamo letto il testo; per gli altri contratti non pubblichiamo percentuali che non abbiamo verificato.' }],
+        { q: 'Quante ore si possono lavorare al massimo in un giorno?', a: 'La legge non fissa un tetto giornaliero diretto ma un riposo minimo di undici ore consecutive ogni ventiquattro: il resto è il massimo teorico, comprese le pause. I contratti collettivi fissano di solito limiti più bassi. Oltre sei ore spetta una pausa.' },
+        { q: 'Il part-time può fare straordinari?', a: 'Nel part-time le ore oltre l’orario concordato ma entro il tempo pieno si chiamano lavoro supplementare e hanno regole e maggiorazioni proprie; lo straordinario comincia oltre l’orario normale del tempo pieno. Controlla il contratto individuale: oltre i limiti concordati serve il tuo consenso.' },
+        { q: 'I quadri e i dirigenti hanno gli stessi limiti?', a: `I limiti di orario non si applicano ai dirigenti e a chi ha potere di decisione autonomo sul proprio tempo di lavoro. Per i quadri vale di regola il limite medio di ${h.P.orario.mediaMax} ore, salvo deroghe del contratto. La categoria è nel contratto.` },
+        { q: 'Dove trovo le maggiorazioni del mio contratto?', a: 'Nell’articolo del contratto collettivo dedicato al lavoro straordinario. Qui riportiamo solo quelle del Terziario, di cui abbiamo letto il testo; per gli altri contratti non pubblichiamo percentuali che non abbiamo verificato. La busta paga indica il contratto applicato. Parti da lì per cercarlo.' }],
     },
     en: {
       slug: 'overtime-limits', nav: 'Overtime: limits', card: 'The 48-hour average and the 250 hours a year: are you inside them.',
@@ -256,10 +256,10 @@ const pages: PageDef[] = [
 <h2>Unpaid overtime</h2>
 <p>Overtime hours must appear on your payslip with their premium, or be offset by time off if the agreement allows. Note your start and finish times every day: in a dispute it is for you to prove the hours worked. Pay claims are time-barred after five years.</p>`; },
       faqs: (h) => [
-        { q: 'What is the maximum working day in Italy?', a: 'Statute sets no direct daily cap but a minimum rest of eleven consecutive hours in every twenty-four: the remainder is the theoretical maximum, breaks included. Collective agreements usually set lower limits.' },
-        { q: 'Can part-time employees do overtime?', a: 'In part-time work, hours beyond the agreed schedule but within full-time hours are called supplementary work and have their own rules and premiums; overtime begins beyond normal full-time hours.' },
-        { q: 'Do managers have the same limits?', a: `Working-time limits do not apply to executives and to people with autonomous control over their own working time. Middle managers (quadri) are normally covered by the ${h.P.orario.mediaMax}-hour average, unless the agreement derogates.` },
-        { q: 'Where do I find the premiums in my agreement?', a: 'In the article of the collective agreement on overtime work. We give only those of the Terziario agreement, whose text we read; for other agreements we publish no percentages we have not verified.' }],
+        { q: 'What is the maximum working day in Italy?', a: 'Statute sets no direct daily cap but a minimum rest of eleven consecutive hours in every twenty-four: the remainder is the theoretical maximum, breaks included. Collective agreements usually set lower limits. A mandatory break applies once the working day exceeds six hours.' },
+        { q: 'Can part-time employees do overtime?', a: 'In part-time work, hours beyond the agreed schedule but within full-time hours are called supplementary work and have their own rules and premiums; overtime begins beyond normal full-time hours. Check your individual contract: supplementary work beyond the agreed limits needs your consent.' },
+        { q: 'Do managers have the same limits?', a: `Working-time limits do not apply to executives and to people with autonomous control over their own working time. Middle managers (quadri) are normally covered by the ${h.P.orario.mediaMax}-hour average, unless the agreement derogates. Your contract states your category. It also says which collective agreement applies to you.` },
+        { q: 'Where do I find the premiums in my agreement?', a: 'In the article of the collective agreement on overtime work. We give only those of the Terziario agreement, whose text we read; for other agreements we publish no percentages we have not verified. Your payslip names the agreement that applies to you.' }],
     },
   },
 ];

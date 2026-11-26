@@ -16,7 +16,7 @@ const en: typeof it = {
   asOf: 'Rules in force in', lastUpdated: 'statutes reread on',
   footerValidated: 'Sources: statutes read on normattiva.it, INPS circulars and messages, the Terziario collective agreement; cited on every page',
   footerBrowser: 'No sign-up · no email or phone number · worked out in your browser · free',
-  footerDisclaimer: 'Independent site published by Radif Partners. Not a public body, a trade union, an advice centre or a law firm, and it refers you to no professional. Dates and amounts are worked out from the statutes and agreements we read, but they are not advice on your case: before a deadline, get assistance.',
+  footerDisclaimer: 'Independent site published by Radif Partners. Not a public body, a trade union, an advice centre or a law firm, and it refers you to no professional. Dates and amounts are worked out from the statutes and agreements we read, but this does not replace advice on your own case: before a deadline, get assistance.',
   footerPopular: '', notFound: 'This page does not exist.',
 };
 export function t(lang: Locale) { return lang === 'en' ? en : it; }

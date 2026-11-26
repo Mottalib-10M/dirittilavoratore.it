@@ -19,10 +19,10 @@ const pages: PageDef[] = [
 <h2>La domanda</h2>
 <p>La domanda si presenta all’INPS in via telematica prima dell’inizio del congedo, con il certificato medico di gravidanza trasmesso dal medico. Dopo la nascita va comunicata la data del parto entro trenta giorni. Per le dipendenti l’indennità è di regola anticipata dal datore in busta paga.</p>`,
       faqs: (h) => [
-        { q: 'Posso rinunciare alla maternità obbligatoria e continuare a lavorare?', a: 'No. È un divieto di adibire al lavoro posto a tutela della salute: puoi solo spostare i cinque mesi verso il dopo parto, con le attestazioni mediche richieste.' },
-        { q: 'Se il parto avviene prima della data presunta perdo dei giorni?', a: 'No. I giorni non goduti prima del parto si aggiungono al periodo successivo, anche se in questo modo il congedo supera complessivamente i cinque mesi.' },
-        { q: `L’indennità dell’${h.P.maternita.pct} per cento si calcola sul netto?`, a: 'No, sulla retribuzione media giornaliera lorda del mese precedente l’inizio del congedo, secondo le regole dell’INPS. La cifra dello strumento è una stima sulla retribuzione mensile che inserisci.' },
-        { q: 'Durante la maternità maturo ferie e anzianità?', a: 'Sì. Il congedo di maternità è computato nell’anzianità di servizio a tutti gli effetti, compresi quelli relativi alla tredicesima e alle ferie.' }],
+        { q: 'Posso rinunciare alla maternità obbligatoria e continuare a lavorare?', a: 'No. È un divieto di adibire al lavoro posto a tutela della salute: puoi solo spostare i cinque mesi verso il dopo parto, con le attestazioni mediche richieste. Il datore che ti fa lavorare nel periodo vietato commette un reato, anche se eri d’accordo.' },
+        { q: 'Se il parto avviene prima della data presunta perdo dei giorni?', a: 'No. I giorni non goduti prima del parto si aggiungono al periodo successivo, anche se in questo modo il congedo supera complessivamente i cinque mesi. Vale anche per un parto molto prematuro: tutto il periodo non goduto prima si sposta dopo la nascita.' },
+        { q: `L’indennità dell’${h.P.maternita.pct} per cento si calcola sul netto?`, a: 'No, sulla retribuzione media giornaliera lorda del mese precedente l’inizio del congedo, secondo le regole dell’INPS. La cifra dello strumento è una stima sulla retribuzione mensile che inserisci. La busta paga del mese precedente il congedo è la guida migliore.' },
+        { q: 'Durante la maternità maturo ferie e anzianità?', a: 'Sì. Il congedo di maternità è computato nell’anzianità di servizio a tutti gli effetti, compresi quelli relativi alla tredicesima e alle ferie. I mesi di congedo valgono come lavoro anche per la progressione di carriera: uno scatto legato all’anzianità non viene rinviato dall’assenza.' }],
     },
     en: {
       slug: 'compulsory-maternity-leave', nav: 'Maternity leave', card: 'Start and end dates of the five months, and the allowance.',
@@ -39,10 +39,10 @@ const pages: PageDef[] = [
 <h2>The application</h2>
 <p>You apply to INPS online before leave starts, with the pregnancy certificate sent by the doctor. After the birth you must report the date of birth within thirty days. For employees the allowance is normally advanced by the employer through payroll.</p>`,
       faqs: (h) => [
-        { q: 'Can I waive compulsory maternity leave in Italy and keep working?', a: 'No. It is a ban on work imposed to protect health: you can only shift the five months towards after the birth, with the medical certificates required.' },
-        { q: 'If the baby comes before the due date, do I lose days?', a: 'No. Days not taken before the birth are added to the period after it, even if leave then exceeds five months in total.' },
-        { q: `Is the ${h.P.maternita.pct} per cent allowance based on net pay?`, a: 'No, on average gross daily pay in the month before leave starts, under INPS rules. The tool’s figure is an estimate on the monthly pay you enter.' },
-        { q: 'Do holiday and seniority accrue during maternity leave?', a: 'Yes. Maternity leave counts in full towards length of service, including for the 13th month and holiday.' }],
+        { q: 'Can I waive compulsory maternity leave in Italy and keep working?', a: 'No. It is a ban on work imposed to protect health: you can only shift the five months towards after the birth, with the medical certificates required. An employer who puts you to work during the banned period commits an offence, even if you agreed.' },
+        { q: 'If the baby comes before the due date, do I lose days?', a: 'No. Days not taken before the birth are added to the period after it, even if leave then exceeds five months in total. This holds for a very premature birth too: the whole period you did not use before is moved to after the birth, when the baby most needs you.' },
+        { q: `Is the ${h.P.maternita.pct} per cent allowance based on net pay?`, a: 'No, on average gross daily pay in the month before leave starts, under INPS rules. The tool’s figure is an estimate on the monthly pay you enter. Your payslip for the month before leave is the best guide to the real base INPS will use.' },
+        { q: 'Do holiday and seniority accrue during maternity leave?', a: 'Yes. Maternity leave counts in full towards length of service, including for the 13th month and holiday. The months of leave are treated as time worked for career progression too, so a pay rise or grade linked to seniority is not pushed back by the absence.' }],
     },
   },
   {
@@ -62,10 +62,10 @@ const pages: PageDef[] = [
 <h2>Genitore solo</h2>
 <p>È genitore solo chi non può contare sull’altro: per morte, abbandono, mancato riconoscimento del figlio o affidamento esclusivo. In questi casi il limite individuale sale a ${Pp.solo} mesi. Con l’affidamento esclusivo spetta al genitore affidatario anche il congedo indennizzato riconosciuto complessivamente alla coppia.</p>`; },
       faqs: (h) => [
-        { q: 'Maternità facoltativa e congedo parentale sono la stessa cosa?', a: 'Sì. « Maternità facoltativa » è il vecchio nome; la legge parla di congedo parentale, e spetta alla madre come al padre.' },
-        { q: 'Posso prendere il congedo parentale mentre l’altro genitore non lavora?', a: 'Sì. Il diritto di ciascun genitore non dipende dalla condizione lavorativa dell’altro: spetta anche se l’altro è disoccupato, autonomo o casalingo.' },
-        { q: 'I due genitori possono prenderlo nello stesso periodo?', a: `Sì, anche contemporaneamente. Conta solo che ciascuno resti nel proprio limite e che insieme non superiate ${h.P.parentale.coppia} mesi, o ${h.P.parentale.coppiaBonus} con il mese in più del padre.` },
-        { q: 'Con due gemelli i mesi raddoppiano?', a: 'Sì. Il congedo parentale spetta per ogni bambino: con un parto gemellare ogni genitore ha i propri mesi per ciascun figlio.' }],
+        { q: 'Maternità facoltativa e congedo parentale sono la stessa cosa?', a: 'Sì. « Maternità facoltativa » è il vecchio nome; la legge parla di congedo parentale, e spetta alla madre come al padre. La madre può iniziarlo subito dopo il congedo obbligatorio; il padre dalla nascita del figlio, anche mentre la madre è ancora in maternità.' },
+        { q: 'Posso prendere il congedo parentale mentre l’altro genitore non lavora?', a: 'Sì. Il diritto di ciascun genitore non dipende dalla condizione lavorativa dell’altro: spetta anche se l’altro è disoccupato, autonomo o casalingo. I limiti di durata si contano invece insieme, per i due genitori, quando entrambi sono lavoratori dipendenti con diritto al congedo.' },
+        { q: 'I due genitori possono prenderlo nello stesso periodo?', a: `Sì, anche contemporaneamente. Conta solo che ciascuno resti nel proprio limite e che insieme non superiate ${h.P.parentale.coppia} mesi, o ${h.P.parentale.coppiaBonus} con il mese in più del padre. I giorni presi insieme si contano due volte sul totale della coppia. Controllate prima il saldo.` },
+        { q: 'Con due gemelli i mesi raddoppiano?', a: 'Sì. Il congedo parentale spetta per ogni bambino: con un parto gemellare ogni genitore ha i propri mesi per ciascun figlio. Lo stesso vale per l’adozione o l’affidamento di più minori: ogni bambino apre il proprio diritto, contato dal suo ingresso in famiglia.' }],
     },
     en: {
       slug: 'optional-maternity-leave', nav: 'Optional leave: months', card: 'How many months are left for the mother, the father and the couple.',
@@ -82,10 +82,10 @@ const pages: PageDef[] = [
 <h2>Single parent</h2>
 <p>A single parent is one who cannot rely on the other: because of death, abandonment, non-recognition of the child or sole custody. In those cases the individual limit rises to ${Pp.solo} months. With sole custody, the custodial parent also gets the paid leave granted to the couple as a whole.</p>`; },
       faqs: (h) => [
-        { q: 'Are optional maternity leave and parental leave the same thing in Italy?', a: 'Yes. “Maternità facoltativa” is the old name; the statute speaks of parental leave, and it belongs to the mother and the father alike.' },
-        { q: 'Can I take parental leave while the other parent is not working?', a: 'Yes. Each parent’s right does not depend on the other’s work status: it applies even if the other is unemployed, self-employed or at home.' },
-        { q: 'Can both parents take it at the same time?', a: `Yes, even simultaneously. What matters is that each stays within their own limit and that together you do not exceed ${h.P.parentale.coppia} months, or ${h.P.parentale.coppiaBonus} with the father’s extra month.` },
-        { q: 'With twins, do the months double?', a: 'Yes. Parental leave is granted per child: with twins each parent has their own months for each child.' }],
+        { q: 'Are optional maternity leave and parental leave the same thing in Italy?', a: 'Yes. “Maternità facoltativa” is the old name; the statute speaks of parental leave, and it belongs to the mother and the father alike. The mother can start it right after compulsory leave; the father from the birth of the child, even while the mother is still on maternity leave.' },
+        { q: 'Can I take parental leave while the other parent is not working?', a: 'Yes. Each parent’s right does not depend on the other’s work status: it applies even if the other is unemployed, self-employed or at home. The only exception concerns the limits themselves, which are counted for the two parents together when both are employees.' },
+        { q: 'Can both parents take it at the same time?', a: `Yes, even simultaneously. What matters is that each stays within their own limit and that together you do not exceed ${h.P.parentale.coppia} months, or ${h.P.parentale.coppiaBonus} with the father’s extra month. Days taken together are counted twice against the couple’s total. Check the couple’s balance first.` },
+        { q: 'With twins, do the months double?', a: 'Yes. Parental leave is granted per child: with twins each parent has their own months for each child. The same holds for adoption or fostering of more than one child: each child opens its own entitlement, counted from the child’s arrival in the family.' }],
     },
   },
   {
@@ -105,10 +105,10 @@ const pages: PageDef[] = [
 <h2>La soglia di reddito</h2>
 <p>Per i mesi oltre i ${Pp.mesiIndennizzati} conta il reddito individuale, non quello familiare, determinato con i criteri usati per l’integrazione al minimo delle pensioni. Il trattamento minimo del 2026 è fissato in via provvisoria in ${h.eur(Pp.trattamentoMinimoAnnuo, 2)} l’anno dalla circolare INPS di dicembre 2025.</p>`; },
       faqs: (h) => [
-        { q: 'Il congedo parentale all’80 per cento spetta anche al padre?', a: `Sì. I mesi all’${h.P.parentale.pctAlto} per cento sono in alternativa tra i genitori: possono usarli tutti la madre, tutti il padre, oppure dividerli, fino al totale di ${h.P.parentale.mesi80}.` },
-        { q: 'Dopo i 6 anni del figlio il congedo è ancora pagato?', a: `Sì, al ${h.P.parentale.pctBase} per cento, se non hai esaurito i ${h.P.parentale.mesiIndennizzati} mesi indennizzati della coppia. È la maggiorazione all’${h.P.parentale.pctAlto} per cento a valere solo entro il sesto anno.` },
-        { q: 'Durante il congedo parentale maturo tredicesima e ferie?', a: 'I periodi di congedo parentale sono computati nell’anzianità di servizio e non comportano riduzione di ferie, riposi e tredicesima, salvo gli emolumenti accessori legati alla presenza.' },
-        { q: 'Come chiedo il congedo parentale?', a: 'Con la domanda telematica all’INPS prima dell’inizio del periodo e avvisando il datore con il preavviso previsto dal contratto collettivo. Per i periodi a ore le modalità sono nel contratto.' }],
+        { q: 'Il congedo parentale all’80 per cento spetta anche al padre?', a: `Sì. I mesi all’${h.P.parentale.pctAlto} per cento sono in alternativa tra i genitori: possono usarli tutti la madre, tutti il padre, oppure dividerli, fino al totale di ${h.P.parentale.mesi80}. L’INPS li conta sul bambino, non su ciascun genitore: controlla nel fascicolo quanti ne restano.` },
+        { q: 'Dopo i 6 anni del figlio il congedo è ancora pagato?', a: `Sì, al ${h.P.parentale.pctBase} per cento, se non hai esaurito i ${h.P.parentale.mesiIndennizzati} mesi indennizzati della coppia. È la maggiorazione all’${h.P.parentale.pctAlto} per cento a valere solo entro il sesto anno. Prima di fare domanda verifica nel fascicolo INPS i mesi indennizzati che restano.` },
+        { q: 'Durante il congedo parentale maturo tredicesima e ferie?', a: 'I periodi di congedo parentale sono computati nell’anzianità di servizio e non comportano riduzione di ferie, riposi e tredicesima, salvo gli emolumenti accessori legati alla presenza. Il contratto collettivo può essere più favorevole, mai meno della legge. Chiedi come comparirà in busta paga.' },
+        { q: 'Come chiedo il congedo parentale?', a: 'Con la domanda telematica all’INPS prima dell’inizio del periodo e avvisando il datore con il preavviso previsto dal contratto collettivo. Per i periodi a ore le modalità sono nel contratto. Conserva la ricevuta dell’INPS e dai una copia al datore di lavoro.' }],
     },
     en: {
       slug: 'parental-leave-pay', nav: 'Parental leave: pay', card: 'Whether your next month is paid at 80%, 30% or not at all.',
@@ -125,10 +125,10 @@ const pages: PageDef[] = [
 <h2>The income threshold</h2>
 <p>For months beyond the ${Pp.mesiIndennizzati}, what counts is individual income, not household income, determined by the criteria used for minimum-pension supplements. The 2026 minimum pension is provisionally set at ${h.eur(Pp.trattamentoMinimoAnnuo, 2)} a year by the INPS circular of December 2025.</p>`; },
       faqs: (h) => [
-        { q: 'Is parental leave at 80 per cent available to the father too?', a: `Yes. The months at ${h.P.parentale.pctAlto} per cent are shared between the parents: the mother can use them all, the father can, or they can split them, up to the total of ${h.P.parentale.mesi80}.` },
-        { q: 'Is leave still paid after the child turns six?', a: `Yes, at ${h.P.parentale.pctBase} per cent, if the couple’s ${h.P.parentale.mesiIndennizzati} paid months are not used up. It is the ${h.P.parentale.pctAlto} per cent uplift that applies only before the sixth year.` },
-        { q: 'Do the 13th month and holiday accrue during parental leave?', a: 'Periods of parental leave count towards length of service and do not reduce holiday, rest days or the 13th month, except for extras tied to actual attendance.' },
-        { q: 'How do I apply for parental leave in Italy?', a: 'By online application to INPS before the period starts, and by telling your employer with the notice your collective agreement requires. For hourly leave the arrangements are in the agreement.' }],
+        { q: 'Is parental leave at 80 per cent available to the father too?', a: `Yes. The months at ${h.P.parentale.pctAlto} per cent are shared between the parents: the mother can use them all, the father can, or they can split them, up to the total of ${h.P.parentale.mesi80}. INPS counts them on the child, not on each parent.` },
+        { q: 'Is leave still paid after the child turns six?', a: `Yes, at ${h.P.parentale.pctBase} per cent, if the couple’s ${h.P.parentale.mesiIndennizzati} paid months are not used up. It is the ${h.P.parentale.pctAlto} per cent uplift that applies only before the sixth year. Check your remaining paid months in your INPS file before you apply.` },
+        { q: 'Do the 13th month and holiday accrue during parental leave?', a: 'Periods of parental leave count towards length of service and do not reduce holiday, rest days or the 13th month, except for extras tied to actual attendance. Your collective agreement may be more generous, never less. Ask the personnel office how your payslip will show the leave.' },
+        { q: 'How do I apply for parental leave in Italy?', a: 'By online application to INPS before the period starts, and by telling your employer with the notice your collective agreement requires. For hourly leave the arrangements are in the agreement. Keep the INPS receipt and give your employer a copy.' }],
     },
   },
   {
@@ -148,10 +148,10 @@ const pages: PageDef[] = [
 <h2>Il datore non può dire di no</h2>
 <p>Il congedo di paternità è un diritto e non richiede autorizzazione: il datore che lo ostacola rischia una sanzione amministrativa. Durante il congedo e fino al compimento di un anno di età del bambino il padre che ne ha fruito è protetto dal licenziamento, con regole analoghe a quelle della madre.</p>`; },
       faqs: (h) => [
-        { q: 'Il congedo di paternità spetta anche se non siamo sposati?', a: 'Sì. Spetta al padre lavoratore dipendente in quanto tale: non conta se i genitori sono sposati o conviventi.' },
-        { q: 'Posso prendere i giorni prima della nascita?', a: `Sì, a partire dai ${h.P.paternita.mesiPrima} mesi precedenti la data presunta del parto, per esempio per assistere la madre nelle ultime settimane.` },
-        { q: 'Chi paga il congedo di paternità?', a: `L’indennità, pari al ${h.P.paternita.pct} per cento della retribuzione, è a carico dell’INPS e di regola è anticipata dal datore in busta paga.` },
-        { q: 'Con un’adozione il congedo di paternità spetta?', a: 'Sì, il congedo spetta anche al padre adottivo o affidatario; i termini si contano dall’ingresso del minore in famiglia o in Italia, secondo il tipo di adozione.' }],
+        { q: 'Il congedo di paternità spetta anche se non siamo sposati?', a: 'Sì. Spetta al padre lavoratore dipendente in quanto tale: non conta se i genitori sono sposati o conviventi. Serve il riconoscimento legale del figlio. Il diritto esiste anche quando la madre non lavora o è una lavoratrice autonoma. Conta essere il padre.' },
+        { q: 'Posso prendere i giorni prima della nascita?', a: `Sì, a partire dai ${h.P.paternita.mesiPrima} mesi precedenti la data presunta del parto, per esempio per assistere la madre nelle ultime settimane. Manda la comunicazione scritta in tempo, sulla data presunta; se il parto anticipa, avvisa il datore appena possibile. Tieni copia dell’avviso.` },
+        { q: 'Chi paga il congedo di paternità?', a: `L’indennità, pari al ${h.P.paternita.pct} per cento della retribuzione, è a carico dell’INPS e di regola è anticipata dal datore in busta paga. In busta paga i giorni compaiono come voce a parte: non riducono le ferie e contano per intero nell’anzianità di servizio.` },
+        { q: 'Con un’adozione il congedo di paternità spetta?', a: 'Sì, il congedo spetta anche al padre adottivo o affidatario; i termini si contano dall’ingresso del minore in famiglia o in Italia, secondo il tipo di adozione. Chiedi all’INPS quale data vale nel tuo caso prima di scegliere i giorni.' }],
     },
     en: {
       slug: 'paternity-leave', nav: 'Paternity leave', card: 'The ten days at 100%: from when to when you can take them.',
@@ -168,10 +168,10 @@ const pages: PageDef[] = [
 <h2>The employer cannot say no</h2>
 <p>Paternity leave is a right and needs no authorisation: an employer who obstructs it risks an administrative fine. During the leave and until the child’s first birthday a father who has taken it is protected against dismissal, under rules similar to the mother’s.</p>`; },
       faqs: (h) => [
-        { q: 'Is paternity leave available in Italy if we are not married?', a: 'Yes. It belongs to the employed father as such: whether the parents are married or cohabiting is irrelevant.' },
-        { q: 'Can I take the days before the birth?', a: `Yes, from ${h.P.paternita.mesiPrima} months before the due date, for example to support the mother in the last weeks.` },
-        { q: 'Who pays paternity leave?', a: `The allowance, equal to ${h.P.paternita.pct} per cent of pay, is borne by INPS and normally advanced by the employer through payroll.` },
-        { q: 'Does paternity leave apply to adoption?', a: 'Yes, it also goes to an adoptive or foster father; the time limits run from the child’s arrival in the family or in Italy, depending on the kind of adoption.' }],
+        { q: 'Is paternity leave available in Italy if we are not married?', a: 'Yes. It belongs to the employed father as such: whether the parents are married or cohabiting is irrelevant. What is needed is legal recognition of the child. The right also exists when the mother does not work or is self-employed.' },
+        { q: 'Can I take the days before the birth?', a: `Yes, from ${h.P.paternita.mesiPrima} months before the due date, for example to support the mother in the last weeks. Give the written notice in time, based on the due date; if the birth comes early, tell the employer as soon as possible.` },
+        { q: 'Who pays paternity leave?', a: `The allowance, equal to ${h.P.paternita.pct} per cent of pay, is borne by INPS and normally advanced by the employer through payroll. On your payslip the days appear as a separate item; they do not reduce your holiday and they count in full towards length of service.` },
+        { q: 'Does paternity leave apply to adoption?', a: 'Yes, it also goes to an adoptive or foster father; the time limits run from the child’s arrival in the family or in Italy, depending on the kind of adoption. Ask INPS which date applies in your case before you choose the days.' }],
     },
   },
   {
@@ -191,10 +191,10 @@ const pages: PageDef[] = [
 <h2>Nessun controllo a domicilio</h2>
 <p>A questo congedo non si applicano le regole sulle visite di controllo previste per la malattia del lavoratore: non ci sono fasce di reperibilità da rispettare. Il datore può però chiederti una dichiarazione che l’altro genitore non è in congedo negli stessi giorni per lo stesso motivo.</p>`; },
       faqs: (h) => [
-        { q: 'Il congedo per malattia del figlio è pagato?', a: 'La legge non prevede retribuzione per i dipendenti privati; alcuni contratti collettivi riconoscono giorni retribuiti. Nel pubblico impiego una parte dei giorni è pagata nei primi anni di vita del bambino.' },
-        { q: 'Serve il certificato anche per un solo giorno?', a: 'Sì. Ogni assenza va coperta dal certificato del pediatra o del medico del Servizio sanitario, trasmesso per via telematica all’INPS.' },
-        { q: 'Questi giorni riducono le ferie?', a: 'I periodi di congedo contano nell’anzianità di servizio ma non fanno maturare ferie e tredicesima per i giorni di assenza. Non consumano le ferie già maturate.' },
-        { q: 'Dopo i 14 anni del figlio non ho più nessun congedo?', a: `Il congedo per malattia del figlio finisce ai ${h.P.figlioMalato.etaMax} anni. Restano i permessi per grave infermità di un familiare e, se c’è una disabilità grave riconosciuta, quelli della legge 104.` }],
+        { q: 'Il congedo per malattia del figlio è pagato?', a: 'La legge non prevede retribuzione per i dipendenti privati; alcuni contratti collettivi riconoscono giorni retribuiti. Nel pubblico impiego una parte dei giorni è pagata nei primi anni di vita del bambino. Chiedi all’ufficio del personale quale regola prevede il tuo contratto prima di prendere i giorni.' },
+        { q: 'Serve il certificato anche per un solo giorno?', a: 'Sì. Ogni assenza va coperta dal certificato del pediatra o del medico del Servizio sanitario, trasmesso per via telematica all’INPS. Il medico lo invia in via telematica e l’INPS lo inoltra al datore: tu devi solo avvisare l’azienda dell’assenza e del motivo.' },
+        { q: 'Questi giorni riducono le ferie?', a: 'I periodi di congedo contano nell’anzianità di servizio ma non fanno maturare ferie e tredicesima per i giorni di assenza. Non consumano le ferie già maturate. Sono distinti anche dalla tua malattia e dal congedo parentale: un’assenza non si scala dall’altra.' },
+        { q: 'Dopo i 14 anni del figlio non ho più nessun congedo?', a: `Il congedo per malattia del figlio finisce ai ${h.P.figlioMalato.etaMax} anni. Restano i permessi per grave infermità di un familiare e, se c’è una disabilità grave riconosciuta, quelli della legge 104. Alcuni contratti collettivi aggiungono giorni, pagati o no, per esigenze familiari.` }],
     },
     en: {
       slug: 'sick-child-leave', nav: 'Sick-child leave', card: 'How many days you can be off when your child is ill.',
@@ -211,10 +211,10 @@ const pages: PageDef[] = [
 <h2>No home checks</h2>
 <p>The rules on medical checks for a worker’s own illness do not apply to this leave: there are no availability hours to keep. The employer may, however, ask for a declaration that the other parent is not on leave on the same days for the same reason.</p>`; },
       faqs: (h) => [
-        { q: 'Is sick-child leave paid in Italy?', a: 'Statute provides no pay for private employees; some collective agreements grant paid days. In the public sector some days are paid in the child’s first years.' },
-        { q: 'Do I need a certificate even for one day?', a: 'Yes. Every absence must be covered by a certificate from the paediatrician or National Health Service doctor, sent electronically to INPS.' },
-        { q: 'Do these days reduce my holiday?', a: 'Leave periods count towards length of service but earn no holiday or 13th month for the days of absence. They do not use up holiday already accrued.' },
-        { q: 'Is there no leave at all once the child is 14?', a: `Sick-child leave ends at ${h.P.figlioMalato.etaMax}. What remains is leave for a relative’s serious illness and, where a severe disability is recognised, Law 104 leave.` }],
+        { q: 'Is sick-child leave paid in Italy?', a: 'Statute provides no pay for private employees; some collective agreements grant paid days. In the public sector some days are paid in the child’s first years. Ask your personnel office which rule your agreement contains before you take the days.' },
+        { q: 'Do I need a certificate even for one day?', a: 'Yes. Every absence must be covered by a certificate from the paediatrician or National Health Service doctor, sent electronically to INPS. The doctor sends it online and INPS forwards it to your employer; you only need to tell the firm that you are absent and why.' },
+        { q: 'Do these days reduce my holiday?', a: 'Leave periods count towards length of service but earn no holiday or 13th month for the days of absence. They do not use up holiday already accrued. They are also separate from your own sick leave and from parental leave.' },
+        { q: 'Is there no leave at all once the child is 14?', a: `Sick-child leave ends at ${h.P.figlioMalato.etaMax}. What remains is leave for a relative’s serious illness and, where a severe disability is recognised, Law 104 leave. Some collective agreements add paid or unpaid days for family needs. Read the chapter on leave in yours.` }],
     },
   },
 ];

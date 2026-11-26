@@ -19,10 +19,10 @@ const pages: PageDef[] = [
 <h2>Chi non ne ha diritto</h2>
 <p>Nel Terziario è escluso chi è ancora in periodo di prova. Il matrimonio solo religioso, senza effetti civili, in genere non dà diritto al congedo, perché manca il documento da esibire. Il congedo non si somma alle ferie già fissate: se le nozze cadono durante le ferie, chiedi per tempo di spostarle.</p>`; },
       faqs: (h) => [
-        { q: 'Entro quando devo chiedere il congedo matrimoniale?', a: 'Il contratto del Terziario non fissa un termine di preavviso, ma lega la concessione alle esigenze dell’azienda: conviene chiederlo per iscritto con qualche settimana di anticipo. Altri contratti indicano un preavviso preciso.' },
-        { q: 'Posso prendere il congedo matrimoniale mesi dopo le nozze?', a: 'Di regola no: il congedo è collegato alla celebrazione. Uno spostamento breve può essere concordato con il datore, ma va chiesto prima.' },
-        { q: 'L’assegno INPS per congedo matrimoniale spetta agli impiegati?', a: `No. L’assegno di ${h.P.matrimonioInps.giorni} giorni riguarda alcuni operai e apprendisti dell’industria, dell’artigianato e delle cooperative. Agli impiegati la retribuzione del congedo è pagata dal datore secondo il contratto.` },
-        { q: 'Durante il congedo matrimoniale maturo ferie e tredicesima?', a: 'Nel Terziario sì: il lavoratore è considerato in attività di servizio a ogni effetto. Verifica la regola corrispondente se il tuo contratto è un altro.' }],
+        { q: 'Entro quando devo chiedere il congedo matrimoniale?', a: 'Il contratto del Terziario non fissa un termine di preavviso, ma lega la concessione alle esigenze dell’azienda: conviene chiederlo per iscritto con qualche settimana di anticipo. Altri contratti indicano un preavviso preciso. Allega alla richiesta la data della cerimonia. E conservane una copia.' },
+        { q: 'Posso prendere il congedo matrimoniale mesi dopo le nozze?', a: 'Di regola no: il congedo è collegato alla celebrazione. Uno spostamento breve può essere concordato con il datore, ma va chiesto prima. Se è l’azienda a chiederti di rinviare per ragioni organizzative reali, fatti confermare per iscritto le nuove date.' },
+        { q: 'L’assegno INPS per congedo matrimoniale spetta agli impiegati?', a: `No. L’assegno di ${h.P.matrimonioInps.giorni} giorni riguarda alcuni operai e apprendisti dell’industria, dell’artigianato e delle cooperative. Agli impiegati la retribuzione del congedo è pagata dal datore secondo il contratto. La scheda dell’INPS elenca i settori interessati e i documenti da presentare.` },
+        { q: 'Durante il congedo matrimoniale maturo ferie e tredicesima?', a: 'Nel Terziario sì: il lavoratore è considerato in attività di servizio a ogni effetto. Verifica la regola corrispondente se il tuo contratto è un altro. Il congedo non consuma le ferie: è un diritto distinto, che si aggiunge ai giorni già maturati.' }],
     },
     en: {
       slug: 'marriage-leave', nav: 'Marriage leave', card: 'How many days you get to marry and when they start.',
@@ -39,10 +39,10 @@ const pages: PageDef[] = [
 <h2>Who is not entitled</h2>
 <p>Under the Terziario agreement someone still on probation is excluded. A purely religious wedding with no civil effects generally gives no right to the leave, because there is no document to show. The leave does not add to holiday already booked: if the wedding falls during your holiday, ask in good time to move it.</p>`; },
       faqs: (h) => [
-        { q: 'By when must I ask for marriage leave?', a: 'The Terziario agreement sets no notice period but ties the grant to the firm’s needs: it is wise to ask in writing a few weeks ahead. Other agreements state a precise notice period.' },
-        { q: 'Can I take marriage leave months after the wedding?', a: 'As a rule no: the leave is linked to the ceremony. A short shift can be agreed with the employer, but it must be requested beforehand.' },
-        { q: 'Do white-collar employees get the INPS marriage allowance?', a: `No. The ${h.P.matrimonioInps.giorni}-day allowance concerns some manual workers and apprentices in industry, crafts and cooperatives. For white-collar staff, pay during the leave comes from the employer under the agreement.` },
-        { q: 'Do holiday and the 13th month accrue during marriage leave?', a: 'Under the Terziario agreement, yes: the worker is treated as in service for all purposes. Check the matching rule if your agreement is a different one.' }],
+        { q: 'By when must I ask for marriage leave?', a: 'The Terziario agreement sets no notice period but ties the grant to the firm’s needs: it is wise to ask in writing a few weeks ahead. Other agreements state a precise notice period. Attach the date of the ceremony to your request.' },
+        { q: 'Can I take marriage leave months after the wedding?', a: 'As a rule no: the leave is linked to the ceremony. A short shift can be agreed with the employer, but it must be requested beforehand. If the firm asks you to postpone for genuine organisational reasons, get the new dates confirmed in writing.' },
+        { q: 'Do white-collar employees get the INPS marriage allowance?', a: `No. The ${h.P.matrimonioInps.giorni}-day allowance concerns some manual workers and apprentices in industry, crafts and cooperatives. For white-collar staff, pay during the leave comes from the employer under the agreement. The INPS page lists the sectors covered and the documents required.` },
+        { q: 'Do holiday and the 13th month accrue during marriage leave?', a: 'Under the Terziario agreement, yes: the worker is treated as in service for all purposes. Check the matching rule if your agreement is a different one. The leave does not use up your annual holiday either: it is a separate entitlement, added to the days you have already accrued.' }],
     },
   },
   {
@@ -62,10 +62,10 @@ const pages: PageDef[] = [
 <h2>La finestra di ${Lu.entroGiorni} giorni</h2>
 <p>I giorni non devono essere consecutivi né partire dal giorno del decesso, ma devono cadere entro ${Lu.entroGiorni} giorni dall’evento. Chi lavora dal lunedì al venerdì e perde un familiare di giovedì può per esempio usare il venerdì, il lunedì e il martedì successivi: sabato e domenica non si contano.</p>`; },
       faqs: (h) => [
-        { q: 'Il congedo per lutto spetta per la morte di un suocero?', a: 'Per legge no, perché il suocero è un affine e non un parente. Molti contratti collettivi però riconoscono giorni di permesso anche per gli affini di primo grado: controlla il tuo.' },
-        { q: 'Che documenti devo presentare per i giorni di lutto?', a: 'Il regolamento chiede di documentare l’evento: di regola il certificato di morte o una dichiarazione sostitutiva, da consegnare al rientro. Per il convivente serve la certificazione anagrafica della convivenza.' },
-        { q: 'Se il decesso avviene durante le mie ferie i giorni si aggiungono?', a: 'La legge non lo prevede espressamente. I giorni devono comunque essere usati entro la finestra prevista; chiedi al datore di sospendere le ferie per quei giorni e controlla il tuo contratto.' },
-        { q: 'I tre giorni valgono anche per i dipendenti pubblici?', a: `Sì, la regola dei ${h.P.lutto.giorniAnno} giorni riguarda i dipendenti di datori pubblici e privati; i contratti del pubblico impiego prevedono spesso condizioni proprie, più favorevoli.` }],
+        { q: 'Il congedo per lutto spetta per la morte di un suocero?', a: 'Per legge no, perché il suocero è un affine e non un parente. Molti contratti collettivi però riconoscono giorni di permesso anche per gli affini di primo grado: controlla il tuo. Se il contratto tace, puoi chiedere ferie o un permesso non retribuito.' },
+        { q: 'Che documenti devo presentare per i giorni di lutto?', a: 'Il regolamento chiede di documentare l’evento: di regola il certificato di morte o una dichiarazione sostitutiva, da consegnare al rientro. Per il convivente serve la certificazione anagrafica della convivenza. Avvisa il datore prima dell’assenza, anche con una email, e conservane copia.' },
+        { q: 'Se il decesso avviene durante le mie ferie i giorni si aggiungono?', a: 'La legge non lo prevede espressamente. I giorni devono comunque essere usati entro la finestra prevista; chiedi al datore di sospendere le ferie per quei giorni e controlla il tuo contratto. Fai la richiesta per iscritto appena puoi, così restano provate la data dell’evento e quella della richiesta.' },
+        { q: 'I tre giorni valgono anche per i dipendenti pubblici?', a: `Sì, la regola dei ${h.P.lutto.giorniAnno} giorni riguarda i dipendenti di datori pubblici e privati; i contratti del pubblico impiego prevedono spesso condizioni proprie, più favorevoli. Se lavori nel pubblico leggi prima il tuo contratto nazionale: di solito riconosce giorni distinti per ogni lutto.` }],
     },
     en: {
       slug: 'bereavement-leave', nav: 'Bereavement leave', card: 'The three paid days: who qualifies and by when to use them.',
@@ -82,10 +82,10 @@ const pages: PageDef[] = [
 <h2>The ${Lu.entroGiorni}-day window</h2>
 <p>The days need not be consecutive or start on the day of the death, but they must fall within ${Lu.entroGiorni} days of the event. Someone who works Monday to Friday and loses a relative on a Thursday can, for example, use Friday and the following Monday and Tuesday: Saturday and Sunday are not counted.</p>`; },
       faqs: (h) => [
-        { q: 'Is bereavement leave due in Italy for the death of a parent-in-law?', a: 'Not by statute, because a parent-in-law is a relative by marriage. Many collective agreements, however, grant days for first-degree in-laws too: check yours.' },
-        { q: 'What documents do I need for bereavement days?', a: 'The regulation requires the event to be documented: normally a death certificate or a self-declaration, handed in on your return. For a partner you need the register certificate showing you lived together.' },
-        { q: 'If the death happens during my holiday, are the days added?', a: 'The statute does not say so expressly. The days must still be used within the set window; ask the employer to suspend your holiday for those days and check your agreement.' },
-        { q: 'Do the three days apply to public employees too?', a: `Yes, the ${h.P.lutto.giorniAnno}-day rule covers employees of public and private employers alike; public-sector agreements often lay down their own, more favourable terms.` }],
+        { q: 'Is bereavement leave due in Italy for the death of a parent-in-law?', a: 'Not by statute, because a parent-in-law is a relative by marriage. Many collective agreements, however, grant days for first-degree in-laws too: check yours. Where the agreement is silent, you can still ask for holiday or unpaid leave, which the employer may grant but is not obliged to.' },
+        { q: 'What documents do I need for bereavement days?', a: 'The regulation requires the event to be documented: normally a death certificate or a self-declaration, handed in on your return. For a partner you need the register certificate showing you lived together. Tell the employer before the absence, even by email, and keep a copy of what you sent.' },
+        { q: 'If the death happens during my holiday, are the days added?', a: 'The statute does not say so expressly. The days must still be used within the set window; ask the employer to suspend your holiday for those days and check your agreement. Put the request in writing as soon as you can, so that the date of the event and of your request are both on record.' },
+        { q: 'Do the three days apply to public employees too?', a: `Yes, the ${h.P.lutto.giorniAnno}-day rule covers employees of public and private employers alike; public-sector agreements often lay down their own, more favourable terms. If you work in the public sector, read your own national agreement first: it usually grants separate days for each bereavement rather than a yearly total.` }],
     },
   },
   {
@@ -107,10 +107,10 @@ const pages: PageDef[] = [
 <h2>Le ${h.P.l104.oreL106} ore per visite e cure</h2>
 <p>Servono la prescrizione del medico di medicina generale o di uno specialista e la certificazione della malattia. Le ore si aggiungono alle tutele già previste dalla legge e dai contratti, e sono coperte da un’indennità e dalla contribuzione figurativa.</p>`,
       faqs: () => [
-        { q: 'I permessi per visite mediche sono retribuiti per legge?', a: 'Per una visita ordinaria no: dipende dal contratto collettivo o dagli accordi aziendali. La legge prevede ore retribuite solo per chi ha una malattia oncologica o un’invalidità elevata, e per i controlli prenatali delle lavoratrici in gravidanza.' },
-        { q: 'Quanti permessi per esami spettano agli studenti lavoratori?', a: 'Lo Statuto dei lavoratori riconosce permessi giornalieri retribuiti per sostenere le prove di esame, senza fissarne un numero. Il datore può chiedere la certificazione dell’esame sostenuto.' },
-        { q: 'Per la donazione di sangue spetta il giorno intero anche se dono al mattino?', a: 'Sì. La legge riconosce l’astensione dal lavoro per l’intera giornata in cui si effettua la donazione, con la normale retribuzione dell’intera giornata lavorativa.' },
-        { q: 'Dove trovo i permessi previsti dal mio contratto?', a: 'Nel testo del contratto collettivo indicato nella tua lettera di assunzione o in busta paga, nei capitoli su orario, permessi e congedi. L’ufficio del personale e il sindacato devono fartelo consultare.' }],
+        { q: 'I permessi per visite mediche sono retribuiti per legge?', a: 'Per una visita ordinaria no: dipende dal contratto collettivo o dagli accordi aziendali. La legge prevede ore retribuite solo per chi ha una malattia oncologica o un’invalidità elevata, e per i controlli prenatali delle lavoratrici in gravidanza. Negli altri casi si usano ferie o ore previste dal contratto.' },
+        { q: 'Quanti permessi per esami spettano agli studenti lavoratori?', a: 'Lo Statuto dei lavoratori riconosce permessi giornalieri retribuiti per sostenere le prove di esame, senza fissarne un numero. Il datore può chiedere la certificazione dell’esame sostenuto. Gli studenti lavoratori hanno diritto anche a turni che agevolino la frequenza e non possono essere obbligati allo straordinario.' },
+        { q: 'Per la donazione di sangue spetta il giorno intero anche se dono al mattino?', a: 'Sì. La legge riconosce l’astensione dal lavoro per l’intera giornata in cui si effettua la donazione, con la normale retribuzione dell’intera giornata lavorativa. Consegna al rientro il certificato del centro trasfusionale: senza, l’assenza resta ingiustificata. E quella giornata non viene pagata dal datore.' },
+        { q: 'Dove trovo i permessi previsti dal mio contratto?', a: 'Nel testo del contratto collettivo indicato nella tua lettera di assunzione o in busta paga, nei capitoli su orario, permessi e congedi. L’ufficio del personale e il sindacato devono fartelo consultare. Chiedi il testo aggiornato, con gli ultimi accordi di rinnovo.' }],
     },
     en: {
       slug: 'paid-leave-for-events', nav: 'Paid leave by event', card: 'For which events statute gives you paid leave.',
@@ -129,10 +129,10 @@ const pages: PageDef[] = [
 <h2>The ${h.P.l104.oreL106} hours for appointments and treatment</h2>
 <p>You need a prescription from your GP or a specialist and certification of the illness. The hours come on top of the protection already given by statute and agreements, and carry an allowance and pension credits.</p>`,
       faqs: () => [
-        { q: 'Is time off for medical appointments paid by law in Italy?', a: 'For an ordinary appointment, no: it depends on the collective agreement or company arrangements. Statute provides paid hours only for people with cancer or a high disability rating, and for antenatal checks during pregnancy.' },
-        { q: 'How much exam leave do working students get?', a: 'The Workers’ Statute grants paid daily leave to sit exams, without fixing a number. The employer may ask for proof that the exam was taken.' },
-        { q: 'Do I get the whole day for blood donation even if I donate in the morning?', a: 'Yes. Statute grants absence from work for the whole day of the donation, with normal pay for the entire working day.' },
-        { q: 'Where do I find the leave in my own agreement?', a: 'In the text of the collective agreement named in your hiring letter or on your payslip, in the chapters on hours, leave and absences. The personnel office and the union must let you consult it.' }],
+        { q: 'Is time off for medical appointments paid by law in Italy?', a: 'For an ordinary appointment, no: it depends on the collective agreement or company arrangements. Statute provides paid hours only for people with cancer or a high disability rating, and for antenatal checks during pregnancy. Otherwise you use holiday or agreed hours.' },
+        { q: 'How much exam leave do working students get?', a: 'The Workers’ Statute grants paid daily leave to sit exams, without fixing a number. The employer may ask for proof that the exam was taken. Working students are also entitled to shifts that make attending classes easier and cannot be made to work overtime.' },
+        { q: 'Do I get the whole day for blood donation even if I donate in the morning?', a: 'Yes. Statute grants absence from work for the whole day of the donation, with normal pay for the entire working day. Hand in the certificate issued by the transfusion centre on your return: without it the absence is unjustified and the day is not paid.' },
+        { q: 'Where do I find the leave in my own agreement?', a: 'In the text of the collective agreement named in your hiring letter or on your payslip, in the chapters on hours, leave and absences. The personnel office and the union must let you consult it. Ask for the current text.' }],
     },
   },
 ];
