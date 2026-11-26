@@ -1,0 +1,33 @@
+---
+/** Pagina di contenuto: titolo, risposta, strumento, paragrafo citabile, tappa successiva; il testo di fondo è
+ *  ripiegato (slot « fond » di PageLayout). FAQ, pagine collegate, fonti e riquadro autore vengono da PageLayout. */
+import PageLayout from '../layouts/PageLayout.astro';
+import MiniSim from './calc/MiniSim';
+import { route, type Locale } from '../i18n/routes';
+import { label } from '../i18n/nav';
+import { t } from '../i18n/ui';
+import { pageById } from '../lib/guides';
+import { helpers } from '../lib/helpers';
+import { articleSchema, faqSchema, breadcrumbSchema, webPageSchema, webApplicationSchema } from '../lib/seo';
+import type { PageDef } from '../lib/guide-types';
+interface Props { page: PageDef; lang: Locale }
+const { page, lang } = Astro.props;
+const x = page[lang]; const ui = t(lang); const path = route(page.id, lang); const H = helpers(lang);
+const faqs = x.faqs(H);
+const jsonLd = [articleSchema({ title: x.h1, description: x.description, path, lang }), webPageSchema({ name: x.h1, description: x.description, path, lang }), webApplicationSchema({ name: x.h1, description: x.description, path, lang }), breadcrumbSchema([{ name: ui.breadcrumbHome, path: route('home', lang) }, { name: x.nav, path }]), faqSchema(faqs, lang)];
+const related = page.related.map((id) => ({ href: route(id, lang), name: label(id, lang), description: pageById(id)?.[lang].card ?? '' }));
+const sources = page.sources.map((k) => ({ name: H.P.sources[k].label[lang], url: H.P.sources[k].url }));
+const next = page.related[0];
+---
+<PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs} related={related} sources={sources} breadcrumbs={[{ label: x.nav }]}>
+  <article>
+    <header class="bandeau mb-5">
+      <h1 class="text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
+      <p class="mt-2 text-base sm:text-lg" set:html={x.intro(H)} />
+    </header>
+    <div id="outil" data-outil class="carte-outil mb-6 scroll-mt-24"><MiniSim client:load kind={page.mini} lang={lang} /></div>
+    <p class="mb-4 text-navy-800" set:html={x.resume(H)} />
+    {next && <p class="mb-2"><a class="bouton" href={route(next, lang)}>{lang === 'it' ? 'Poi' : 'Next'}: {label(next, lang)} →</a></p>}
+  </article>
+  <Fragment slot="fond"><Fragment set:html={x.body(H)} /></Fragment>
+</PageLayout>

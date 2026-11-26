@@ -1,0 +1,22 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import LegalIdentity from '../../components/LegalIdentity.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, LAST_UPDATED, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+const lang = 'en';
+---
+<PageLayout title={`Contact – ${SITE_NAMES[lang]}`} description="Write to the publisher of Diritti Lavoratore: report a wrong date, figure or rule, a new statute, a question about the method, or embed the tool on your site." lang={lang} noindex={true} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <div class="prose prose-slate max-w-none">
+    <h1>Contact</h1>
+    <p>One address, read every week: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. There is no phone line and we call nobody back: this site sells nothing and does not put you in touch with lawyers.</p>
+    <h2>Reporting an error</h2>
+    <p>For a date, a figure or a rule, give the page and the statute, INPS circular or collective-agreement article that contradicts the site. Never send us your dismissal letter, medical certificates, disability reports or payslips: we do not need them and do not want to receive them. The procedure is in the <a href={route('editorial', lang)}>editorial policy</a>.</p>
+    <h2>What we cannot do</h2>
+    <p>We do not review individual cases or give legal opinions: we cannot tell you whether your dismissal is lawful or write your challenge. Unions, advice centres (patronati), the Labour Inspectorate and lawyers do that; people on a low income can apply for state-funded legal aid.</p>
+    <h2>Embedding the tool</h2>
+    <p>Unions, advice centres, associations, local media: the challenge-deadline tool can be embedded for free with an iframe. The code is on the <a href={route('widget', lang)}>widget page</a> page.</p>
+    <h2>Publisher</h2>
+    <LegalIdentity lang={lang} />
+    <p>{AUTHOR_NAME} is responsible for the content of {SITE_NAMES[lang]}; full details are in the <a href={route('terms', lang)}>legal notice</a>. Page reviewed on {LAST_UPDATED}.</p>
+  </div>
+</PageLayout>

@@ -1,0 +1,21 @@
+{
+ "name": "Diritti Lavoratore",
+ "short_name": "Diritti Lavoratore",
+ "description": "I tuoi diritti di lavoratore, calcolati: termine per impugnare il licenziamento, mensilità in gioco, preavviso, comporto, visita fiscale, maternità, congedo parentale, legge 104. Con la legge citata, senza registrazione.",
+ "start_url": "/it/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#7A1F2B",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

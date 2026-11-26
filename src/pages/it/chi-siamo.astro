@@ -1,0 +1,30 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, AUTHOR_ROLE, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+import { personSchema, organizationSchema, breadcrumbSchema, profilePageSchema } from '../../lib/seo';
+import { displayDate } from '../../lib/format';
+import { P } from '../../lib/engine/diritti';
+const lang = 'it';
+const d = (iso: string) => displayDate(iso, 'it-IT');
+---
+<PageLayout title="Diritti Lavoratore, chi siamo: chi calcola le tue scadenze" description="Chi pubblica Diritti Lavoratore, perché calcolare termini, mensilità e congedi dalla legge, da dove vengono le regole, i limiti e come segnalare un errore." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'Chi siamo', path: route('about', lang) }])]} breadcrumbs={[{ label: 'Chi siamo' }]}>
+  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Chi pubblica {SITE_NAMES[lang]}</h1></header>
+  <div class="prose prose-slate max-w-none">
+    <div class="not-prose mb-6"><p class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</p><p class="text-navy-700">{AUTHOR_ROLE[lang]}</p></div>
+    <p>{SITE_NAMES[lang]} è pubblicato da Radif Partners. Risponde alle domande pratiche di chi lavora come dipendente in Italia: entro che giorno devo impugnare, quante mensilità sono in gioco, quanti giorni di preavviso, di comporto o di congedo mi restano.</p>
+    <h2>Perché questo sito</h2>
+    <p>Sul diritto del lavoro si trovano soprattutto articoli che ripetono la regola generale. Ma la regola da sola non dice in che giorno scade il tuo termine, né quante mensilità prevede il regime che si applica a te. Qui il calcolo parte dai tuoi dati: la data della lettera, la data di assunzione, il numero di dipendenti, il contratto, l’età del figlio. Ogni strumento fa una cosa sola e mostra la legge da cui viene.</p>
+    <h2>Da dove vengono le regole</h2>
+    <p>Dalla legge 604 del 1966, dallo Statuto dei lavoratori, dal decreto legislativo 23 del 2015 con le sentenze della Corte costituzionale che lo hanno modificato, dal testo unico su maternità e paternità, dalla legge 104 del 1992, dalla legge 53 del 2000, dalla legge 106 del 2025 e dal decreto legislativo 66 del 2003, letti su normattiva.it; da circolari e messaggi dell’INPS; dal contratto collettivo del Terziario. Ultima rilettura: {d(P.retrieved_at)}. Tutto è spiegato nel <a href={route('method', lang)}>metodo</a>.</p>
+    <h2>Cosa non siamo</h2>
+    <p>Radif Partners non è l’INPS, l’Ispettorato del lavoro, un ministero, un sindacato, un patronato né uno studio legale. Non vendiamo nulla, non prendiamo commissioni, non consigliamo professionisti e non chiediamo dati di contatto. Un calcolo non sostituisce il parere di chi legge i tuoi documenti.</p>
+    <h2>Finanziamento e dati</h2>
+    <p>Il sito è gratuito e senza registrazione. I calcoli si fanno nel tuo browser: date, retribuzioni e risposte che inserisci non vengono inviate né salvate sui nostri server. Se un giorno ci sarà pubblicità, non starà mai sopra uno strumento e non venderà consulenze.</p>
+    <h2>Perché anche in inglese</h2>
+    <p>Ogni pagina esiste in italiano e in inglese, per chi lavora in Italia senza leggere bene l’italiano giuridico: le parole della legge (comporto, preavviso, impugnazione, tutele crescenti) vengono spiegate.</p>
+    <h2>Scrivici</h2>
+    <p>Una data sbagliata, una regola cambiata, una nuova sentenza: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Vedi anche la <a href={route('editorial', lang)}>politica editoriale</a> e le <a href={route('terms', lang)}>note legali</a>.</p>
+    <p class="text-sm text-navy-600"><time datetime={P.retrieved_at}>{d(P.retrieved_at)}</time></p>
+  </div>
+</PageLayout>

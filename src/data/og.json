@@ -1,0 +1,20 @@
+{
+ "accent": "#7A1F2B",
+ "symbol": "DL",
+ "variants": [
+  {
+   "file": "og-it.png",
+   "title": "Diritti del lavoratore 2026\nscadenze e congedi calcolati",
+   "subtitle": "Licenziamento · Impugnazione · Visita fiscale · Congedi · Legge 104",
+   "badge": "Dalla legge, con i valori 2026",
+   "brand": "Diritti Lavoratore"
+  },
+  {
+   "file": "og-en.png",
+   "title": "Employee rights in Italy 2026\ndeadlines and leave worked out",
+   "subtitle": "Dismissal · Challenge deadline · Sick-leave visits · Leave · Law 104",
+   "badge": "From the statutes, 2026 values",
+   "brand": "Diritti Lavoratore"
+  }
+ ]
+}

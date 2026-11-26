@@ -1,0 +1,25 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, LAST_UPDATED, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+const lang = 'en';
+---
+<PageLayout title={`Editorial policy – ${SITE_NAMES[lang]}`} description="Where the deadlines, months of pay, leave days and amounts published here come from, who answers for them, when they are reread and what happens when an error is reported." lang={lang} noindex={true} breadcrumbs={[{ label: 'Editorial policy' }]} showAuthor={false}>
+  <div class="prose prose-slate max-w-none">
+    <h1>Editorial and corrections policy</h1>
+    <p>A deadline that is one day off can lose a case; leave worked out wrongly can cost a job. Here is where our information comes from and what we do when a piece of it is wrong.</p>
+    <h2>Responsibility</h2>
+    <p>{AUTHOR_NAME} answers for every date, figure, rule and calculation in the tools. A figure that does not match its source can be reported to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+    <h2>Primary sources only</h2>
+    <p>Statutes and decrees are read in their current text on normattiva.it, with the Constitutional Court rulings noted under each article. Amounts, caps and operating instructions come from INPS circulars and messages. Lengths set by collective agreements (notice, protected sick leave, marriage leave) are given only for the agreement whose full text we read, the Confcommercio retail and services agreement (Terziario); for other agreements the tool asks for the figure in your own agreement instead of guessing it. We take no figures from blogs, forums or other calculator sites.</p>
+    <h2>What we do not publish</h2>
+    <p>No value that is not yet official: the 2027 caps and thresholds will appear once INPS and the ministries have published them. No court ruling cited by number unless we read it on an official source. No advice on an individual case.</p>
+    <h2>Rereading</h2>
+    <p>Every parameter carries the date it was read. The texts are reread at each budget law, at each start-of-year INPS circular and at each Constitutional Court ruling touching these subjects.</p>
+    <h2>Corrections</h2>
+    <p>A confirmed error is corrected in the parameter file, covered by an automated test, and the page’s update date changes. If the error could have moved a deadline, we say so plainly on the page concerned.</p>
+    <h2>Independence</h2>
+    <p>No commercial link with law firms, unions, advice centres, payroll consultants or agencies. No contact details sold, no request for your email or phone number.</p>
+    <p class="text-sm text-navy-600">{LAST_UPDATED} · <a href={route('method', lang)}>method</a></p>
+  </div>
+</PageLayout>

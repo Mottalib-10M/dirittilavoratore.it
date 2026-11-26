@@ -1,0 +1,30 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, AUTHOR_ROLE, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+import { personSchema, organizationSchema, breadcrumbSchema, profilePageSchema } from '../../lib/seo';
+import { displayDate } from '../../lib/format';
+import { P } from '../../lib/engine/diritti';
+const lang = 'en';
+const d = (iso: string) => displayDate(iso, 'en-GB');
+---
+<PageLayout title="Diritti Lavoratore, about us: who works out your deadlines" description="Who publishes Diritti Lavoratore, why work out deadlines, months of pay and leave from the statutes, where the rules come from and how to report an error." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path: route('about', lang) }])]} breadcrumbs={[{ label: 'About' }]}>
+  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Who publishes {SITE_NAMES[lang]}</h1></header>
+  <div class="prose prose-slate max-w-none">
+    <div class="not-prose mb-6"><p class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</p><p class="text-navy-700">{AUTHOR_ROLE[lang]}</p></div>
+    <p>{SITE_NAMES[lang]} is published by Radif Partners. It answers the practical questions of people employed in Italy: by which day must I challenge, how many months of pay are at stake, how many days of notice, protected sick leave or family leave do I have left.</p>
+    <h2>Why this site</h2>
+    <p>On Italian employment law you mostly find articles that repeat the general rule. But the rule alone does not say on which day your deadline falls, or how many months of pay the regime that applies to you provides. Here the calculation starts from your details: the date of the letter, the date you were hired, the headcount, the agreement, the child’s age. Each tool does one thing and shows the statute it comes from.</p>
+    <h2>Where the rules come from</h2>
+    <p>From Law 604 of 1966, the Workers’ Statute, Legislative Decree 23 of 2015 with the Constitutional Court rulings that changed it, the maternity and paternity code, Law 104 of 1992, Law 53 of 2000, Law 106 of 2025 and Legislative Decree 66 of 2003, read on normattiva.it; from INPS circulars and messages; from the Terziario collective agreement. Last reread: {d(P.retrieved_at)}. Everything is explained in the <a href={route('method', lang)}>method</a>.</p>
+    <h2>What we are not</h2>
+    <p>Radif Partners is not INPS, the Labour Inspectorate, a ministry, a union, an advice centre or a law firm. We sell nothing, take no commission, recommend no professional and ask for no contact details. A calculation does not replace the opinion of someone who reads your documents.</p>
+    <h2>Funding and data</h2>
+    <p>The site is free and needs no sign-up. Calculations run in your browser: the dates, pay and answers you enter are neither sent to nor stored on our servers. If there is ever advertising, it will never sit above a tool and will not sell advice.</p>
+    <h2>Why English too</h2>
+    <p>Every page exists in Italian and in English, for people who work in Italy without reading legal Italian easily: the words of the law (comporto, preavviso, impugnazione, tutele crescenti) are explained.</p>
+    <h2>Write to us</h2>
+    <p>A wrong date, a changed rule, a new ruling: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. See also the <a href={route('editorial', lang)}>editorial policy</a> and the <a href={route('terms', lang)}>legal notice</a>.</p>
+    <p class="text-sm text-navy-600"><time datetime={P.retrieved_at}>{d(P.retrieved_at)}</time></p>
+  </div>
+</PageLayout>

@@ -1,0 +1,25 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, LAST_UPDATED, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+const lang = 'it';
+---
+<PageLayout title={`Politica editoriale – ${SITE_NAMES[lang]}`} description="Da dove vengono termini, mensilità, giorni di congedo e importi pubblicati qui, chi ne risponde, quando vengono riletti e cosa succede quando si segnala un errore." lang={lang} noindex={true} breadcrumbs={[{ label: 'Politica editoriale' }]} showAuthor={false}>
+  <div class="prose prose-slate max-w-none">
+    <h1>Politica editoriale e delle correzioni</h1>
+    <p>Un termine sbagliato di un giorno può far perdere una causa; un congedo calcolato male può costare il posto. Ecco da dove vengono le nostre informazioni e cosa facciamo quando una è sbagliata.</p>
+    <h2>Responsabilità</h2>
+    <p>{AUTHOR_NAME} risponde di ogni data, cifra, regola e calcolo degli strumenti. Un dato che non corrisponde alla sua fonte si segnala a <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+    <h2>Solo fonti primarie</h2>
+    <p>Le leggi e i decreti sono letti nel testo vigente su normattiva.it, con le sentenze della Corte costituzionale annotate in calce agli articoli. Importi, tetti e istruzioni operative vengono da circolari e messaggi dell’INPS. Le durate fissate dai contratti collettivi (preavviso, comporto, congedo matrimoniale) sono riportate solo per il contratto di cui abbiamo letto il testo integrale, il Terziario Confcommercio; per gli altri contratti lo strumento ti chiede il dato del tuo contratto invece di indovinarlo. Non riprendiamo cifre da blog, forum o altri siti di calcolo.</p>
+    <h2>Cosa non pubblichiamo</h2>
+    <p>Nessun valore non ancora ufficiale: i tetti e le soglie del 2027 compariranno quando l’INPS e i ministeri li avranno pubblicati. Nessuna sentenza citata per numero se non l’abbiamo letta su una fonte ufficiale. Nessun consiglio su un caso singolo.</p>
+    <h2>Riletture</h2>
+    <p>Ogni parametro porta la data in cui è stato letto. I testi vengono riletti a ogni legge di bilancio, a ogni circolare INPS di inizio anno e a ogni sentenza della Corte costituzionale che tocca queste materie.</p>
+    <h2>Correzioni</h2>
+    <p>Un errore confermato viene corretto nel file dei parametri, coperto da un test automatico e la data di aggiornamento della pagina cambia. Se l’errore poteva spostare una scadenza, lo scriviamo in chiaro nella pagina interessata.</p>
+    <h2>Indipendenza</h2>
+    <p>Nessun legame commerciale con studi legali, sindacati, patronati, consulenti del lavoro o agenzie. Nessun contatto venduto, nessuna richiesta di email o telefono.</p>
+    <p class="text-sm text-navy-600">{LAST_UPDATED} · <a href={route('method', lang)}>metodo</a></p>
+  </div>
+</PageLayout>

@@ -1,0 +1,22 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import LegalIdentity from '../../components/LegalIdentity.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, LAST_UPDATED, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+const lang = 'it';
+---
+<PageLayout title={`Contatti – ${SITE_NAMES[lang]}`} description="Scrivi all’editore di Diritti Lavoratore: segnala una data, una cifra o una regola sbagliata, un nuovo testo di legge, una domanda sul metodo, o inserisci lo strumento." lang={lang} noindex={true} breadcrumbs={[{ label: 'Contatti' }]} showAuthor={false}>
+  <div class="prose prose-slate max-w-none">
+    <h1>Contatti</h1>
+    <p>Un solo indirizzo, letto ogni settimana: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Non c’è una linea telefonica e non richiamiamo nessuno: questo sito non vende nulla e non ti mette in contatto con avvocati.</p>
+    <h2>Segnalare un errore</h2>
+    <p>Per una data, una cifra o una regola, indica la pagina e il testo di legge, la circolare INPS o l’articolo del contratto collettivo che contraddice il sito. Non mandarci mai la lettera di licenziamento, certificati medici, verbali di invalidità o buste paga: non ci servono e non vogliamo riceverli. La procedura è nella <a href={route('editorial', lang)}>politica editoriale</a>.</p>
+    <h2>Cosa non possiamo fare</h2>
+    <p>Non esaminiamo casi individuali e non diamo pareri legali: non possiamo dirti se il tuo licenziamento è legittimo né scrivere la tua impugnazione. Per questo ci sono i sindacati, i patronati, l’Ispettorato del lavoro e gli avvocati; chi ha un reddito basso può chiedere il patrocinio a spese dello Stato.</p>
+    <h2>Inserire lo strumento</h2>
+    <p>Sindacati, patronati, associazioni, testate locali: il calcolo dei termini di impugnazione si inserisce gratis con un iframe. Il codice è nella pagina <a href={route('widget', lang)}>pagina del widget</a>.</p>
+    <h2>Editore</h2>
+    <LegalIdentity lang={lang} />
+    <p>{AUTHOR_NAME} è responsabile dei contenuti di {SITE_NAMES[lang]}; i dati completi sono nelle <a href={route('terms', lang)}>note legali</a>. Pagina rivista il {LAST_UPDATED}.</p>
+  </div>
+</PageLayout>
