@@ -146,7 +146,7 @@ header nav a[hreflang], header nav .lg\:hidden > a { border-color: rgba(255,255,
 header nav a[hreflang]:hover, header nav [data-nav-liens] > a:hover, header nav .nav-dropdown-trigger:hover { background: var(--rosso-scuro) !important; color: #fff !important; }
 header nav[aria-label] > div:first-child > a img { background: #fff; border-radius: 8px; padding: 2px; }
 /* fascia del titolo a tutta larghezza, strumento posato sopra in una carta bianca */
-.bandeau { background: var(--rosso); box-shadow: 0 0 0 100vmax var(--rosso); clip-path: inset(0 -100vmax); padding: 1.5rem 0 4.5rem; margin-top: .75rem; }
+.bandeau { background: var(--rosso); box-shadow: 0 0 0 100vmax var(--rosso); clip-path: inset(0 -100vmax); padding: 1rem 0 4.5rem; margin-top: .75rem; }
 .bandeau h1, .bandeau p { color: #fff !important; } .bandeau a { color: #fff; text-decoration: underline; }
 .carte-outil { margin-top: -3.5rem; position: relative; }
 .carte-outil [data-mini] { border: 0; border-top: 6px solid var(--verde); margin: 0; }
