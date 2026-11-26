@@ -114,7 +114,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
     run: (v) => { const I = P.impugnazione; const u60 = M.ultimoGiorno(v.ric, I.giorniStragiudiziale); const da = v.fatto === 1 ? v.imp : u60; const u180 = M.ultimoGiorno(da, I.giorniDeposito);
       return { head: [t('Ultimo giorno per impugnare per iscritto', 'Last day to challenge in writing'), k.data(u60)], alert: k.fine(u60),
         rows: [[t('Ultimo giorno per depositare il ricorso', 'Last day to file the court claim'), k.data(u180)],
-          [t('Contati da', 'Counted from'), v.fatto === 1 ? t('la spedizione della tua impugnazione', 'the day you sent your challenge') : t('l’ultimo giorno utile per impugnare (se spedisci prima, anche questo termine si accorcia)', 'the last day to challenge (send earlier and this deadline moves earlier too)')],
+          [t('Contati', 'Counted from'), v.fatto === 1 ? t('dalla spedizione della tua impugnazione', 'the day you sent your challenge') : t('dall’ultimo giorno utile per impugnare (se spedisci prima, anche questo termine si accorcia)', 'the last day to challenge (send earlier and this deadline moves earlier too)')],
           [t('Se chiedi la conciliazione e viene rifiutata', 'If you ask for conciliation and it is refused'), t(`${I.giorniDopoRifiuto} giorni dal rifiuto per il ricorso`, `${I.giorniDopoRifiuto} days from the refusal to file`)]],
         note: t('Il giorno della ricezione non si conta. Agosto non sospende questi termini. Spedisci con raccomandata o PEC e conserva la prova della data.', 'The day of receipt is not counted. August does not suspend these deadlines. Send by registered post or certified email and keep proof of the date.'),
         sources: t('L. 604/1966 art. 6 (Corte cost. 212/2020); c.p.c. art. 155; c.c. art. 2963; L. 742/1969 art. 3. Letti su normattiva.it il 26 novembre 2026.', 'Law 604/1966 art. 6 (Constitutional Court 212/2020); Code of Civil Procedure art. 155; Civil Code art. 2963; Law 742/1969 art. 3. Read on normattiva.it on 26 November 2026.') }; } }; },
@@ -191,7 +191,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
       { id: 'ass', label: t('Assenza alla visita', 'Missed check'), def: 1, options: [{ value: '1', label: t('Prima assenza', 'First time') }, { value: '2', label: t('Seconda assenza', 'Second time') }, { value: '3', label: t('Terza assenza', 'Third time') }] }, k.ret()],
     run: (v) => { const ultimo = v.ini + Math.max(1, v.gg) - 1; const perso = M.perditaVisita(v.ret, v.gg, Math.min(3, Math.max(1, v.ass)) as 1 | 2 | 3);
       return { head: [t('Devi essere reperibile ogni giorno', 'You must be reachable every day'), fasce],
-        rows: [[t('Dal', 'From'), k.data(v.ini)], [t('Al', 'To'), k.data(ultimo)], [t('Sabato, domenica e festivi', 'Saturdays, Sundays and public holidays'), t('compresi', 'included')],
+        rows: [[t('Da', 'From'), k.data(v.ini)], [t('Fino a', 'To'), k.data(ultimo)], [t('Sabato, domenica e festivi', 'Saturdays, Sundays and public holidays'), t('compresi', 'included')],
           [t('Indennità INPS che perdi con questa assenza', 'INPS benefit lost with this missed check'), k.eur(perso)]],
         note: t(`Stima sull’indennità INPS (retribuzione mensile divisa per 30): nulla nei primi ${Ml.carenza} giorni, poi ${Ml.pct1}% fino al ${Ml.finoGiorno}° giorno e ${k.num(Ml.pct2, 2)}% dopo. L’integrazione del datore dipende dal contratto.`, `Estimate based on the INPS benefit (monthly pay divided by 30): nothing for the first ${Ml.carenza} days, then ${Ml.pct1}% up to day ${Ml.finoGiorno} and ${k.num(Ml.pct2, 2)}% after. Any employer top-up depends on your agreement.`),
         sources: t('INPS, messaggio 4640/2023 e scheda « Indennità di malattia e visite mediche di controllo »; D.L. 463/1983 art. 5.', 'INPS, message 4640/2023 and the page on sickness benefit and medical checks; Decree-Law 463/1983 art. 5.') }; } }; },
@@ -289,7 +289,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
         rows: [[t(`Mesi all’${Pp.pctAlto}% ancora disponibili`, `Months at ${Pp.pctAlto}% still available`), v.eta < Pp.eta80 ? String(Math.max(0, Pp.mesi80 - v.m80)) : t(`0: solo fino ai ${Pp.eta80} anni`, `0: only until age ${Pp.eta80}`)],
           [t(`Mesi indennizzati ancora disponibili (su ${Pp.mesiIndennizzati})`, `Paid months still available (out of ${Pp.mesiIndennizzati})`), String(Math.max(0, Pp.mesiIndennizzati - Math.max(v.mi, v.m80)))],
           [t('Oltre, 30% solo sotto un reddito di', 'Beyond that, 30% only below an income of'), formatMoney(M.sogliaRedditoParentale(), 2, lang)]],
-        note: t('I tre mesi all’80% valgono per i genitori il cui congedo di maternità o paternità è finito dopo il 31 dicembre 2024; per i figli più grandi chiedi all’INPS quanti te ne spettano.', 'The three months at 80% apply to parents whose maternity or paternity leave ended after 31 December 2024; for older children ask INPS how many you get.'),
+        note: t('I mesi all’80% sono stati introdotti da leggi di bilancio successive e non valgono per tutti i figli: verifica nel tuo fascicolo INPS quanti te ne risultano.', 'The months at 80% were brought in by successive budget laws and do not apply to every child: check in your INPS file how many are recorded for you.'),
         sources: t('D.lgs. 151/2001 art. 34; INPS, circolare 153 del 19 dicembre 2025 e messaggio 251 del 26 gennaio 2026.', 'Legislative Decree 151/2001 art. 34; INPS circular 153 of 19 December 2025 and message 251 of 26 January 2026.') }; } }; },
 
   // 18. Congedo di paternità
@@ -299,7 +299,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
       k.dataIn('pri', t('Primo giorno che vuoi prendere', 'First day you want to take'), E.parto, { avance: true })],
     run: (v) => { const x = M.paternita(v.par, v.plu === 1);
       return { head: [t('Giorni lavorativi pagati al 100%', 'Working days paid at 100%'), k.num(x.giorni)],
-        rows: [[t('Dal', 'From'), k.data(x.dal)], [t('Al', 'Until'), k.data(x.al)],
+        rows: [[t('Da', 'From'), k.data(x.dal)], [t('Fino a', 'Until'), k.data(x.al)],
           [t('Avvisa il datore per iscritto entro', 'Tell your employer in writing by'), k.data(v.pri - Pt.preavviso)]],
         note: t('I giorni si possono prendere anche separati, non a ore, e anche mentre la madre è in maternità.', 'The days can be taken separately, not by the hour, and even while the mother is on maternity leave.'),
         sources: t('D.lgs. 151/2001 artt. 27-bis e 29. Letti su normattiva.it il 26 novembre 2026.', 'Legislative Decree 151/2001 arts. 27-bis and 29. Read on normattiva.it on 26 November 2026.') }; } }; },

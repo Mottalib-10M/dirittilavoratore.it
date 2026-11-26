@@ -109,6 +109,14 @@
    },
    "published": "2003-04-08"
   },
+  "dlgs81": {
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-06-15;81~art6",
+   "label": {
+    "it": "Normattiva — Decreto legislativo 15 giugno 2015, n. 81, art. 6 (lavoro supplementare nel part-time)",
+    "en": "Normattiva — Legislative Decree 81 of 15 June 2015, art. 6 (supplementary work in part-time contracts)"
+   },
+   "published": "2015-06-15"
+  },
   "dl463": {
    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1983-09-12;463~art5",
    "label": {
@@ -206,10 +214,26 @@
   "ccnlTerziario": {
    "url": "https://www.cnel.it/Archivio-Contratti",
    "label": {
-    "it": "CNEL — Archivio nazionale dei contratti: CCNL Terziario, Distribuzione e Servizi (Confcommercio), codice H011, testo in vigore dal 22 marzo 2024",
-    "en": "CNEL — National archive of collective agreements: retail and services agreement (Confcommercio), code H011, text in force since 22 March 2024"
+    "it": "CNEL — Archivio nazionale dei contratti: CCNL Terziario, Distribuzione e Servizi (Confcommercio), codice H011. Cifre lette sul testo consolidato in vigore dal 22 marzo 2024, non ancora confrontate con la copia depositata al CNEL: verifica sul tuo contratto",
+    "en": "CNEL — National archive of collective agreements: retail and services agreement (Confcommercio), code H011. Figures read in the consolidated text in force since 22 March 2024, not yet compared with the copy filed with CNEL: check your own agreement"
    },
    "published": "2024-03-22"
+  },
+  "cc118": {
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2025-07-23&atto.codiceRedazionale=T-250118",
+   "label": {
+    "it": "Gazzetta Ufficiale — Corte costituzionale, sentenza n. 118 del 21 luglio 2025 (G.U. 1ª Serie speciale n. 30 del 23 luglio 2025): cade il tetto di sei mensilità nelle piccole imprese",
+    "en": "Official Gazette — Constitutional Court, ruling 118 of 21 July 2025 (1st Special Series no. 30 of 23 July 2025): the six-month ceiling for small firms is struck down"
+   },
+   "published": "2025-07-23"
+  },
+  "cc174": {
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-10-28&atto.codiceRedazionale=T-260174",
+   "label": {
+    "it": "Gazzetta Ufficiale — Corte costituzionale, sentenza n. 174 del 22 ottobre 2026 (G.U. 1ª Serie speciale n. 43 del 28 ottobre 2026): maggiorazioni per anzianità della legge 604 estese a tutti i datori",
+    "en": "Official Gazette — Constitutional Court, ruling 174 of 22 October 2026 (1st Special Series no. 43 of 28 October 2026): the seniority uplifts of Law 604 extended to all employers"
+   },
+   "published": "2026-10-28"
   }
  },
  "impugnazione": {
@@ -419,6 +443,10 @@
   "mediaMax": 48,
   "mesiMedia": 4,
   "oreAnnoSenzaCcnl": 250
+ },
+ "partTime": {
+  "supplementarePct": 25,
+  "maggiorazionePct": 15
  },
  "matrimonioInps": {
   "giorni": 7

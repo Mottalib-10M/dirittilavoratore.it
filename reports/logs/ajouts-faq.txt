@@ -1,0 +1,184 @@
+##### licenziamento
++contributi. Chiedi il netto.'
++negoziale. Ricorda il termine. Parti sempre da lì.'
++controlla. La contestazione deve anche descrivere il fatto in modo che tu possa rispondere: un’accusa vaga vale come mancante.'
++contratto. Chiedila per iscritto.'
++licenziamento. È un motivo in più per impugnare il licenziamento entro il termine.'
++termini. Conta dal giorno in cui la lettera di licenziamento è arrivata al tuo indirizzo, non da quando l’hai letta.`
++checks. The charge must also describe the act precisely enough for you to answer it; a vague accusation is treated like a missing one.'
++agreement. Ask for the suspension in writing if it is only announced orally.'
++dismissal. That is one more reason to challenge the dismissal in time.'
++limits. Start counting from the day the dismissal letter reached your address.`
++dopo. Un’offerta fatta dopo è una normale proposta di transazione, senza il vantaggio fiscale. Verifica sempre la data in cui ti viene proposta.`
++proposta. Prima di incassare l’assegno confronta il netto con ciò che potrebbe riconoscerti un giudice e con costi e tempi di una causa.'
++pratica. Chiedi come è stata contata.`
++contestata. In quella sede hai diritto a farti assistere da un sindacalista o da un avvocato di tua fiducia.'
++it. An offer made later is an ordinary settlement proposal, without the tax advantage.`
++one. Before cashing the draft, compare the net amount with what a court could award and with the cost and length of a case.'
++practice. Ask how your seniority was counted.`
++contested. You are entitled to be assisted there by a union representative or a lawyer of your choice.'
++avvocato. Conserva la ricevuta: prova la data.'
++spedizione. Non serve essere già iscritto: puoi iscriverti o conferire un mandato scritto proprio per questo atto.'
++apposito. L’ammissione è decisa in tempi brevi e in via provvisoria; il giudice la conferma a fine causa.`
++depositarlo. L’assistenza del sindacato in questa fase è di norma gratuita per gli iscritti.'
++lawyer. Keep the receipt: it is the only proof that you acted in time.'
++sending. The union does not need to be one you already belong to: you can join or give it a written mandate for this purpose.'
++list. The Bar Council decides quickly and on a provisional basis; the judge confirms the grant at the end of the case.`
++file. Assistance from a union at that stage is normally free for members.'
++giorni. Una lettera consegnata a mano richiede una firma per ricevuta con la data.'
++iscritto. Scrivi al datore che resti a disposizione per lavorare.`
++interruzione. Nemmeno ferie, scioperi o chiusure degli uffici li fermano: conta sul calendario e muoviti in anticipo.'
++ricorso. Annota la data del rifiuto: da lì parte il nuovo termine.`
++days. A hand-delivered letter needs a dated signature of receipt.'
++once. Write to the employer stating that you remain available to work.`
++running. Holidays, strikes and office closures do not stop them either, so count on the calendar and act early.'
++claim. Note the date of the refusal: the new period runs from it.`
+##### lavoro
++conta. Se l’ultimo giorno è una domenica non aspettare il lunedì: spedisci prima.`
++viziata. Fai la richiesta per iscritto, così la data è provata.'
++procedimento. Una risposta calma e precisa è spesso ciò che porta il datore a chiudere senza alcun provvedimento.'
++giudice. Il licenziamento segue invece termini propri, più brevi.`
++counted. If the last day is a Sunday, do not wait for Monday: send your defence earlier by registered post or certified email.`
++defective. Put the request in writing so that its date can be proved.'
++proceedings. Answering calmly and precisely is often what leads the employer to close the file with no measure.'
++court. A dismissal follows different, shorter deadlines of its own.`
++2026:
++termini per agire',
++isolato. Scrivi tutto dal primo episodio.'
++dimetterti. Fatti consigliare prima.'
++usarla. Le prove scritte sono sempre più sicure: email, messaggi, ordini di servizio.'
++ripartire. Spediscila con raccomandata o PEC. Conserva la ricevuta di ritorno.`
++episode. Write things down from the first episode. Dates matter more than adjectives.'
++resigning. Take advice first.'
++it. Written evidence is always safer. Keep emails and messages.'
++it. Send it by registered post. Keep the proof of receipt.`
++datore. Qualunque accordo diverso con l’azienda va messo per iscritto. Fallo prima di partire.'
++tuo. Invia il certificato come sempre e chiedi all’azienda di confermarti per iscritto l’ultimo giorno.'
++prova. Leggi la clausola nella lettera di assunzione: il patto di prova vale solo se è scritto.'
++contestata. Indica il motivo nel modulo telematico e conserva le prove.'
++employer. Put any agreement in writing.'
++yours. Send the medical certificate as usual and ask the firm to confirm your last day in writing.'
++trial. Read the clause in your hiring letter: a trial period is valid only if agreed in writing before work begins.'
++disputed. State the reason in the online resignation form and keep the evidence.'
++lavoro. Segnalalo per iscritto. E conserva i certificati.'
++potere. Confronta il conteggio dei giorni scritto nella lettera con il tuo.'
++recover. Challenge any dismissal within the time limit.'
++however. Report it in writing as soon as you can.'
++power. Check the count in the letter against your own.'
++festivo. Per questo l’indirizzo sul certificato deve essere esatto fin dal primo giorno, compreso il nome sul citofono.'
++disciplinare. Nel dubbio chiedi al medico. Il certificato stesso può porre limiti alle uscite.`
++giustificazione. Vacci anche se ritieni giustificata l’assenza: non presentarsi alla visita ambulatoriale vale come un’altra assenza. Porta anche l’invito.'
++amministrativo. Controlla comunque le comunicazioni della tua amministrazione. Gli esoneri restano quelli del decreto.'
++too. That is why the address on the certificate must be right from the very first day, including the name on the doorbell.'
++sanction. If in doubt, ask your doctor. The certificate itself may set limits on going out.`
++unjustified. Go even if you think the absence was justified: not attending the clinic check counts as a further missed check.'
++court. Check your administration’s current notice. The exemptions for public employees remain those in that decree.'
++bassi. Oltre sei ore spetta una pausa.'
++pieno. Controlla il contratto individuale: oltre i limiti concordati serve il tuo consenso.'
++contratto. La categoria è nel
++verificato. La busta paga indica il contratto applicato. Parti da lì per cercarlo.'
++limits. A mandatory break applies once the working day exceeds six hours.'
++hours. Check your individual contract: supplementary work beyond the agreed limits needs your consent.'
++derogates. Your contract states your category. It also says which collective agreement applies to you.`
++verified. Your payslip names the agreement that applies to you.'
+##### genitori
++richieste. Il datore che ti fa lavorare nel periodo vietato commette un reato, anche se eri d’accordo.'
++mesi. Vale anche per un parto molto prematuro: tutto il periodo non goduto prima si sposta dopo la nascita.'
++inserisci. La busta paga del mese precedente il congedo è la guida migliore.'
++ferie. I mesi di congedo valgono come lavoro anche per la progressione di carriera: uno scatto legato all’anzianità non viene rinviato dall’assenza.'
++required. An employer who puts you to work during the banned period commits an offence, even if you agreed.'
++total. This holds for a very premature birth too: the whole period you did not use before is moved to after the birth, when the baby most needs you.'
++enter. Your payslip for the month before leave is the best guide to the real base INPS will use.'
++holiday. The months of leave are treated as time worked for career progression too, so a pay rise or grade linked to seniority is not pushed back by the absence.'
++padre. La madre può iniziarlo subito dopo il congedo obbligatorio; il padre dalla nascita del figlio, anche mentre la madre è ancora in maternità.'
++casalingo. I limiti di durata si contano invece insieme, per i due genitori, quando entrambi sono lavoratori dipendenti con diritto al congedo.'
++padre. I giorni presi insieme si contano due volte sul totale della coppia. Controllate prima il saldo.`
++figlio. Lo stesso vale per l’adozione o l’affidamento di più minori: ogni bambino apre il proprio diritto, contato dal suo ingresso in famiglia.'
++alike. The mother can start it right after compulsory leave; the father from the birth of the child, even while the mother is still on maternity leave.'
++home. The only exception concerns the limits themselves, which are counted for the two parents together when both are employees.'
++month. Days taken together are counted twice against the couple’s total. Check the couple’s balance first.`
++child. The same holds for adoption or fostering of more than one child: each child opens its own entitlement, counted from the child’s arrival in the family.'
++${h.P.parentale.mesi80}. L’INPS li conta sul bambino, non su ciascun genitore: controlla nel fascicolo quanti ne restano.`
++anno. Prima di fare domanda verifica nel fascicolo INPS i mesi indennizzati che restano.`
++presenza. Il contratto collettivo può essere più favorevole, mai meno della legge. Chiedi come comparirà in busta paga.'
++contratto. Conserva la ricevuta dell’INPS e dai una copia al datore di lavoro.'
++${h.P.parentale.mesi80}. INPS counts them on the child, not on each parent.`
++year. Check your remaining paid months in your INPS file before you apply.`
++attendance. Your collective agreement may be more generous, never less. Ask the personnel office how your payslip will show the leave.'
++agreement. Keep the INPS receipt and give your employer a copy.'
++conviventi. Serve il riconoscimento legale del figlio. Il diritto esiste anche quando la madre non lavora o è una lavoratrice autonoma. Conta essere il padre.'
++settimane. Manda la comunicazione scritta in tempo, sulla data presunta; se il parto anticipa, avvisa il datore appena possibile. Tieni copia dell’avviso.`
++paga. In busta paga i giorni compaiono come voce a parte: non riducono le ferie e contano per intero nell’anzianità di servizio.`
++adozione. Chiedi all’INPS quale data vale nel tuo caso prima di scegliere i giorni.'
++irrelevant. What is needed is legal recognition of the child. The right also exists when the mother does not work or is self-employed.'
++weeks. Give the written notice in time, based on the due date; if the birth comes early, tell the employer as soon as possible.`
++payroll. On your payslip the days appear as a separate item; they do not reduce your holiday and they count in full towards length of service.`
++adoption. Ask INPS which date applies in your case before you choose the days.'
++bambino. Chiedi all’ufficio del personale quale regola prevede il tuo contratto prima di prendere i giorni.'
++all’INPS. Il medico lo invia in via telematica e l’INPS lo inoltra al datore: tu devi solo avvisare l’azienda dell’assenza e del motivo.'
++maturate. Sono distinti anche dalla tua malattia e dal congedo parentale: un’assenza non si scala dall’altra.'
++104. Alcuni contratti collettivi aggiungono giorni, pagati o no, per esigenze familiari.`
++years. Ask your personnel office which rule your agreement contains before you take the days.'
++INPS. The doctor sends it online and INPS forwards it to your employer; you only need to tell the firm that you are absent and why.'
++accrued. They are also separate from your own sick leave and from parental leave.'
++leave. Some collective agreements add paid or unpaid days for family needs. Read the chapter on leave in yours.`
+##### legge104
++le
++<h2>Le agevolazioni, in una tabella</h2>
++<table><thead><tr><th>Agevolazione</th><th>Lavoratore con disabilità grave</th><th>Chi assiste un familiare</th></tr></thead><tbody><tr><td>Permesso mensile retribuito</td><td>${h.P.l104.giorniMese} giorni</td><td>${h.P.l104.giorniMese} giorni</td></tr><tr><td>Permesso giornaliero</td><td>${h.P.l104.oreGiorno} ore, in alternati
++ore. La scelta può cambiare da un mese all’altro.`
++anni. Se la persona abita a più di 150 chilometri, devi poter mostrare un titolo di viaggio o un’altra prova di averla raggiunta.'
++patronato. Fatti dare la risposta per iscritto. Fallo prima di programmare i giorni.'
++puoi. L’abuso è un’altra cosa: usare i giorni per altro può portare al licenziamento.'
++<h2>The benefits in one table</h2>
++<table><thead><tr><th>Benefit</th><th>Severely disabled worker</th><th>Carer of a relative</th></tr></thead><tbody><tr><td>Paid monthly leave</td><td>${h.P.l104.giorniMese} days</td><td>${h.P.l104.giorniMese} days</td></tr><tr><td>Daily leave</td><td>${h.P.l104.oreGiorno} hours, instead of the days</td><td>no</td></tr><tr><td>P
++hours. The choice can change from one month to the next.`
++years. If the person lives more than 150 kilometres away, you must be able to show a travel ticket or other proof that you went there.'
++confirm. Keep the answer in writing. Do this before you plan the days.'
++can. Abuse is another matter: using the days for something else can lead to dismissal.'
++interi. Controlla ogni mese a parte se il tuo orario cambia nel corso dell’anno, per esempio con periodi stagionali a tempo pieno.`
++dall’INPS. L’arrotondamento si applica ai giorni, una volta al mese; il massimale in ore non si arrotonda.'
++registrati. Il totale usato nel mese non può mai superare il massimale. Tieni tu stesso il conto.'
++due. Check each month separately if your schedule changes during the year, for instance with seasonal full-time periods written into your contract.`
++wrote. The rounding is applied to days, once a month; the hourly cap is not rounded and is expressed in hours and minutes.'
++recorded. The total used in the month can never exceed the cap.'
++all’INPS. Presenta la domanda all’INPS prima dell’inizio del congedo e dai una copia al datore.'
++mensili. In un giorno di congedo straordinario non puoi usare anche il permesso mensile: programma i due in settimane diverse, per evitare errori in busta paga.'
++periodo. Mettetevi d’accordo prima.'
++sull’indennità. INPS e datore possono controllare, e le somme ricevute senza diritto vanno restituite. Se l’assistenza non serve più, interrompi il congedo e rientra.'
++INPS. Apply to INPS before the leave starts and give your employer a copy of the application.'
++month. On a day of extended carer leave you cannot also use monthly leave: plan the two in separate weeks to avoid errors in your payslip.'
++allowance. INPS and the employer can check, and benefits wrongly received must be repaid. If care is no longer needed, end the leave and go back to work.'
++volontaria. Chiedi prima all’INPS il costo: dipende dalla tua retribuzione e dalla durata del periodo che vuoi coprire, e conviene averlo per iscritto.'
++dopo. Conserva ogni attestazione: senza, il nuovo datore non può sapere quanto hai già usato e può chiederti di dichiararlo sotto la tua responsabilità.'
++lavorare. Per non perdere giorni, chiudi un periodo il venerdì e rientra il lunedì.'
++dell’altro. Programma i giorni tenendone conto. Chiedi al datore il conteggio aggiornato.'
++rules. Ask INPS for the cost before deciding: it depends on your pay and on the length of the period you want to cover, so get the figure in writing first.'
++next. Keep every statement: without it the next employer cannot know how much you have used.'
++between. To avoid losing days, end a period on a Friday and return on Monday.'
++either. Plan the use of the days with this in mind.'
+##### permessi
++preciso. Allega alla richiesta la data della cerimonia. E conservane una copia.'
++prima. Se è l’azienda a chiederti di rinviare per ragioni organizzative reali, fatti confermare per iscritto le nuove date.'
++contratto. La scheda dell’INPS elenca i settori interessati e i documenti da presentare.`
++altro. Il congedo non consuma le ferie: è un diritto distinto, che si aggiunge ai giorni già maturati.'
++period. Attach the date of the ceremony to your request.'
++beforehand. If the firm asks you to postpone for genuine organisational reasons, get the new dates confirmed in writing.'
++agreement. The INPS page lists the sectors covered and the documents required.`
++one. The leave does not use up your annual holiday either: it is a separate entitlement, added to the days you have already accrued.'
++tuo. Se il contratto tace, puoi chiedere ferie o un permesso non retribuito.'
++convivenza. Avvisa il datore prima dell’assenza, anche con una email, e conservane copia.'
++contratto. Fai la richiesta per iscritto appena puoi, così restano provate la data dell’evento e quella della richiesta.'
++favorevoli. Se lavori nel pubblico leggi prima il tuo contratto nazionale: di solito riconosce giorni distinti per ogni lutto.`
++yours. Where the agreement is silent, you can still ask for holiday or unpaid leave, which the employer may grant but is not obliged to.'
++together. Tell the employer before the absence, even by email, and keep a copy of what you sent.'
++agreement. Put the request in writing as soon as you can, so that the date of the event and of your request are both on record.'
++terms. If you work in the public sector, read your own national agreement first: it usually grants separate days for each bereavement rather than a yearly total.`
++gravidanza. Negli altri casi si usano ferie o ore previste dal contratto.'
++sostenuto. Gli studenti lavoratori hanno diritto anche a turni che agevolino la frequenza e non possono essere obbligati allo straordinario.'
++lavorativa. Consegna al rientro il certificato del centro trasfusionale: senza, l’assenza resta ingiustificata. E quella giornata non viene pagata dal datore.'
++consultare. Chiedi il testo aggiornato, con gli ultimi accordi di rinnovo.'
++pregnancy. Otherwise you use holiday or agreed hours.'
++taken. Working students are also entitled to shifts that make attending classes easier and cannot be made to work overtime.'
++day. Hand in the certificate issued by the transfusion centre on your return: without it the absence is unjustified and the day is not paid.'
++it. Ask for the current text.'

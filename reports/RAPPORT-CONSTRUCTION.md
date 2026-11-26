@@ -48,3 +48,47 @@ Aucun calcul de net, de TFR, de ferie/ROL ; aucun lien ni mention des sites du p
 6. `check-trame.py` : réponses de FAQ 40-90 mots, règle absente des deux briefs (178 réponses à rallonger après coup).
 7. `typo-nbsp.mjs` remplace en silence les tirets cadratins des libellés de sources par des virgules (186 remplacements).
 8. Limite de 20 sous-agents atteinte et budget WebSearch de la session épuisé : les lectures ont été faites par adresses directes.
+
+---
+
+# Relecture avant la phase de test — 2026-11-26
+
+Détail des lectures, phrase par phrase, avec les URL : `reports/LECTURES-SOURCES-2026-11-26.md` (section « Relecture avant test »). Plan de test : `reports/PLAN-TEST.md`.
+
+## État après relecture
+- `npm run build` OK (68 pages) ; `npx vitest run` : 108 tests verts ; `npm run check:statique` : exit 0 (seo 0/52, trame 0/67, liens 0, sources 32 dont 0 morte, simulateurs 0, hreflang 0, cookies 0, droits 0, règles 0, mot-clé 0/48). Journal : `reports/logs/dirittilavoratore-check-statique-relecture-2026-11-26.log`.
+- Toujours non faits : check:navigateur, captures, testeurs naïfs.
+
+## Confirmé sur source officielle
+- C. cost. 118/2025 et 174/2026 : lues sur gazzettaufficiale.it (G.U. 1ª s.s. n. 30 du 23/7/2025 et n. 43 du 28/10/2026), ajoutées comme sources de la page licenziamento. cortecostituzionale.it non ouvert (CAPTCHA).
+- Patrocinio 13 659,64 € (normattiva, DPR 115/2002 art. 76, note 98 : DM 22/4/2025, G.U. 11/7/2025 n. 159) ; trattamento minimo 2026 : 7 954,05 € (circ. INPS 153/2025) ; plafond 57 837 € (circ. INPS 6/2026 § 12.3) ; msg INPS 4640/2023 et 251/2026 ; scheda INPS malattia ; scheda INPS assegno matrimoniale.
+- Affirmations de la liste « non relues » : pause après 6 heures (d.lgs. 66/2003 art. 8) ; arrêt jusqu'à six mois pour l'employeur (d.lgs. 151/2001 art. 18) ; anticipation de la maternité (art. 17) ; congé parental à l'heure (art. 32 c. 1-ter) ; unions civiles (L. 76/2016 art. 1 c. 20) ; patto di prova écrit (c.c. 2096) ; L. 300/1970 art. 7 ; d.lgs. 66/2003 art. 4-5 ; DL 463/1983 art. 5 c. 14. L. 300/1970 art. 18 : relu sur normattiva (« tra un minimo di dodici e un massimo di ventiquattro mensilità » ; plus de quinze salariés dans l'unité ou la commune, plus de soixante en tout).
+
+## Corrigé
+7 corrections de fond (liste dans LECTURES) : délais de la sanction disciplinaire, déclaration de l'autre parent (ancien art. 51), fractions d'année de l'offerta, lavoro supplementare, ferie et préavis, préavis du congé parental, visite ambulatoriale.
+
+## Retiré ou marqué
+- Retiré : une douzaine d'affirmations écrites de mémoire (liste dans LECTURES), dont la date « 31 décembre 2024 » du troisième mois à 80 % (texte et note de l'outil).
+- Marqué : CCNL Terziario (libellé de la source : chiffres lus sur le texte consolidé, pas encore confrontés à la copie CNEL) ; règles de jurisprudence dites comme telles.
+
+## Forme
+- Phrase d'attaque « mot-clé : » supprimée (`ContentPage.astro`, `HomePage.astro`) ; 40 chapeaux récrits pour porter le terme naturellement.
+- FAQ : les fins de réponse de remplissage (« Chiedi il netto. », « Fatti consigliare prima. »…) remplacées par un fait lu ou un geste concret ; une soixantaine de réponses touchées dans les deux langues.
+- Privacy et cookie : restes d'un autre site retirés (« numero di rate, stato dei pagamenti », lien de partage qui n'existe pas) ; la mémoire locale du navigateur (retribuzione, data di assunzione, dipendenti) est maintenant dite, alors que les pages affirmaient que rien n'était conservé.
+- Libellés de trame italiens passés au tutoiement (copie du site `src/lib/libelles-trame.ts`).
+- Nombres : « 4000 € » à côté de « 12.000 € » (it-IT ne groupe pas 4 chiffres) → `useGrouping: 'always'` dans `src/lib/format.ts`.
+- Outils : « Contati da l'ultimo giorno » → « Contati dall'ultimo giorno » ; « Dal lunedì / Al domenica » → « Da / Fino a ».
+- Accueil : le chapeau disait « due dati », le résumé « tre dati » → chapeau récrit.
+
+## Reste à relire par un humain
+1. CCNL Terziario sur le PDF déposé au CNEL (H011) : art. 148, 149, 170, 186, 192, 238, 240, 247, 254.
+2. L. 207/2024 art. 1 c. 217 (troisième mois à 80 % : date retirée de l'écran, non lue).
+3. Texte de fond des 23 pages : relu en italien contre les articles ci-dessus ; la version anglaise n'a été relue que pour les FAQ, les chapeaux et les phrases modifiées.
+4. Règles de jurisprudence (mobbing, comporto, 180 jours) : sans arrêt cité, à valider par un avocat du travail.
+5. Tout ce qui est navigateur : champs date de MiniSim, contraste, en-tête à 1 024 px.
+
+## Défauts de factory nouveaux
+9. `src/lib/format.ts` (trame) : en `it-IT`, Intl n'insère pas le séparateur de milliers pour 4 chiffres (« 4000 € ») ; les montants à 5 chiffres et les textes en ont un. Corrigé dans le site par `useGrouping: 'always'`.
+10. Gabarit italien privacy/cookie du portefeuille : parle de « rate » et de « link di condivisione », et dit que rien n'est conservé alors que `mini-etat.ts` écrit dans localStorage (`remember`).
+11. `enBoutons` (mini-etat.ts l. 57) ne met en boutons que les champs `choisir` : les « Sì / No » avec valeur d'exemple restent des listes, alors que le brief dit « choix ≤ 5 options en boutons ». Non modifié (règle testée de la trame) ; le plan de test donne le geste `choisir=`.
+12. `check-motcle` pousse à préfixer le chapeau par « mot-clé : » ; le constructeur l'avait fait par code (`attacco`). À interdire dans le brief.

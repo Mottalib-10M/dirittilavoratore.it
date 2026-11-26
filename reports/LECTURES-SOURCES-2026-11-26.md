@@ -37,3 +37,38 @@ PAS lu sur cnel.it (archive à formulaire, recherche épuisée) : à confronter 
 - DM 11/1/2016 (exonérations de reperibilità, secteur privé) : non trouvé ; la page ne liste pas les exonérations du privé.
 - Jurisprudence de cassation (mobbing ; point de départ des 180 jours) : non lue sur source officielle ; présentée sans numéro d'arrêt, voir rapport.
 - Mesure d'1 heure des permis journaliers 104 (horaire < 6 h) : non lue, non affichée.
+
+---
+
+# Relecture avant test — 2026-11-26 (agent de relecture)
+
+Méthode : adresses directes (curl), texte lu par moi mot pour mot ; normattiva « vigente » par URN `~artN`.
+
+## Confirmé
+- **C. cost. 118/2025** — gazzettaufficiale.it, G.U. 1ª Serie speciale n. 30 du 23/7/2025, code T-250118 : https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2025-07-23&atto.codiceRedazionale=T-250118 — « Deve, pertanto, dichiararsi l'illegittimità costituzionale dell'art. 9, comma 1, del d.lgs. n. 23 del 2015, limitatamente alle parole "e non può in ogni caso superare il limite di sei mensilità" ». Le site de la Cour (CAPTCHA) n'a pas été ouvert.
+- **C. cost. 174/2026** — G.U. 1ª Serie speciale n. 43 du 28/10/2026, code T-260174 : même adresse avec `2026-10-28` et `T-260174` — « 25.- Deve, pertanto, dichiararsi l'illegittimità costituzionale dell'art. 8 della legge n. 604 del 1966, limitatamente alle parole ", se dipendenti da datore di lavoro che occupa più di quindici prestatori di lavoro" ». Les deux G.U. sont maintenant des sources affichées (`cc118`, `cc174`).
+- **Patrocinio 13 659,64 €** — normattiva, DPR 115/2002 art. 76, aggiornamento (98) : « Il Decreto 22 aprile 2025 (in G.U. 11/07/2025, n. 159) […] "L'importo indicato nell'art. 76, comma 1 […] è aggiornato a euro 13.659,64" ». Art. 126 lu aussi (10 jours, « in via anticipata e provvisoria »).
+- **Trattamento minimo 2026** — INPS circ. 153 du 19/12/2025 (PDF de la source) : « valori provvisori del trattamento minimo del 2026 » : 611,85 € par mois, 7.954,05 € par an.
+- **Plafond 57 837 €** — INPS circ. 6 du 30/1/2026, § 12.3 : « per l'anno 2026, l'importo pari a 57.836,96 euro che, arrotondato all'unità di euro, è pari a 57.837,00 euro ».
+- **INPS msg 251 du 26/1/2026** : congé parental « da 12 anni a 14 anni » depuis le 1/1/2026, salariés seulement ; mère : après le congé de maternité ; père : dès la naissance.
+- **INPS msg 4640 du 22/12/2023** : fonctionnaires, « dalle ore 10 alle 12 e dalle ore 17 alle 19 di tutti i giorni (compresi domeniche e festivi) », « fino a nuove disposizioni » (TAR Lazio 16305/2023).
+- **INPS scheda malattia** (lue ce jour) : 50 % du 4e au 20e jour, 66,66 % du 21e au 180e ; fasce 10-12 / 17-19 ; sanctions 1re / 2e / 3e absence ; « L'eventuale assenza alla visita ambulatoriale può dar luogo all'applicazione delle sanzioni per seconda visita ».
+- **INPS scheda assegno matrimoniale** : 7 jours de rétribution ; ouvriers d'entreprises industrielles ou artisanales (la fiche liée est celle du paiement direct aux « operai non occupati », 15 jours travaillés dans les 90 précédents) ; demande dans l'année.
+- normattiva, lus ce jour : d.lgs. 66/2003 art. 4, 5, 6, 8, 17 c. 5 ; d.lgs. 151/2001 art. 14, 16, 17, 18, 20, 22, 27-bis, 32 (c. 1-ter, 3, 4), 34, 42 (c. 5 à 5-quinquies), 47, 51 ; L. 104/1992 art. 33 (c. 3, 3-bis, 5, 6, 6-bis, 7-bis) ; L. 300/1970 art. 7 et 10 ; L. 604/1966 art. 2, 6 (dont C. cost. 111/2025 en note), 8 ; d.lgs. 23/2015 art. 6, 8, 9 ; c.c. 2096, 2109, 2943, 2945 ; DL 463/1983 art. 5 c. 10, 13, 14 ; L. 76/2016 art. 1 c. 20 ; d.lgs. 81/2015 art. 6 ; DM 278/2000 art. 3 ; L. 69/1992 art. 1.
+
+## Corrigé selon la source
+- Sanction disciplinaire : « il licenziamento segue termini più brevi » était faux (60 jours contre 20) → corrigé.
+- Malattia del figlio : la « dichiarazione che l'altro genitore non è in congedo » venait de l'ancien art. 51 (remplacé en 2012) → retirée (FAQ et texte de fond).
+- Offerta di conciliazione, fractions d'année : réponse récrite d'après d.lgs. 23/2015 art. 8 (reproportionnement, 15 jours = 1 mois).
+- Lavoro supplementare du temps partiel : « serve il tuo consenso » remplacé par l'art. 6 du d.lgs. 81/2015 (25 %, + 15 %, refus motivé) ; paramètres `partTime`, source `dlgs81`.
+- Ferie pendant le préavis : réponse fondée sur c.c. 2109 dernier alinéa.
+- Congé parental : préavis de 5 jours, 2 jours à l'heure (art. 32 c. 3).
+- Visite ambulatoriale manquée : « peut déclencher les sanctions de la 2e absence » (mot de l'INPS), au lieu de « vaut une autre absence ».
+
+## Retiré (non lu sur source officielle)
+- « Le troisième mois à 80 % concerne les congés finis après le 31 décembre 2024 » (L. 207/2024 art. 1 c. 217 : normattiva ne sert que les 100 premiers alinéas de l'article ; non lu) → date retirée du texte et de la note de l'outil ; renvoi au fascicolo INPS.
+- Maladie pendant le préavis dans le Terziario (article non listé dans les lectures) ; jours payés du secteur public pour l'enfant malade ; « jours distincts pour chaque deuil » du secteur public ; remariage et mariage seulement religieux ; « l'employeur peut décider avant les cinq jours si la défense est déjà présentée » ; « le certificat peut limiter les sorties » ; « plusieurs contrôles dans la même période » ; gratuité de l'assistance syndicale ; adhésion au syndicat pour l'impugnazione ; cumul 104 + congedo straordinario « admis par l'INPS » (ramené à ce que dit la loi) ; reprise effective du travail entre deux périodes de congé (renvoi au patronato).
+
+## Marqué à l'écran
+- **CCNL Terziario** : toujours PAS confronté au texte déposé au CNEL. L'archive CNEL n'a pas d'adresse directe par contrat (formulaire qui interroge une API) ; l'appel à cette API a été refusé par le contrôle de permissions de la session et je ne l'ai pas contourné. Le libellé de la source dit maintenant : « Cifre lette sul testo consolidato in vigore dal 22 marzo 2024, non ancora confrontate con la copia depositata al CNEL: verifica sul tuo contratto ».
+- Règles tirées de la jurisprudence (ferie et comporto, maladie causée par le travail, renonciation après le comporto, point de départ des 180 jours, mobbing) : dites comme telles (« secondo i giudici », « non scritta nella legge »), sans numéro d'arrêt.
