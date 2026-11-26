@@ -19,7 +19,7 @@ bash ~/Documents/GitHub/_trame/test-naif/check-puis-captures.sh \
          '/it/licenziamento/|taper=#m-licenziamento-ass=2012-04-02|taper=#m-licenziamento-lic=2026-11-16|taper=#m-licenziamento-dip=40|taper=#m-licenziamento-ret=1850' \
   --neuf '/it/preavviso-dimissioni/|choisir=#m-preavviso-liv=3|taper=#m-preavviso-anni=2|taper=#m-preavviso-com=2026-12-03|taper=#m-preavviso-ret=1500' \
   --neuf '/it/legge-104/|cliquer=[data-boutons] button:nth-of-type(2)' \
-         '/it/permessi-legge-104/|choisir=#m-permessi104-tipo=3|taper=#m-permessi104-ore=20|taper=#m-permessi104-pieno=40|taper=#m-permessi104-gs=5'
+         '/it/permessi-legge-104/|choisir=#m-permessi104-tipo=3|taper=#m-permessi104-mie=20|taper=#m-permessi104-pieno=40|taper=#m-permessi104-gs=5'
 ```
 
 ## Gestes de capture sur ce site
@@ -52,7 +52,7 @@ Contratto del Terziario, V livello, 2 anni di servizio, 1.500 € lordi al mese.
 Sa moglie a une disabilité grave reconnue (verbale legge 104), elle vit à la maison. Lui travaille en part-time verticale : 20 ore a settimana su tre giorni, dans une entreprise où le temps plein est de 40 ore su 5 giorni. Téléphone pour WhatsApp et la météo, lit lentement, **lit couramment l'italien**, se méfie de l'e-mail et des sigles. A vu avant : le résultat Google « Permessi legge 104 ».
 - Page 1 : `/it/legge-104/` ; cliqué : 2e bouton « Un familiare che assisto » (les champs « Chi è per te » = coniuge et « È ricoverato a tempo pieno? » = No restent sur leur valeur).
   Attendu : 3 jours de permis payés par mois, priorité au lavoro agile, congedo straordinario possible.
-- Page 2 : `/it/permessi-legge-104/` ; `#m-permessi104-tipo = 3` (part-time verticale o misto), `#m-permessi104-ore = 20`, `#m-permessi104-pieno = 40`, `#m-permessi104-gs = 5`.
+- Page 2 : `/it/permessi-legge-104/` ; `#m-permessi104-tipo = 3` (part-time verticale o misto), `#m-permessi104-mie = 20`, `#m-permessi104-pieno = 40`, `#m-permessi104-gs = 5`.
   Attendu (moteur ; formule du message INPS 3114/2018 : 3 × 20 / 40 = 1,5, fraction jusqu'à 0,5 arrondie vers le bas) : **1 jour** par mois ; plafond en heures 20 / 5 × 3 = **12 heures**.
 - Sa question : « quanti giorni di permesso ho al mese per assistere mia moglie ? » ; second souci : « che cosa fanno dei miei dati ? » (pied de page, pages Privacy et Cookie dans les captures « -replis » du parcours).
 

@@ -217,13 +217,13 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
   permessi104: (lang) => { const k = kit(lang); const { t } = k; return {
     title: t('Giorni e ore di permesso 104 questo mese', 'Law 104 leave days and hours this month'), cta: '', exemple: t('Esempio: tempo pieno, 40 ore su 5 giorni a settimana.', 'Example: full time, 40 hours over 5 days a week.'),
     inputs: [{ id: 'tipo', label: t('Il tuo orario', 'Your working pattern'), def: 1, options: [{ value: '1', label: t('Tempo pieno', 'Full time') }, { value: '2', label: t('Part-time orizzontale (tutti i giorni, meno ore)', 'Horizontal part-time (every day, fewer hours)') }, { value: '3', label: t('Part-time verticale o misto (solo alcuni giorni)', 'Vertical or mixed part-time (some days only)') }] },
-      { id: 'ore', label: t('Le tue ore a settimana', 'Your hours a week'), def: 24, max: 60, decimals: 1, showIf: (v) => v.tipo !== 1 },
+      { id: 'mie', label: t('Le tue ore a settimana', 'Your hours a week'), def: 24, max: 60, decimals: 1, showIf: (v) => v.tipo !== 1 },
       { id: 'pieno', label: t('Ore a settimana del tempo pieno', 'Full-time hours a week'), def: E.ore, max: 60, decimals: 1 },
       { id: 'gs', label: t('Giorni lavorativi a settimana del tempo pieno', 'Full-time working days a week'), def: E.giorniSettimana, max: 7 }],
-    run: (v) => { const x = M.permessi104({ tipo: v.tipo, ore: v.tipo === 1 ? v.pieno : v.ore, orePieno: v.pieno || 1, giorniPieno: v.gs || 1 }); const h = Math.floor(x.oreMese); const m = Math.round((x.oreMese - h) * 60);
+    run: (v) => { const x = M.permessi104({ tipo: v.tipo, ore: v.tipo === 1 ? v.pieno : v.mie, orePieno: v.pieno || 1, giorniPieno: v.gs || 1 }); const h = Math.floor(x.oreMese); const m = Math.round((x.oreMese - h) * 60);
       return { head: [t('Giorni di permesso al mese', 'Leave days a month'), k.gg(x.giorni)],
         rows: [[t('Se li usi a ore, al massimo', 'If you take them by the hour, at most'), t(`${h} ore${m ? ` e ${m} minuti` : ''}`, `${h} hours${m ? ` ${m} minutes` : ''}`)],
-          ...(v.tipo !== 1 ? [[t('Percentuale del tuo part-time', 'Your part-time percentage'), `${k.num((v.ore / (v.pieno || 1)) * 100)}${'%'}`] as [string, string]] : [])],
+          ...(v.tipo !== 1 ? [[t('Percentuale del tuo part-time', 'Your part-time percentage'), `${k.num((v.mie / (v.pieno || 1)) * 100)}${'%'}`] as [string, string]] : [])],
         note: v.tipo === 3 ? t(`Dal ${P.l104.sogliaPartTime}% in su i tre giorni restano interi; fino al 50% l’INPS li riduce in proporzione e arrotonda.`, `From ${P.l104.sogliaPartTime}% up you keep all three days; up to 50% INPS reduces them in proportion and rounds.`) : t('Nel tempo pieno e nel part-time orizzontale i giorni restano tre.', 'In full-time and horizontal part-time work the days stay at three.'),
         sources: t('L. 104/1992 art. 33; INPS, messaggio 3114 del 7 agosto 2018 e circolare 45 del 19 marzo 2021.', 'Law 104/1992 art. 33; INPS message 3114 of 7 August 2018 and circular 45 of 19 March 2021.') }; } }; },
 
@@ -370,7 +370,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
         sources: t('D.lgs. 66/2003 artt. 4 e 5; CCNL Terziario (Confcommercio) artt. 148 e 149.', 'Legislative Decree 66/2003 arts. 4 and 5; Terziario agreement (Confcommercio) arts. 148 and 149.') }; } }; },
 };
 
-export const KINDS = Object.keys(SPECS);
+export const KINDS = () => Object.keys(SPECS);
 export function getSpec(kind: string, lang: string): MiniSpec {
   const f = SPECS[kind];
   if (!f) throw new Error(`mini-specs : aucun mini-simulateur « ${kind} » — à décrire dans src/lib/mini-specs.ts`);
