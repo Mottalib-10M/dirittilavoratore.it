@@ -78,7 +78,8 @@ export function perditaVisita(retMensile: number, giorniMalattia: number, assenz
 }
 /** Permessi 104 nel part-time (INPS, messaggio 3114/2018 e circolare 45/2021). tipo: 1 tempo pieno, 2 orizzontale, 3 verticale o misto. */
 export function permessi104(o: { tipo: number; ore: number; orePieno: number; giorniPieno: number }): { giorni: number; oreMese: number } {
-  const pct = (o.ore / o.orePieno) * 100; const pieno = o.tipo === 1 || pct >= P.l104.sogliaPartTime;
+  // circ. INPS 45/2021 § 4.1: orizzontale mai ridotto; verticale o misto « superiore al 50% » mai ridotto
+  const pct = (o.ore / o.orePieno) * 100; const pieno = o.tipo !== 3 || pct > 50;
   let giorni = P.l104.giorniMese;
   if (!pieno && o.tipo === 3) { const x = (o.ore / o.orePieno) * P.l104.giorniMese; giorni = x - Math.floor(x) > 0.5 ? Math.ceil(x) : Math.floor(x); }
   // massimale orario: l'orario del lavoratore diviso per i giorni settimanali del tempo pieno, per 3

@@ -69,3 +69,9 @@ Sa moglie a une disabilité grave reconnue (verbale legge 104), elle vit à la m
 - Dates d'exemple calculées depuis aujourd'hui (lettre de licenciement = aujourd'hui − 25 jours, etc.) : les valeurs tapées des cas ne changent pas.
 - Mémoire entre pages : la date de la lettre (`dl-lettera`) passe de `/it/termine-impugnazione-licenziamento/` à `/it/licenziamento/` ; retaper la même date = avertissement, pas anomalie.
 - Captures : dossier `reports/test-naif-2026-11-27-tour02/captures/`.
+
+## Tour 03 (2026-11-27 soir) — correction de fond 104
+- Franco, page 1 : `/it/legge-104/` ; cliqué « Un familiare che assisto », puis « Il tuo orario » = « Part-time verticale o misto », puis `#m-l104-pct = 50` → attendu en gros « Sì: 1 giorno di permesso pagato al mese », ligne dessous « part-time verticale al 50%: 3 × 50% = 1,50, arrotondato a 1 ».
+- Gestes (`reports/logs/passage.sh`) : `cliquer=[data-boutons] button:has-text("Part-time verticale")` (le `[data-choix="3"]` n'est pas unique : « Chi è per te » a aussi une option 3), `taper=#m-l104-pct=50`.
+- Daniela : la 2e ligne de `/it/termine-impugnazione-licenziamento/` dit « Solo dopo aver contestato entro il … : ricorso al giudice entro il ».
+- Luca : la rubrique du menu s'appelle « Contratto » (Dimissioni, malattia, orario), plus « Malattia ».

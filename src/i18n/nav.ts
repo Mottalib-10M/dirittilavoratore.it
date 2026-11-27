@@ -8,8 +8,8 @@ const CORE: Record<Locale, Record<string, string>> = {
 };
 /** Menu per situazione (§17.9): sei rubriche corte, una riga `sub` ciascuna. */
 export const GROUP_LABEL: Record<Locale, Record<Group, [string, string]>> = {
-  it: { licenziamento: ['Licenziamento', 'Mi hanno licenziato'], disciplina: ['Disciplina', 'Contestazione o mobbing'], malattia: ['Malattia', 'Dimissioni, malattia, orario'], l104: ['Legge 104', 'Disabilità e assistenza'], genitori: ['Genitori', 'Nascita e figli'], permessi: ['Permessi', 'Matrimonio, lutto, eventi'] },
-  en: { licenziamento: ['Dismissal', 'I have been dismissed'], disciplina: ['Discipline', 'Charges or bullying'], malattia: ['Sickness', 'Resigning, sick leave, hours'], l104: ['Law 104', 'Disability and care'], genitori: ['Parents', 'Birth and children'], permessi: ['Leave', 'Wedding, bereavement, events'] },
+  it: { licenziamento: ['Licenziamento', 'Mi hanno licenziato'], disciplina: ['Disciplina', 'Contestazione o mobbing'], malattia: ['Contratto', 'Dimissioni, malattia, orario'], l104: ['Legge 104', 'Disabilità e assistenza'], genitori: ['Genitori', 'Nascita e figli'], permessi: ['Permessi', 'Matrimonio, lutto, eventi'] },
+  en: { licenziamento: ['Dismissal', 'I have been dismissed'], disciplina: ['Discipline', 'Charges or bullying'], malattia: ['Contract', 'Resigning, sick leave, hours'], l104: ['Law 104', 'Disability and care'], genitori: ['Parents', 'Birth and children'], permessi: ['Leave', 'Wedding, bereavement, events'] },
 };
 export const label = (id: string, lang: Locale) => CORE[lang][id] ?? pageById(id)?.[lang].nav ?? id;
 const link = (id: string, lang: Locale): NavLink => ({ href: route(id, lang), label: label(id, lang) });
