@@ -62,3 +62,10 @@ Sa moglie a une disabilité grave reconnue (verbale legge 104), elle vit à la m
 3. L'en-tête à 1 024 px (6 rubriques) et le contraste de la charte rouge / vert (check:navigateur).
 4. La mention d'exemple (« Esempio: dipendente a tempo pieno assunto il 1° marzo 2019… ») disparaît dès qu'un champ est modifié.
 5. Dire aux testeurs que les pages longues sont coupées après 6 écrans et que les « -replis » montrent la page avec tout ouvert.
+
+## Mise à jour du 2026-11-27 (portage des correctifs D, D3, D4, D5)
+- Les Oui / Non et les listes de 5 options au plus sont des **boutons** `[data-boutons] [data-choix=<valeur>]` (plus de `<select>`) : niveau du Terziario, type d'horaire 104, « Chi ha la disabilità », etc.
+- Gestes du tour 02 (`reports/logs/passage.sh`) : Luca `cliquer=[data-choix="3"]` (IV e V livello) ; Franco `/it/legge-104/|cliquer=[data-boutons] button:has-text("Un familiare che assisto")` (le Oui / Non « Invalidità… » est aussi en boutons : `[data-choix="2"]` n'est plus unique) ; `/it/permessi-legge-104/|cliquer=[data-choix="3"]`.
+- Dates d'exemple calculées depuis aujourd'hui (lettre de licenciement = aujourd'hui − 25 jours, etc.) : les valeurs tapées des cas ne changent pas.
+- Mémoire entre pages : la date de la lettre (`dl-lettera`) passe de `/it/termine-impugnazione-licenziamento/` à `/it/licenziamento/` ; retaper la même date = avertissement, pas anomalie.
+- Captures : dossier `reports/test-naif-2026-11-27-tour02/captures/`.

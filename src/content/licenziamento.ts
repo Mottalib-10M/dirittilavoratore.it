@@ -177,7 +177,7 @@ const pages: PageDef[] = [
     },
   },
   {
-    id: 'termine', group: 'licenziamento', order: 5, mini: 'termine', related: ['costocausa', 'licenziamento', 'giustacausa'], sources: ['l604', 'cpc', 'cc', 'l742'],
+    id: 'termine', group: 'licenziamento', order: 5, mini: 'termine', related: ['licenziamento', 'costocausa', 'giustacausa'], sources: ['l604', 'cpc', 'cc', 'l742'],
     it: {
       slug: 'termine-impugnazione-licenziamento', nav: 'Termine per impugnare', card: 'I due giorni da non superare: 60 giorni per impugnare, 180 per il ricorso.',
       title: 'Termine impugnazione licenziamento: 60 e 180 giorni, date',
