@@ -1,0 +1,27 @@
+2/3 check:navigateur (sous verrou) → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/dirittilavoratore.it/reports/logs/dirittilavoratore.it-navigateur-2026-11-27T00-23-19.log
+port libre : 51044
+3/3 captures → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/dirittilavoratore.it/reports/logs/dirittilavoratore.it-captures-2026-11-27T00-23-19.log
+captures : /it/ → /it/, déjà capturée : ignorée
+découpe : pages coupées au plafond : 01-accueil-replis, 03-it-licenziamento-replis, 04-it-termine-impugnazione-licenziamento-replis, 05-it-preavviso-dimissioni-replis, 06-it-legge-104-replis, 07-it-permessi-legge-104-replis, 08-it-congedo-per-lutto-replis, 09-it-termine-impugnazione-licenziamento-20-replis, 10-it-licenziamento-2012-04-02-2026-11-16-4-replis, 11-it-preavviso-dimissioni-3-2-2026-12-03-1-replis, 12-it-legge-104-2--replis, 13-it-permessi-legge-104-3-20-40-5-replis
+découpe : 126 image(s), 0 vide(s) retirée(s)
+captures : 28 écran(s) de départ dans /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/dirittilavoratore.it/reports/test-naif-2026-11-26-tour01/captures · it-IT Europe/Rome · erreurs JS : 0 · ANOMALIES : geste « taper=#m-preavviso-ret=1500 » : locator.fill: Timeout 30000ms exceeded. | geste « taper=#m-permessi104-pieno=40 » : écran inchangé | geste « taper=#m-permessi104-gs=5 » : écran inchangé
+exit=1
+--- diagnostic : tous les contrôles navigateur ---
+## check-layout
+check-layout: 52 pages × 4 largeurs, 0 défaut(s)
+## check-layout exit=0
+## check-url-propre
+check-url-propre: 52 page(s) du sitemap, 0 défaut(s)
+## check-url-propre exit=0
+## check-premier-ecran
+check-premier-ecran : 0 page(s) fautive(s) sur 48 page(s) à simulateur (52 pages lues)
+## check-premier-ecran exit=0
+## check-nombres
+  40 page(s), 0 champ(s) mal formaté(s)
+## check-nombres exit=0
+## check-contraste
+check-contraste: 52 page(s), 0 texte(s) sous le seuil
+## check-contraste exit=0
+## check-saisie
+check-saisie: 20 page(s) à calculateur, 0 défaut(s)
+## check-saisie exit=0

@@ -1,0 +1,9 @@
+1/3 check:statique → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/dirittilavoratore.it/reports/logs/dirittilavoratore.it-statique-2026-11-27T08-11-25.log
+2/3 check:navigateur (sous verrou) → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/dirittilavoratore.it/reports/logs/dirittilavoratore.it-navigateur-2026-11-27T08-19-54.log
+port libre : 60331
+3/3 captures → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/dirittilavoratore.it/reports/logs/dirittilavoratore.it-captures-2026-11-27T08-19-54.log
+captures : /it/ → /it/, déjà capturée : ignorée
+découpe : pages coupées au plafond : 01-accueil-replis, 03-it-licenziamento-replis, 04-it-termine-impugnazione-licenziamento-replis, 05-it-preavviso-dimissioni-replis, 06-it-legge-104-replis, 07-it-permessi-legge-104-replis, 08-it-congedo-per-lutto-replis, 09-it-termine-impugnazione-licenziamento-20-replis, 10-it-licenziamento-2012-04-02-2026-11-16-4-replis, 11-it-preavviso-dimissioni-3-2-2026-12-03-d-replis, 12-it-legge-104-2--replis, 13-it-permessi-legge-104-3-20-replis
+découpe : 126 image(s), 0 vide(s) retirée(s)
+captures : 28 écran(s) de départ dans /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/dirittilavoratore.it/reports/test-naif-2026-11-26-tour01/captures · it-IT Europe/Rome · erreurs JS : 0
+exit=0

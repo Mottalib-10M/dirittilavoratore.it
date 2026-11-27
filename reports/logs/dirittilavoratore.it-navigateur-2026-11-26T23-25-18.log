@@ -1,0 +1,51 @@
+
+> dirittilavoratore.it@0.1.0 check:navigateur
+> $HOME/Documents/GitHub/_trame/avec-verrou-playwright.sh sh -c 'node scripts/check-layout.mjs . && node scripts/check-url-propre.mjs . && node scripts/check-premier-ecran.mjs . && node scripts/check-nombres.mjs . && node scripts/check-contraste.mjs . && node scripts/check-saisie.mjs .'
+
+check-layout: 52 pages × 4 largeurs, 46 défaut(s)
+  [desktop] /en/bereavement-leave/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/challenging-a-dismissal/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/compulsory-maternity-leave/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/disciplinary-charge/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/dismissal-challenge-deadline/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/dismissal-for-just-cause/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/dismissal/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/economic-dismissal/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/extended-carer-leave/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/law-104-benefits/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/law-104-paid-leave-hours/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/marriage-leave/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/optional-maternity-leave/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/overtime-limits/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/paid-carer-leave-or-unpaid/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/paid-leave-for-events/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/parental-leave-pay/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/paternity-leave/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/resignation-notice/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/sick-child-leave/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/sick-leave-home-visit-hours/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/sick-leave-job-protection/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /en/workplace-bullying/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/aspettativa-retribuita-104/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/congedo-malattia-figlio/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/congedo-matrimoniale/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/congedo-parentale/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/congedo-paternita/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/congedo-per-lutto/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/congedo-straordinario-104/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/contestazione-disciplinare/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/giustificato-motivo-oggettivo/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/impugnazione-licenziamento/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/legge-104/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/licenziamento-giusta-causa/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/licenziamento/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/maternita-facoltativa/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/maternita-obbligatoria/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/mobbing/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/orari-visita-fiscale/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/periodo-di-comporto/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/permessi-legge-104/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/permessi-retribuiti/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/preavviso-dimissioni/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/straordinari/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
+  [desktop] /it/termine-impugnazione-licenziamento/ — blanc avant le titre : 85 px sous l'en-tête (≤ 80) — date à droite sur une ligne fine, pas seule sur sa ligne
