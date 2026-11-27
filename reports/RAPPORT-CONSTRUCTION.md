@@ -114,3 +114,29 @@ Détail des lectures, phrase par phrase, avec les URL : `reports/LECTURES-SOURCE
 - Tour 02 des testeurs (opus, un par un) : Daniela 7/7/8, Luca 7/8/9, Franco 7/7/8 → 7,0 / 7,3 / 8,3 (tour 01 : 7,0 / 7,0 / 8,0). check-test-naif : 0 défaut. VALIDÉ. Arrêt : aucune correction après le tour.
 - Priorités suivantes (synthese.md) : réponse « Sì: 3 giorni » de la 104 trompeuse pour un part-time (demander l'horaire) ; 2e date du recours lue comme acquise ; accueil par situation (maquette) ; démission rangée sous « Malattia » et « Poi » vers le comporto.
 - Défauts de factory : « Cosa abbiamo ipotizzato » et « (valori di esempio) » restent après saisie du champ replié (MiniSim) ; `decoupe.py` met l'accueil avant le cas du testeur dans le lot (ETAT-D4 annonçait « son cas d'abord ») ; D6 arrivé pendant la file du verrou, non porté.
+
+---
+
+# Tour 03 — correction de fond (permessi 104 en part-time) et portage D6 à D9 — 2026-11-27 soir
+
+## Erreur de fond corrigée
+- AVANT : l'outil `/it/legge-104/` (spec `l104`) affichait en gros « Sì: 3 giorni di permesso pagato al mese » pour tout le monde ; la réserve « meno se sei in part-time verticale… » était en petit. Faux pour Franco (part-time verticale 50 % → 1 jour).
+- APRÈS : l'outil demande « Il tuo orario di lavoro » en boutons (Tempo pieno / Part-time orizzontale / Part-time verticale o misto), visible dès que des permis sont dus (hors repli, `choisir` : pas de réponse avant le choix) ; en verticale, « Le tue ore in % del tempo pieno » (décisif, hors repli). Réponse en gros : « Sì: 1 giorno di permesso pagato al mese » à 50 %, ligne dessous « part-time verticale al 50%: 3 × 50% = 1,50, arrotondato a 1 » ; > 50 % et orizzontale : 3 jours ; formule à 0 jour : pas de chiffre, « Da chiedere all’INPS » (ton attention) ; « o 2 ore al giorno » seulement pour le travailleur handicapé à temps plein (heures journalières en part-time non lues). Ton : favorable (Sì), defavorable (No).
+- Moteur `permessi104` : jours entiers si verticale « superiore al 50% » (avant : ≥ 51 %, 50,5 % donnait 2 jours). Outil `permessi104` : note « 3 × N% = x, arrotondato » ; 0 jour → « da chiedere all’INPS ».
+- Sources LUES le 27/11/2026 (URL et phrases dans `LECTURES-SOURCES-2026-11-26.md`, section Tour 03) : L. 104/1992 art. 33 c. 3 (normattiva ; ne dit rien du part-time) ; msg INPS 3114/2018 § 2 (formule, « arrotondato all’unità inferiore o a quella superiore a seconda che la frazione sia fino allo 0,50 o superiore », orizzontale non réduit) ; circ. INPS 45/2021 § 4-4.1 (settore privato ; verticale/misto « superiore al 50% » non réduit ; « fino al 50% » formule du msg 3114).
+- Test : `tests/site-2026-11-27-l104.test.ts` (temps plein, orizzontale, verticale 50 %, 50,5 %, 60 %, 40 %, 20 %, 10 % → INPS, % vide, visibilité des champs, No).
+
+## Autres corrections (sûres)
+- Licenciement, 2e date (`termine`, contestation non envoyée) : « Ultimo giorno per il ricorso al giudice, se spedisci la contestazione il … » → « Solo dopo aver contestato entro il 15 gennaio 2027: ricorso al giudice entro il mercoledì 14 luglio 2027 ».
+- Menu : la rubrique « Malattia » (démission, comporto, visite, heures sup.) devient « Contratto » (« Dimissioni, malattia, orario ») ; en anglais « Contract ». Structure de l'accueil inchangée.
+
+## Portage factory D6 à D9 (base `_trame` d176c91 = D5, trame HEAD 32a0731)
+- Copie directe (fichiers non modifiés par le site) : `.gitignore`, `scripts/check-trame.py`, `MiniSimAutonome.tsx`, `kit.tsx`, `exemple-page.ts`, `mini-etat.ts`, tests 27, 27b, 27c, 27d, testeurs-naifs, testeurs-naifs-2026-11-14 ; nouveaux tests 27e, 27f, 27g.
+- Fusion trois voies : `mini-types.ts` (sans conflit, champ `date` gardé) ; `MiniSim.tsx` (1 conflit d'imports : imports de la trame + `dayNum/isoOf/dataBreve` du champ date du site) ; `libelles-trame.ts` (table en conflit : trame prise, ligne `it` au tutoiement : « La tua risposta », « Le tue risposte, riprese dalla pagina precedente », pastilles Sì / Attenzione / No, « Affina il calcolo: N altri dati », « Cambiano il risultato. Per ora »).
+- `.pyc` : 15 fichiers retirés de l'index (`git rm --cached`), `__pycache__/` dans `.gitignore`. Pas d'assouplissement l. 84 ni d'appel conditionnel d'`exempleEnLigne` dans ce site : rien à retirer.
+- Ton : seule la spec `l104` a une `reponse` (jugement) ; les autres cartes `verdict` n'ont pas de `reponse` → pas de ton. Contraste des tons sur le fond réel du résultat (`--tinta` #FBEFF0) : favorable 6,35, attention 6,32, défavorable 7,40 ; pastilles 6,49 / 6,37 / 6,80.
+- Contrôles : tsc 0, vitest 206/206, build OK, check:statique 0 (`reports/logs/check-statique-tour03.log`). Commits 84d82f2, de5754a.
+- Passage 05 sous verrou (`reports/logs/passage-05.log`) : exit 0, 130 images, erreurs JS 0 (console.error compris, D9). Vu à l'écran : Franco « Sì: 1 giorno di permesso pagato al mese » en vert, pastille « Sì », ligne « 3 × 50% = 1,50, arrotondato a 1 » ; boutons d'exemple enfoncés (« No » de « È ricoverato », « Tempo pieno » de permessi104 avec la mention « Esempio: tempo pieno… ») ; Daniela « Solo dopo aver contestato entro il 15 gennaio 2027… » ; menu « Contratto ».
+- Tour 03 des testeurs (opus, un par un) : Daniela 8/7/8, Luca 8/7/8, Franco 7/7/8 → 7,7 / 7,0 / 8,0 (tour 02 : 7,0 / 7,3 / 8,3). check-test-naif : 0 défaut. VALIDÉ. Arrêt : aucune correction après le tour.
+- Reproches qui restent (synthese.md) : 2e date du recours encore lue « jusqu'en juillet » ; 104 « 1 giorno » ou « 12 ore » et phrase « arrotonda per difetto fino a ,50 » ; « 15 giorni » en gros au lieu de l'ultimo giorno ; accueil centré sur le licenciement.
+- Défauts de factory : libellé D6 « Cambia il risultato. Per ora » lu comme un ordre (Luca) ; pastille D8 « Sì » redondante au-dessus d'une réponse qui commence déjà par « Sì: » (Franco) ; phrase de mémoire « Teniamo la tua scelta » sans dire quelle scelta (Daniela).
