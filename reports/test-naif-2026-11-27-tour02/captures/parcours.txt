@@ -1,0 +1,28 @@
+01 / → /it/
+02 menu ☰ ouvert (rubriques dépliées)
+01 même page, replis ouverts (« 01-accueil-replis-… »)
+03 /it/licenziamento/
+03 même page, replis ouverts (« 03-it-licenziamento-replis-… »)
+04 /it/termine-impugnazione-licenziamento/
+04 même page, replis ouverts (« 04-it-termine-impugnazione-licenziamento-replis-… »)
+05 /it/preavviso-dimissioni/
+05 même page, replis ouverts (« 05-it-preavviso-dimissioni-replis-… »)
+06 /it/legge-104/
+06 même page, replis ouverts (« 06-it-legge-104-replis-… »)
+07 /it/permessi-legge-104/
+07 même page, replis ouverts (« 07-it-permessi-legge-104-replis-… »)
+08 /it/congedo-per-lutto/
+08 même page, replis ouverts (« 08-it-congedo-per-lutto-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+09 /it/termine-impugnazione-licenziamento/ (gestes : taper=#m-termine-ric=2026-11-16)
+09 même page, replis ouverts (« 09-it-termine-impugnazione-licenziamento-20-replis-… »)
+10 /it/licenziamento/ (gestes : taper=#m-licenziamento-ass=2012-04-02 · taper=#m-licenziamento-lic=2026-11-16 · taper=#m-licenziamento-dip=40 · taper=#m-licenziamento-ret=1850)
+10 même page, replis ouverts (« 10-it-licenziamento-2012-04-02-2026-11-16-4-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+11 /it/preavviso-dimissioni/ (gestes : cliquer=[data-choix="3"] · taper=#m-preavviso-anni=2 · taper=#m-preavviso-com=2026-12-03 · ouvrir=details[data-repli]:has(#m-preavviso-ret) · taper=#m-preavviso-ret=1500)
+11 même page, replis ouverts (« 11-it-preavviso-dimissioni-3-2-2026-12-03-d-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+12 /it/legge-104/ (gestes : cliquer=[data-boutons] button:has-text("Un familiare che assisto"))
+12 même page, replis ouverts (« 12-it-legge-104-Un-familiare-che-assisto-replis-… »)
+13 /it/permessi-legge-104/ (gestes : cliquer=[data-choix="3"] · taper=#m-permessi104-mie=20)
+13 même page, replis ouverts (« 13-it-permessi-legge-104-3-20-replis-… »)
