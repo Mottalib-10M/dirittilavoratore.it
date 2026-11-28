@@ -8,7 +8,8 @@ const description = GA4_ID ? 'Google Analytics audience measurement cookies and 
 ---
 {/* Page générée par scripts/gen-legal-pages.py (trame, décision GA4 du 2026-10-17). Ne pas
      retoucher à la main : relancer le script. Un passage propre au site se garde entre
-     les marqueurs site:debut et site:fin. */}
+     les marqueurs site:debut et site:fin (en tête de page : site-tete:debut et site-tete:fin). Corrigée
+     à la main : ajouter ici la phrase RELUE de gen-legal-pages.py (plus jamais récrite). */}
 <PageLayout title={title} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: 'Cookies' }]} showAuthor={false}>
   <div class="prose prose-slate max-w-none">
     <h1>Cookies</h1>
@@ -28,7 +29,7 @@ const description = GA4_ID ? 'Google Analytics audience measurement cookies and 
     </>)}
     {CLARITY_ID && (<><h2>Microsoft Clarity, cookie-free</h2><p>Page stability is monitored with Microsoft Clarity in cookie-free mode: Clarity sets no cookies, each page view gets a single-use identifier, and page content and your inputs are masked. Blocking <code>clarity.ms</code> stops it.</p></>)}
     <h2>What you type</h2>
-    <p>Calculations run in your browser: what you enter is sent to no server. So that you need not retype it on other pages, a few values may stay in your browser’s local storage, on your device: they are not cookies, nobody else reads them, and you remove them by clearing the site’s data in your browser.</p>
+    <p>Calculations run in your browser: what you enter is sent to no server and is gone when you close the page.</p>
     <p>Questions: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Last updated: {LAST_UPDATED}.</p>
   </div>
 </PageLayout>
