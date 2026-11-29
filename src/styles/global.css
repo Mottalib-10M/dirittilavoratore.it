@@ -172,3 +172,6 @@ main:has(.bandeau) > [data-fil] { background: var(--rosso); box-shadow: 0 0 0 10
 main:has(.bandeau) > [data-fil] * { color: #fff; }
 main:has(.bandeau) > [data-fil] + div { padding-top: 0; }
 main:has(> [data-fil]) .bandeau { margin-top: 0; }
+/* 2026-11-29 : pagine senza percorso (home) — la fascia rossa parte subito sotto la testata, senza striscia bianca */
+main:not(:has(> [data-fil])):has(.bandeau) > div:first-child { padding-top: 0; }
+main:not(:has(> [data-fil])) .bandeau { margin-top: 0; }
