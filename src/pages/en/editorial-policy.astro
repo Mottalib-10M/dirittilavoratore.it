@@ -5,8 +5,8 @@ import { route } from '../../i18n/routes';
 const lang = 'en';
 ---
 <PageLayout title={`Editorial policy – ${SITE_NAMES[lang]}`} description="Where the deadlines, months of pay, leave days and amounts published here come from, who answers for them, when they are reread and what happens when an error is reported." lang={lang} noindex={true} breadcrumbs={[{ label: 'Editorial policy' }]} showAuthor={false}>
+  <header class="bandeau bandeau-simple"><h1 class="text-3xl font-bold md:text-4xl">Editorial and corrections policy</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Editorial and corrections policy</h1>
     <p>A deadline that is one day off can lose a case; leave worked out wrongly can cost a job. Here is where our information comes from and what we do when a piece of it is wrong.</p>
     <h2>Responsibility</h2>
     <p>{AUTHOR_NAME} answers for every date, figure, rule and calculation in the tools. A figure that does not match its source can be reported to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>

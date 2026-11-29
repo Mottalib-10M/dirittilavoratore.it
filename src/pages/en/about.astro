@@ -9,7 +9,7 @@ const lang = 'en';
 const d = (iso: string) => displayDate(iso, 'en-GB');
 ---
 <PageLayout title="Diritti Lavoratore, about us: who works out your deadlines" description="Who publishes Diritti Lavoratore, why work out deadlines, months of pay and leave from the statutes, where the rules come from and how to report an error." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path: route('about', lang) }])]} breadcrumbs={[{ label: 'About' }]}>
-  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Who publishes {SITE_NAMES[lang]}</h1></header>
+  <header class="bandeau bandeau-simple"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Who publishes {SITE_NAMES[lang]}</h1></header>
   <div class="prose prose-slate max-w-none">
     <div class="not-prose mb-6"><p class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</p><p class="text-navy-700">{AUTHOR_ROLE[lang]}</p></div>
     <p>{SITE_NAMES[lang]} is published by Radif Partners. It answers the practical questions of people employed in Italy: by which day must I challenge, how many months of pay are at stake, how many days of notice, protected sick leave or family leave do I have left.</p>

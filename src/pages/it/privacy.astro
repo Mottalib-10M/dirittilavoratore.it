@@ -12,8 +12,8 @@ const description = GA4_ID ? 'Misurazione del pubblico con Google Analytics e co
      les marqueurs site:debut et site:fin (en tête de page : site-tete:debut et site-tete:fin). Corrigée
      à la main : ajouter ici la phrase RELUE de gen-legal-pages.py (plus jamais récrite). */}
 <PageLayout title={title} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: 'Privacy' }]} showAuthor={false}>
+  <header class="bandeau bandeau-simple"><h1 class="text-3xl font-bold md:text-4xl">Informativa sulla privacy</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Informativa sulla privacy</h1>
     <p>Questa pagina descrive i trattamenti di dati personali legati all’uso di {SITE_URL}, ai sensi degli articoli da 12 a 14 del Regolamento (UE) 2016/679 (GDPR) e del Codice in materia di protezione dei dati personali (d.lgs. 30 giugno 2003, n. 196, come modificato dal d.lgs. 10 agosto 2018, n. 101).</p>
     <h2>1. Titolare del trattamento</h2>
     <LegalIdentity lang={lang} />

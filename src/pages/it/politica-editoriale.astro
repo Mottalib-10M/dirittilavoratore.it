@@ -5,8 +5,8 @@ import { route } from '../../i18n/routes';
 const lang = 'it';
 ---
 <PageLayout title={`Politica editoriale – ${SITE_NAMES[lang]}`} description="Da dove vengono termini, mensilità, giorni di congedo e importi pubblicati qui, chi ne risponde, quando vengono riletti e cosa succede quando si segnala un errore." lang={lang} noindex={true} breadcrumbs={[{ label: 'Politica editoriale' }]} showAuthor={false}>
+  <header class="bandeau bandeau-simple"><h1 class="text-3xl font-bold md:text-4xl">Politica editoriale e delle correzioni</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Politica editoriale e delle correzioni</h1>
     <p>Un termine sbagliato di un giorno può far perdere una causa; un congedo calcolato male può costare il posto. Ecco da dove vengono le nostre informazioni e cosa facciamo quando una è sbagliata.</p>
     <h2>Responsabilità</h2>
     <p>{AUTHOR_NAME} risponde di ogni data, cifra, regola e calcolo degli strumenti. Un dato che non corrisponde alla sua fonte si segnala a <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>

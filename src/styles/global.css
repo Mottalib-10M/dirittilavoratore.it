@@ -166,3 +166,9 @@ main .prose a, main article > p a:not(.bouton) { color: var(--rosso); text-decor
 footer { background: var(--notte) !important; border-top: 4px solid var(--verde) !important; }
 footer, footer * { color: #F3E9EA !important; border-color: rgba(255,255,255,.2) !important; }
 footer [class*="bg-"] { background: transparent !important; }
+/* 2026-11-29 (check-rendu 8) : ogni pagina ha la fascia rossa del titolo, con il percorso (briciole) dentro la fascia. */
+.bandeau-simple { padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+main:has(.bandeau) > [data-fil] { background: var(--rosso); box-shadow: 0 0 0 100vmax var(--rosso); clip-path: inset(0 -100vmax); }
+main:has(.bandeau) > [data-fil] * { color: #fff; }
+main:has(.bandeau) > [data-fil] + div { padding-top: 0; }
+main:has(> [data-fil]) .bandeau { margin-top: 0; }

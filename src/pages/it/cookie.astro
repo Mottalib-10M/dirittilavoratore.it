@@ -11,8 +11,8 @@ const description = GA4_ID ? 'Cookie di misurazione del pubblico di Google Analy
      les marqueurs site:debut et site:fin (en tête de page : site-tete:debut et site-tete:fin). Corrigée
      à la main : ajouter ici la phrase RELUE de gen-legal-pages.py (plus jamais récrite). */}
 <PageLayout title={title} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: 'Cookie' }]} showAuthor={false}>
+  <header class="bandeau bandeau-simple"><h1 class="text-3xl font-bold md:text-4xl">Cookie</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Cookie</h1>
     {GA4_ID ? (<>
     <p>Il sito installa cookie di misurazione del pubblico di Google Analytics, e solo quelli: nessun cookie pubblicitario, nessun cookie di social network. I dettagli dei trattamenti sono nell’<a href={route('privacy', lang)}>informativa sulla privacy</a>.</p>
     <h2>Cookie installati</h2>

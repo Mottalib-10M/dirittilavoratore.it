@@ -9,7 +9,7 @@ const lang = 'it';
 const d = (iso: string) => displayDate(iso, 'it-IT');
 ---
 <PageLayout title="Diritti Lavoratore, chi siamo: chi calcola le tue scadenze" description="Chi pubblica Diritti Lavoratore, perché calcolare termini, mensilità e congedi dalla legge, da dove vengono le regole, i limiti e come segnalare un errore." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'Chi siamo', path: route('about', lang) }])]} breadcrumbs={[{ label: 'Chi siamo' }]}>
-  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Chi pubblica {SITE_NAMES[lang]}</h1></header>
+  <header class="bandeau bandeau-simple"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Chi pubblica {SITE_NAMES[lang]}</h1></header>
   <div class="prose prose-slate max-w-none">
     <div class="not-prose mb-6"><p class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</p><p class="text-navy-700">{AUTHOR_ROLE[lang]}</p></div>
     <p>{SITE_NAMES[lang]} è pubblicato da Radif Partners. Risponde alle domande pratiche di chi lavora come dipendente in Italia: entro che giorno devo impugnare, quante mensilità sono in gioco, quanti giorni di preavviso, di comporto o di congedo mi restano.</p>
