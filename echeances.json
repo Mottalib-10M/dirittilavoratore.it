@@ -1,0 +1,62 @@
+[
+  {
+    "page": "/it/congedo-parentale/",
+    "chiffre": "Trattamento minimo 2027 (provvisorio) e valore definitivo 2026 ; soglia 2,5x per il 30 % (anche /en/parental-leave-pay/, /en/optional-maternity-leave/)",
+    "source": "INPS, circolare di rinnovo delle pensioni 2027 (inps.it, Circolari e messaggi)",
+    "relireLe": "2027-01-05"
+  },
+  {
+    "page": "/it/congedo-straordinario-104/",
+    "chiffre": "Tetto annuo del congedo straordinario 2027 (art. 42 c. 5-ter d.lgs. 151/2001) (anche /en/extended-carer-leave/)",
+    "source": "INPS, circolare annuale sui minimali e massimali 2027 (circ. 6 del 30/1 nel 2026)",
+    "relireLe": "2027-02-15"
+  },
+  {
+    "page": "/it/impugnazione-licenziamento/",
+    "chiffre": "Limite di reddito per il patrocinio a spese dello Stato (art. 76 DPR 115/2002) (anche /en/challenging-a-dismissal/)",
+    "source": "Decreto Ministero della Giustizia di aggiornamento biennale, G.U. ; testo dell'art. 76 su normattiva",
+    "relireLe": "2027-07-31"
+  },
+  {
+    "page": "/en/parental-leave-pay/",
+    "chiffre": "Trattamento minimo 2027 (provvisorio) e valore definitivo 2026 ; soglia 2,5x per il 30 % (anche /en/parental-leave-pay/, /en/optional-maternity-leave/)",
+    "source": "INPS, circolare di rinnovo delle pensioni 2027 (inps.it, Circolari e messaggi)",
+    "relireLe": "2027-01-05"
+  },
+  {
+    "page": "/en/optional-maternity-leave/",
+    "chiffre": "Trattamento minimo 2027 (provvisorio) e valore definitivo 2026 ; soglia 2,5x per il 30 % (anche /en/parental-leave-pay/, /en/optional-maternity-leave/)",
+    "source": "INPS, circolare di rinnovo delle pensioni 2027 (inps.it, Circolari e messaggi)",
+    "relireLe": "2027-01-05"
+  },
+  {
+    "page": "/en/extended-carer-leave/",
+    "chiffre": "Tetto annuo del congedo straordinario 2027 (art. 42 c. 5-ter d.lgs. 151/2001) (anche /en/extended-carer-leave/)",
+    "source": "INPS, circolare annuale sui minimali e massimali 2027 (circ. 6 del 30/1 nel 2026)",
+    "relireLe": "2027-02-15"
+  },
+  {
+    "page": "/en/challenging-a-dismissal/",
+    "chiffre": "Limite di reddito per il patrocinio a spese dello Stato (art. 76 DPR 115/2002) (anche /en/challenging-a-dismissal/)",
+    "source": "Decreto Ministero della Giustizia di aggiornamento biennale, G.U. ; testo dell'art. 76 su normattiva",
+    "relireLe": "2027-07-31"
+  },
+  {
+    "page": "/en/method/",
+    "chiffre": "Trattamento minimo 2027 (provvisorio) e valore definitivo 2026 ; soglia 2,5x per il 30 % (anche /en/parental-leave-pay/, /en/optional-maternity-leave/)",
+    "source": "INPS, circolare di rinnovo delle pensioni 2027 (inps.it, Circolari e messaggi)",
+    "relireLe": "2027-01-05"
+  },
+  {
+    "page": "/en/method/",
+    "chiffre": "Tetto annuo del congedo straordinario 2027 (art. 42 c. 5-ter d.lgs. 151/2001) (anche /en/extended-carer-leave/)",
+    "source": "INPS, circolare annuale sui minimali e massimali 2027 (circ. 6 del 30/1 nel 2026)",
+    "relireLe": "2027-02-15"
+  },
+  {
+    "page": "/en/method/",
+    "chiffre": "Limite di reddito per il patrocinio a spese dello Stato (art. 76 DPR 115/2002) (anche /en/challenging-a-dismissal/)",
+    "source": "Decreto Ministero della Giustizia di aggiornamento biennale, G.U. ; testo dell'art. 76 su normattiva",
+    "relireLe": "2027-07-31"
+  }
+]
